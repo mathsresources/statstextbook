@@ -962,7 +962,7 @@ Calculate the $\text{3}\sigma$ limits and determine if the $p$-chart is in stati
 \textbf{Solution:}
 
 $3\sigma$ limits: $p \text{ }\pm \text{ } \text{3}\times\sqrt{\dfrac{pq}{n}}=\text{0.15}\text{ }\pm\text{ }\text{3}\times\sqrt{\dfrac{\text{0.15}\times\text{0.85}}{\text{60}}}=\text{0.15}\text{ }\pm\text{ }\text{0.1383}$, so 0.0117 and 0.2883.\\[0.1em]
-The process is out of statistical control at sample 11 as two out of three consecutive sample proportions (from 9 to 11) lie above the upper 2$\sigma$ limit. The process needs to be stopped and investigated.
+The process is out of statistical control at sample 11 as two out of three consecutive sample proportions (from 9 to 11) lie above the upper 2$\sigma$ limit. The process needs to be investigated.
 
 \end{tcolorbox}
 
@@ -1401,7 +1401,7 @@ If no historical value of the population proportion has been suggested, then it 
 \coordinate (I) at (9*0.8,21.76*0.02*39-0.88*21.76);
 \coordinate (J) at (10*0.8,21.76*0.02*41-0.88*21.76);
 \coordinate (K) at (11*0.8,21.76*0.02*40-0.88*21.76);
-\coordinate (L) at (12*0.8,21.76*0.02*38-0.88*21.76);
+\coordinate (L) at (12*0.8,21.76*0.02*43-0.88*21.76);
 \coordinate (M) at (13*0.8,21.76*0.02*41-0.88*21.76);
 \coordinate (N) at (14*0.8,21.76*0.02*42-0.88*21.76);
         \draw[fill=black] (A) circle (2pt);

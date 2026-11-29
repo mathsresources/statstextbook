@@ -3227,10 +3227,10 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 #### [Exercise 13.1](#ex131q) {-}
 
 \begin{enumerate}
-    \item The process is out of statistical control, since sample 6 falls below the lower control line. The process should have been stopped after sample 6.
-    \item The process is out of statistical control, since from samples 4 to 8 at least four of the five samples lie above the upper 1-sigma line. The process should have been stopped after sample 8.
+    \item The process is out of statistical control, since sample 6 falls below the lower control limit. The process should have been investigated after sample 6.
+    \item The process is out of statistical control, since from samples 4 to 8 at least four of the five samples lie above the upper 1-sigma line. The process should have been investigated after sample 8.
     \item The process is under statistical control.
-    \item The process is out of statistical control, since from samples 2 to 9 eight consecutive samples lie above the centre line. The process should have been stopped after sample 9.
+    \item The process is out of statistical control, since from samples 2 to 6 four out of the five samples lie above the $+\text{1}$-sigma line. The process should have been investigated after sample 6.
 \end{enumerate}
 
 []{#ex132a}
@@ -3240,7 +3240,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \begin{enumerate}
     \item 
     \begin{enumerate}
-        \item UCL = 82.5, +2$\sigma$ = 81.75, +1$\sigma$ = 80.75, target = 80, -1$\sigma$ = 79.25, -2$\sigma$ = 78.5, LCL = 77.75
+        \item UCL = 82.25, +2$\sigma$ = 81.5, +1$\sigma$ = 80.75, target = 80, -1$\sigma$ = 79.25, -2$\sigma$ = 78.5, LCL = 77.75
         \item UCL = 500.72, +2$\sigma$ = 495.81, +1$\sigma$ = 490.91, target = 486, -1$\sigma$ = 481.09, -2$\sigma$ = 476.19, LCL = 471.28
     \end{enumerate}
     \item $+2\sigma=1.447$, $-2\sigma=1.353$
@@ -3268,7 +3268,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item 
     \begin{enumerate}
         \item UCL = 121, +2$\sigma$ = 119, +1$\sigma$ = 117, target = 115, -1$\sigma$ = 113, -2$\sigma$ = 111, LCL = 109.\newline
-        The process is out of statistical control since, from samples 2 to 4, two out of three sample means lie above the upper 2-sigma limit.
+        The process is out of statistical control since, from samples 2 to 4, two out of three sample means lie above the upper 2-sigma limit. This can first be identified when sample 4 is plotted.
         \item $\bar{\bar{x}}=92$
         \item UCL = 101, LCL = 83 
     \end{enumerate}
@@ -3391,7 +3391,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{multicols}
     \item 
     \begin{enumerate}
-        \item The samples of mugs would not be random. Also, for appropriate use of a $p$ chart it is required that $np>5$ and $nq>5$. Here, $0.08\times 30=2.4<5$. 
+        \item The samples of mugs would not be random. Also, for appropriate use of a $p$-chart it is required that $np>5$ and $nq>5$. Here, $0.08\times 30=2.4<5$. 
         \item Upper 2-sigma limit = 0.14265 and lower 2-sigma limit = 0.01735.
         \item The process is under statistical control for the samples shown, as none of the WECO rules have been violated.
     \end{enumerate}
@@ -3399,13 +3399,13 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \begin{enumerate}
         \item $0.11+3\times\sqrt{\dfrac{0.11\times 0.89}{50}}=0.2427$
         \item The calculated lower limit would be -0.0227. However, a negative sample proportion is not possible, so the lower control limit is set as 0.
-        \item The process is out of statistical control since, from samples 3 to 7, four out of five samples lie below the lower 2-sigma limit.
-        \item Since these sample proportions suggest less seeds aere failing to germinate than expected, which is a good thing, the company many not be concerned.
+        \item The process is out of statistical control since, from samples 3 to 7, four out of five samples lie below the lower 1-sigma limit.
+        \item These sample proportions indicate that fewer seeds are failing to germinate than expected, which represents an improvement. The company may therefore not be concerned about the change.
     \end{enumerate}
     \item 
     \begin{enumerate}
         \item UCL = 0.9549, LCL = 0.6451.
-        \item The process is out of statistical control since, from February to September, eight consecutive sample proportions fall below the target value.
+        \item The process is out of statistical control since, from February to September, eight consecutive sample proportions fall below the target value. This can first be identified when the September result is plotted.
         \item The sample size needs to be at least 30 to ensure both $np>5$ and $nq>5$.
     \end{enumerate}
     \item 
@@ -3431,7 +3431,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item
     \begin{enumerate}
         \item Upper 2-sigma limit $=60.12$ and lower 2-sigma limit $=55.88$.
-        \item The process is out of statistical control since the sample mean is below the lower control limit at sample 14.
+        \item The process is out of statistical control since the sample mean is below the lower control limit at sample 14. This can first be identified when sample 14 is plotted.
     \end{enumerate}
     \item 
     \begin{enumerate}
@@ -3440,13 +3440,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 \end{enumerate}
 
-
-
-
 #### Chapter 14 - Chi-Squared Test for Association {-}
-
-
-
 
 []{#ex141a}
 
