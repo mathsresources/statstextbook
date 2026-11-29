@@ -2,7 +2,7 @@
 
 Previous chapters have investigated probabilities related to *individual* observations from random variables with known distributions. In statistical investigations, however, it is common to take a *sample* of observations and calculate a statistic such as the sample mean. Since its value varies from sample to sample, the sample mean is itself a random variable and is denoted by $\overline{X}$.
 
-Letting $X_1,X_2,\ldots,X_n$ represent a sample of $n$ *independent and identically distributed* (i.i.d.) observations, where independence may be assumed through the use of *random sampling* methods, the sample mean may be expressed as:
+Letting $X_1,X_2,\ldots,X_n$ represent a sample of $n$ *independent and identically distributed* (i.i.d.) observations, with independence usually arising through the use of *random sampling* methods, the sample mean may be expressed as:
 
 \vspace{-0.3cm}
 
@@ -15,7 +15,7 @@ The expected value of the sample mean is equal to the population mean, and so th
 $$E\left(\overline{X}\right)=\mu$$
 
 
-The *standard deviation* the sampling distribution of $\overline{X}$ is called the **standard error of the sample mean** (SE). For a population with standard deviation $\sigma$, the standard error for samples of size $n$ is: 
+The standard deviation of the sampling distribution of $\overline{X}$ is called the **standard error of the sample mean** (SE). For a population with standard deviation $\sigma$, the standard error for samples of size $n$ is: 
 
 $$SE\left(\overline{X}\right)=\dfrac{\sigma}{\sqrt{n}}$$
 
@@ -24,8 +24,8 @@ $$SE\left(\overline{X}\right)=\dfrac{\sigma}{\sqrt{n}}$$
 :::::: {.cols data-latex=""}
 ::: {.col data-latex="{0.475\textwidth}"}
 \begin{align*}
-\text{E}\left(\overline{X}\right)&=\text{E}\left(\frac{1}{n}(X_1+X_2+...+X_n)\right)\\
-&=\frac{1}{n}\left(\text{E}(X_1)+\text{E}(X_2)+...+\text{E}(X_n)\right)\\
+\text{E}\left(\overline{X}\right)&=\text{E}\left(\frac{1}{n}(X_1+X_2+\ldots+X_n)\right)\\
+&=\frac{1}{n}\left(\text{E}(X_1)+\text{E}(X_2)+\ldots+\text{E}(X_n)\right)\\
 &=\frac{1}{n}(n\mu)\\
 &=\mu
 \end{align*}
@@ -39,8 +39,8 @@ a column separator -->
 
 ::: {.col data-latex="{0.475\textwidth}"}
 \begin{align*}
-\text{V}\left(\overline{X}\right)&=\text{V}\left(\frac{1}{n}(X_1+X_2+...+X_n)\right)\\
-&=\frac{1}{n^2}\left(\text{V}(X_1)+\text{V}(X_2)+...+\text{V}(X_n)\right)\\
+\text{V}\left(\overline{X}\right)&=\text{V}\left(\frac{1}{n}(X_1+X_2+\ldots+X_n)\right)\\
+&=\frac{1}{n^2}\left(\text{V}(X_1)+\text{V}(X_2)+\ldots+\text{V}(X_n)\right)\\
 &=\frac{1}{n^2}(n\sigma^2)\\
 &=\frac{\sigma^2}{n}\quad\implies\quad\text{SE}(\overline{X})=\frac{\sigma}{\sqrt{n}}
 \end{align*}
@@ -49,7 +49,7 @@ a column separator -->
 
 \pagebreak
 
-## The Sample Mean of a Normally Distributed Random Variable
+## The Sample Mean for a Normally Distributed Population
 
 Since the sample mean $\overline{X}$ is a linear combination of independent observations of $X$, if $X$ is normally distributed then $\overline{X}$ is *also normally distributed.*
 
@@ -60,9 +60,9 @@ Since the sample mean $\overline{X}$ is a linear combination of independent obse
 \end{tcolorbox}
 \end{centering}
 
-Due to the lower variance of the sample mean, *extreme results are less likely* when taking the mean of a sample in comparison to a single observation. For example, suppose the mass of adult red squirrels in a location is known to be normally distributed, with mean 250 grams and standard deviation 12 grams. If a single squirrel is randomly selected and its mass measured, it would not be particularly unlikely to encounter a squirrel lighter than 240 grams or heavier than 260 grams. However, if a random sample of three squirrels is taken, each weighed and the mean of the sample calculated, then it would be considerably less likely for the sample mean to be below 240 grams or above 260 grams.
+Because the sampling distribution of $\overline{X}$ has a smaller variance than the distribution of $X$, sample means are less likely than individual observations to lie far from the population mean. For example, suppose the mass of adult red squirrels in a location is known to be normally distributed, with mean 250 grams and standard deviation 12 grams. If a single squirrel is randomly selected and its mass measured, it would not be particularly unlikely to encounter a squirrel lighter than 240 grams or heavier than 260 grams. However, if a random sample of three squirrels is taken, each weighed and the mean of the sample calculated, then it would be considerably less likely for the sample mean to be below 240 grams or above 260 grams.
 
-The histograms below show 100 simulated individual observations of squirrel masses compared to the means of 100 simulated samples, each of size 3. Note that the sample means also show a distribution that looks normal with a mean of 250 grams, but that the spread of the sample means is much less than that of the individual observations. This reflects the fact that the standard deviation of the sample mean (the standard error) is $\dfrac{\sigma}{\sqrt{n}}$, which is smaller than $\sigma$.
+The histograms below show 100 simulated individual observations of squirrel masses compared to the means of 100 simulated samples, each of size 3. Note that the sample means also show a distribution that looks normal and is centred near 250 grams, but that the spread of the sample means is much less than that of the individual observations. This reflects the fact that the standard deviation of the sample mean (the standard error) is $\dfrac{\sigma}{\sqrt{n}}$, which is smaller than $\sigma$.
 
 \vspace{-0.7cm}
 
@@ -264,7 +264,7 @@ Even when the underlying population is \textit{not} normally distributed,\newlin
 \end{minipage}
 \end{center}
 
-This approximation relies on independent observations (typically ensured through random sampling) and becomes more accurate as the sample size increases. A *"sufficiently large sample"* in this course is **greater than 20** ($n>20$); however, some statisticians may use a value of 30, whilst in practice the nature of the underlying distribution may allow for smaller samples to be sufficient, or require larger samples for the distribution of the sample mean to be sufficiently close to normal.
+This approximation relies on an assumption of independent observations (typically justified through random sampling) and becomes more accurate as the sample size increases. A *"sufficiently large sample"* in this course is **greater than 20** ($n>20$); however, some statisticians may use a value of 30, whilst in practice the nature of the underlying distribution may allow for smaller samples to be sufficient, or require larger samples for the distribution of the sample mean to be sufficiently close to normal.
 
 Proof of the CLT is beyond the scope of this course (and this textbook), but statistical software and/or experimentation can help give a sense of what this looks like in practice. The simulations below show random individual observations from distributions on the left, with corresponding distributions of sample means to the right. Every random sample in both cases was of size 25.
 
@@ -564,3 +564,5 @@ The **approximate** distribution of the sample mean can be stated provided the e
         \item[(d)] Find the probability that the sample mean calculated is greater than five.
     \end{enumerate}
 \end{enumerate}
+
+\pagebreak

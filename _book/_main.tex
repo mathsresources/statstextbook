@@ -12309,7 +12309,7 @@ $T\approx \text{N}(\text{25},\text{25})$
 
 Previous chapters have investigated probabilities related to \emph{individual} observations from random variables with known distributions. In statistical investigations, however, it is common to take a \emph{sample} of observations and calculate a statistic such as the sample mean. Since its value varies from sample to sample, the sample mean is itself a random variable and is denoted by \(\overline{X}\).
 
-Letting \(X_1,X_2,\ldots,X_n\) represent a sample of \(n\) \emph{independent and identically distributed} (i.i.d.) observations, where independence may be assumed through the use of \emph{random sampling} methods, the sample mean may be expressed as:
+Letting \(X_1,X_2,\ldots,X_n\) represent a sample of \(n\) \emph{independent and identically distributed} (i.i.d.) observations, with independence usually arising through the use of \emph{random sampling} methods, the sample mean may be expressed as:
 
 \vspace{-0.3cm}
 
@@ -12322,7 +12322,7 @@ The expected value of the sample mean is equal to the population mean, and so th
 
 \[E\left(\overline{X}\right)=\mu\]
 
-The \emph{standard deviation} the sampling distribution of \(\overline{X}\) is called the \textbf{standard error of the sample mean} (SE). For a population with standard deviation \(\sigma\), the standard error for samples of size \(n\) is:
+The standard deviation of the sampling distribution of \(\overline{X}\) is called the \textbf{standard error of the sample mean} (SE). For a population with standard deviation \(\sigma\), the standard error for samples of size \(n\) is:
 
 \[SE\left(\overline{X}\right)=\dfrac{\sigma}{\sqrt{n}}\]
 
@@ -12332,8 +12332,8 @@ The \emph{standard deviation} the sampling distribution of \(\overline{X}\) is c
 
 \begin{col}{0.475\textwidth}
 \begin{align*}
-\text{E}\left(\overline{X}\right)&=\text{E}\left(\frac{1}{n}(X_1+X_2+...+X_n)\right)\\
-&=\frac{1}{n}\left(\text{E}(X_1)+\text{E}(X_2)+...+\text{E}(X_n)\right)\\
+\text{E}\left(\overline{X}\right)&=\text{E}\left(\frac{1}{n}(X_1+X_2+\ldots+X_n)\right)\\
+&=\frac{1}{n}\left(\text{E}(X_1)+\text{E}(X_2)+\ldots+\text{E}(X_n)\right)\\
 &=\frac{1}{n}(n\mu)\\
 &=\mu
 \end{align*}
@@ -12348,8 +12348,8 @@ The \emph{standard deviation} the sampling distribution of \(\overline{X}\) is c
 
 \begin{col}{0.475\textwidth}
 \begin{align*}
-\text{V}\left(\overline{X}\right)&=\text{V}\left(\frac{1}{n}(X_1+X_2+...+X_n)\right)\\
-&=\frac{1}{n^2}\left(\text{V}(X_1)+\text{V}(X_2)+...+\text{V}(X_n)\right)\\
+\text{V}\left(\overline{X}\right)&=\text{V}\left(\frac{1}{n}(X_1+X_2+\ldots+X_n)\right)\\
+&=\frac{1}{n^2}\left(\text{V}(X_1)+\text{V}(X_2)+\ldots+\text{V}(X_n)\right)\\
 &=\frac{1}{n^2}(n\sigma^2)\\
 &=\frac{\sigma^2}{n}\quad\implies\quad\text{SE}(\overline{X})=\frac{\sigma}{\sqrt{n}}
 \end{align*}
@@ -12360,7 +12360,7 @@ The \emph{standard deviation} the sampling distribution of \(\overline{X}\) is c
 
 \pagebreak
 
-\section{The Sample Mean of a Normally Distributed Random Variable}\label{the-sample-mean-of-a-normally-distributed-random-variable}
+\section{The Sample Mean for a Normally Distributed Population}\label{the-sample-mean-for-a-normally-distributed-population}
 
 Since the sample mean \(\overline{X}\) is a linear combination of independent observations of \(X\), if \(X\) is normally distributed then \(\overline{X}\) is \emph{also normally distributed.}
 
@@ -12371,9 +12371,9 @@ Since the sample mean \(\overline{X}\) is a linear combination of independent ob
 \end{tcolorbox}
 \end{centering}
 
-Due to the lower variance of the sample mean, \emph{extreme results are less likely} when taking the mean of a sample in comparison to a single observation. For example, suppose the mass of adult red squirrels in a location is known to be normally distributed, with mean 250 grams and standard deviation 12 grams. If a single squirrel is randomly selected and its mass measured, it would not be particularly unlikely to encounter a squirrel lighter than 240 grams or heavier than 260 grams. However, if a random sample of three squirrels is taken, each weighed and the mean of the sample calculated, then it would be considerably less likely for the sample mean to be below 240 grams or above 260 grams.
+Because the sampling distribution of \(\overline{X}\) has a smaller variance than the distribution of \(X\), sample means are less likely than individual observations to lie far from the population mean. For example, suppose the mass of adult red squirrels in a location is known to be normally distributed, with mean 250 grams and standard deviation 12 grams. If a single squirrel is randomly selected and its mass measured, it would not be particularly unlikely to encounter a squirrel lighter than 240 grams or heavier than 260 grams. However, if a random sample of three squirrels is taken, each weighed and the mean of the sample calculated, then it would be considerably less likely for the sample mean to be below 240 grams or above 260 grams.
 
-The histograms below show 100 simulated individual observations of squirrel masses compared to the means of 100 simulated samples, each of size 3. Note that the sample means also show a distribution that looks normal with a mean of 250 grams, but that the spread of the sample means is much less than that of the individual observations. This reflects the fact that the standard deviation of the sample mean (the standard error) is \(\dfrac{\sigma}{\sqrt{n}}\), which is smaller than \(\sigma\).
+The histograms below show 100 simulated individual observations of squirrel masses compared to the means of 100 simulated samples, each of size 3. Note that the sample means also show a distribution that looks normal and is centred near 250 grams, but that the spread of the sample means is much less than that of the individual observations. This reflects the fact that the standard deviation of the sample mean (the standard error) is \(\dfrac{\sigma}{\sqrt{n}}\), which is smaller than \(\sigma\).
 
 \vspace{-0.7cm}
 
@@ -12575,7 +12575,7 @@ Even when the underlying population is \textit{not} normally distributed,\newlin
 \end{minipage}
 \end{center}
 
-This approximation relies on independent observations (typically ensured through random sampling) and becomes more accurate as the sample size increases. A \emph{``sufficiently large sample''} in this course is \textbf{greater than 20} (\(n>20\)); however, some statisticians may use a value of 30, whilst in practice the nature of the underlying distribution may allow for smaller samples to be sufficient, or require larger samples for the distribution of the sample mean to be sufficiently close to normal.
+This approximation relies on an assumption of independent observations (typically justified through random sampling) and becomes more accurate as the sample size increases. A \emph{``sufficiently large sample''} in this course is \textbf{greater than 20} (\(n>20\)); however, some statisticians may use a value of 30, whilst in practice the nature of the underlying distribution may allow for smaller samples to be sufficient, or require larger samples for the distribution of the sample mean to be sufficiently close to normal.
 
 Proof of the CLT is beyond the scope of this course (and this textbook), but statistical software and/or experimentation can help give a sense of what this looks like in practice. The simulations below show random individual observations from distributions on the left, with corresponding distributions of sample means to the right. Every random sample in both cases was of size 25.
 
@@ -12876,6 +12876,8 @@ The \textbf{approximate} distribution of the sample mean can be stated provided 
         \item[(d)] Find the probability that the sample mean calculated is greater than five.
     \end{enumerate}
 \end{enumerate}
+
+\pagebreak
 
 \chapter{An Introduction to Hypothesis Testing}\label{an-introduction-to-hypothesis-testing}
 
@@ -14877,7 +14879,7 @@ It should be observed that the two-tailed \(z\)-confidence interval above is sym
     \end{center}
     It is assumed that the sample standard deviation is a reasonable estimate for the population standard deviation. Obtain a 90\% confidence interval for the population mean mass of eggs laid by the chickens.
     \item A restaurant manager is concerned about how long customers have to wait after being seated before their drinks order is taken. On 30 random occasions throughout a week, the time taken is recorded, in minutes. The manager puts the data into some statistical software and obtains the following summary data:\vspace{0.5cm}\\
-    \texttt{x -> drinks order wait data}\\
+    \texttt{x <- drinks order wait data}\\
     \texttt{n = 30}\qquad \texttt{sum of x = 171}\qquad \texttt{x bar = 5.7}\qquad \texttt{SD of x = 0.8}\vspace{0.5cm}\\
     Obtain a 95\% $z$-confidence interval for the mean wait time, stating the assumption required concerning the standard deviation.
     \item A workers' rights organisation wishes to understand the number of hours worked per week by full-time employees of the local council. A random sample of 24 employees gives a sample mean of 38.2 hours and a standard deviation of 1.4 hours. It is decided that the standard deviation obtained is a reasonable estimate for the population standard deviation.
@@ -17337,7 +17339,7 @@ Calculate the $\text{3}\sigma$ limits and determine if the $p$-chart is in stati
 \textbf{Solution:}
 
 $3\sigma$ limits: $p \text{ }\pm \text{ } \text{3}\times\sqrt{\dfrac{pq}{n}}=\text{0.15}\text{ }\pm\text{ }\text{3}\times\sqrt{\dfrac{\text{0.15}\times\text{0.85}}{\text{60}}}=\text{0.15}\text{ }\pm\text{ }\text{0.1383}$, so 0.0117 and 0.2883.\\[0.1em]
-The process is out of statistical control at sample 11 as two out of three consecutive sample proportions (from 9 to 11) lie above the upper 2$\sigma$ limit. The process needs to be stopped and investigated.
+The process is out of statistical control at sample 11 as two out of three consecutive sample proportions (from 9 to 11) lie above the upper 2$\sigma$ limit. The process needs to be investigated.
 
 \end{tcolorbox}
 
@@ -17778,7 +17780,7 @@ If no historical value of the population proportion has been suggested, then it 
 \coordinate (I) at (9*0.8,21.76*0.02*39-0.88*21.76);
 \coordinate (J) at (10*0.8,21.76*0.02*41-0.88*21.76);
 \coordinate (K) at (11*0.8,21.76*0.02*40-0.88*21.76);
-\coordinate (L) at (12*0.8,21.76*0.02*38-0.88*21.76);
+\coordinate (L) at (12*0.8,21.76*0.02*43-0.88*21.76);
 \coordinate (M) at (13*0.8,21.76*0.02*41-0.88*21.76);
 \coordinate (N) at (14*0.8,21.76*0.02*42-0.88*21.76);
         \draw[fill=black] (A) circle (2pt);
@@ -29902,112 +29904,179 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \subsubsection*{\texorpdfstring{\hyperref[ex91q]{Exercise 9.1}}{Exercise 9.1}}\label{exercise-9.1-1}
 \addcontentsline{toc}{subsubsection}{{Exercise 9.1}}
 
-\begin{multicols}{3}
 \begin{enumerate}
     \item
     \begin{enumerate}
         \item
+        \begin{multicols}{3}
         \begin{enumerate}
-            \item $0.3821$
-            \item $0.4404$
+            \item $\text{P}(X>\text{25.2})=\text{0.3821}$
+            \item $\text{P}(X<\text{23.4})=\text{0.4404}$
         \end{enumerate}
+        \end{multicols}
         \item
+        \begin{multicols}{3}
         \begin{enumerate}
-            \item $N(24,\tfrac{4^2}{3})$
-            \item $0.3015$
-            \item $0.3974$
+            \item $\overline{X}\sim \text{N}\left(\text{24},\dfrac{\text{4}^2}{\text{3}}\right)$
+            \item $\text{P}(\overline{X}>\text{25.2})=\text{0.3015}$
+            \item $\text{P}(\overline{X}<\text{23.4})=\text{0.3974}$
         \end{enumerate}
+        \end{multicols}
     \end{enumerate}
-    \columnbreak
-    \item $0.1922$
-    \item
-    \begin{enumerate}
-        \item $0.3085$
-        \item $0.1314$
-    \end{enumerate}
-    \item $0.0228$
-    \columnbreak
-    \item
-    \begin{enumerate}
-        \item $0.0082$
-        \item $0.3974$
-    \end{enumerate}
-    \item $0.2148$
-\end{enumerate}
-\end{multicols}
 
-\newpage
+
+
+    \item $\text{P}(\overline{X}<\text{5})=\text{0.1922}$
+
+    \item
+    \begin{enumerate}
+        \item $\text{P}(X>\text{30})=\text{0.3085}$
+
+        \item Assuming that the durations of the five interviews are independent,
+        $\text{P}(\overline{X}>\text{30})=\text{0.1314}$.
+    \end{enumerate}
+
+    \item $\text{P}(\overline{X}<\text{2.4})=\text{0.0228}$
+
+ 
+
+    \item
+    \begin{enumerate}
+        \item $\text{P}(X<\text{1})=\text{0.0082}$
+
+        \item Assuming that the amounts of food waste discarded on the seven days are independent,
+        $\text{P}(\overline{X}>\text{2})=\text{0.3974}$.
+
+        \item The amounts of food waste discarded on consecutive days may not be independent. For example, leftovers from one day may affect the amount discarded on the next day, and waste levels may differ systematically between weekdays and weekends.
+    \end{enumerate}
+
+    \item Assuming that all of the observed attempts are independent,
+    $\text{P}\left(\overline{X}_{\mathrm{H}}>\overline{X}_{\mathrm{L}}\right)=\text{0.2148}$, where $\overline{X}_{\mathrm{H}}$ and $\overline{X}_{\mathrm{L}}$ are the mean distances of the heptathletes and long-jump specialists respectively.
+\end{enumerate}
 
 \protect\phantomsection\label{ex92a}{}
 
 \subsubsection*{\texorpdfstring{\hyperref[ex92q]{Exercise 9.2}}{Exercise 9.2}}\label{exercise-9.2-1}
 \addcontentsline{toc}{subsubsection}{{Exercise 9.2}}
 
-\begin{multicols}{3}
 \begin{enumerate}
     \item
     \begin{enumerate}
-        \item $\bar{X}\approx N(2.3,\tfrac{5^2}{40})$
-        \item $\bar{Y}\sim N(83,\tfrac{9}{25})$
-        \item $\bar{D}\sim N(126,\tfrac{10}{7})$
-        \item Comment.
+        \item Since $n=\text{40}>\text{20}$, the Central Limit Theorem can be invoked:
+        \(
+        \overline{X}\approx
+        \text{N}\left(\text{2.3},\dfrac{\text{5}^2}{\text{40}}\right).
+        \)
+
+        \item Since $Y$ is normally distributed:
+        \(
+        \overline{Y}\sim
+        \text{N}\left(\text{83},\dfrac{\text{9}}{\text{25}}\right).
+        \)
+
+        \item Since $D$ is normally distributed:
+        \(
+        \overline{D}\sim
+        \text{N}\left(\text{126},\dfrac{\text{10}}{\text{7}}\right).
+        \)
+
+        \item The distribution of $\overline{W}$ cannot be stated. The underlying population distribution is unknown and the sample size of 12 is not sufficiently large to invoke the Central Limit Theorem.
     \end{enumerate}
-    \columnbreak
-    \item $0.9857$
-    \item $0.0071$
-    \item $0.1038$
-    \columnbreak
-    \item $0.3758$
+
+ 
+
+    \item $\text{P}(\overline{A}<\text{20})=\text{0.9857}$
+
+    \item $\text{P}(\overline{B}>\text{250})=\text{0.0071}$
+
+    \item $\text{P}(\overline{X}<\text{1})=\text{0.1038}$
+
+
+
+    \item For the rounded sample mean to be 78 grams:\(
+    \text{P}(\text{77.5}\leqslant\overline{X}<\text{78.5})
+    =\text{0.3758}.
+    \)
     \item
     \begin{enumerate}
-        \item[(b)] $0.0526$
+        \item The distribution of individual fill volumes is unknown, so the information given is insufficient to calculate the required probability for a single fill.
+
+        \item $\text{P}(\overline{X}<\text{40})=\text{0.0526}$
+
+        \item The distribution of individual fill volumes is unknown. Since the $n=\text{32}>\text{20}$, the Central Limit Theorem can be invoked to treat the sampling distribution of the sample mean as approximately normal.
     \end{enumerate}
 \end{enumerate}
-\end{multicols}
 
 \protect\phantomsection\label{re9a}{}
 
 \subsubsection*{\texorpdfstring{\hyperref[re9q]{Chapter 9 Review Exercise}}{Chapter 9 Review Exercise}}\label{chapter-9-review-exercise}
 \addcontentsline{toc}{subsubsection}{{Chapter 9 Review Exercise}}
 
-\begin{multicols}{3}
 \begin{enumerate}
     \item
+    \begin{multicols}{2}
     \begin{enumerate}
-        \item $\bar{X}\sim N(15,\tfrac{3^2}{8})$
-        \item $0.9706$
+        \item $\overline{X}\sim
+        \text{N}\left(\text{15},\dfrac{\text{3}^2}{\text{8}}\right)$
+
+        \item $\text{P}(\overline{X}<\text{17})=\text{0.9706}$
     \end{enumerate}
-    \item $0.0125$
+    \end{multicols}
+
+    \item 
+    \(
+    \text{P}(\overline{X}>\text{3})=\text{0.0125}.
+    \)
+
     \item
     \begin{enumerate}
-        \item[(b)] $\bar{X}\approx N(600,\tfrac{70^2}{40})$
-        \item[(c)] $0.1489$
+        \item Although the distribution of individual water-consumption volumes is unknown, the Central Limit Theorem means that the sampling distribution of the mean volume consumed by random samples of 40 runners will be approximately normal.
+
+        \item $\overline{X}\approx
+        \text{N}\left(\text{600},\dfrac{\text{70}^2}{\text{40}}\right)$
+
+        \item $\text{P}(\text{610}<\overline{X}<\text{620})=\text{0.1489}$
     \end{enumerate}
-    \columnbreak
+
+
     \item
+    \begin{multicols}{2}
     \begin{enumerate}
         \item
         \begin{enumerate}
-            \item $X\sim N(60,2^2)$
-            \item $0.3085$
+            \item $X\sim\text{N}\left(\text{60},\text{2}^2\right)$
+
+            \item $\text{P}(X<\text{59})=\text{0.3085}$
         \end{enumerate}
+
         \item
         \begin{enumerate}
-            \item $\bar{X}\sim N(60, \tfrac{2^2}{8})$
-            \item $0.0793$
+            \item $\overline{X}\sim
+            \text{N}\left(\text{60},\dfrac{\text{2}^2}{\text{8}}\right)$
+
+            \item $\text{P}(\overline{X}<\text{59})=\text{0.0793}$
         \end{enumerate}
-        \item Comment.
     \end{enumerate}
-    \columnbreak
+    \end{multicols}
+    \begin{enumerate}[resume]
+        \item If staff use the running total to decide which pie is selected next, the selections are no longer independent. This means the sampling distribution stated in part (b) may no longer be valid.
+    \end{enumerate}
+
     \item
     \begin{enumerate}
-        \item $X\sim Po(4.5)$
-        \item $0.1736$
-        \item $\bar{X}\approx N(4.5,\tfrac{4.5}{30})$
-        \item $0.0985$
+        \item $X\sim\text{Po}(\text{4.5})$
+
+        \item $\text{P}(X\leqslant\text{2})=\text{0.1736}$
+
+        \item 
+        \(
+        \overline{X}\approx
+        \text{N}\left(\text{4.5},\dfrac{\text{4.5}}{\text{30}}\right).
+        \)
+
+        \item $\text{P}(\overline{X}>\text{5})=\text{0.0985}$
     \end{enumerate}
 \end{enumerate}
-\end{multicols}
 
 \newpage
 
@@ -30692,10 +30761,10 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Exercise 13.1}}
 
 \begin{enumerate}
-    \item The process is out of statistical control, since sample 6 falls below the lower control line. The process should have been stopped after sample 6.
-    \item The process is out of statistical control, since from samples 4 to 8 at least four of the five samples lie above the upper 1-sigma line. The process should have been stopped after sample 8.
+    \item The process is out of statistical control, since sample 6 falls below the lower control limit. The process should have been investigated after sample 6.
+    \item The process is out of statistical control, since from samples 4 to 8 at least four of the five samples lie above the upper 1-sigma line. The process should have been investigated after sample 8.
     \item The process is under statistical control.
-    \item The process is out of statistical control, since from samples 2 to 9 eight consecutive samples lie above the centre line. The process should have been stopped after sample 9.
+    \item The process is out of statistical control, since from samples 2 to 6 four out of the five samples lie above the $+\text{1}$-sigma line. The process should have been investigated after sample 6.
 \end{enumerate}
 
 \protect\phantomsection\label{ex132a}{}
@@ -30706,7 +30775,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \begin{enumerate}
     \item 
     \begin{enumerate}
-        \item UCL = 82.5, +2$\sigma$ = 81.75, +1$\sigma$ = 80.75, target = 80, -1$\sigma$ = 79.25, -2$\sigma$ = 78.5, LCL = 77.75
+        \item UCL = 82.25, +2$\sigma$ = 81.5, +1$\sigma$ = 80.75, target = 80, -1$\sigma$ = 79.25, -2$\sigma$ = 78.5, LCL = 77.75
         \item UCL = 500.72, +2$\sigma$ = 495.81, +1$\sigma$ = 490.91, target = 486, -1$\sigma$ = 481.09, -2$\sigma$ = 476.19, LCL = 471.28
     \end{enumerate}
     \item $+2\sigma=1.447$, $-2\sigma=1.353$
@@ -30734,7 +30803,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item 
     \begin{enumerate}
         \item UCL = 121, +2$\sigma$ = 119, +1$\sigma$ = 117, target = 115, -1$\sigma$ = 113, -2$\sigma$ = 111, LCL = 109.\newline
-        The process is out of statistical control since, from samples 2 to 4, two out of three sample means lie above the upper 2-sigma limit.
+        The process is out of statistical control since, from samples 2 to 4, two out of three sample means lie above the upper 2-sigma limit. This can first be identified when sample 4 is plotted.
         \item $\bar{\bar{x}}=92$
         \item UCL = 101, LCL = 83 
     \end{enumerate}
@@ -30858,7 +30927,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{multicols}
     \item 
     \begin{enumerate}
-        \item The samples of mugs would not be random. Also, for appropriate use of a $p$ chart it is required that $np>5$ and $nq>5$. Here, $0.08\times 30=2.4<5$. 
+        \item The samples of mugs would not be random. Also, for appropriate use of a $p$-chart it is required that $np>5$ and $nq>5$. Here, $0.08\times 30=2.4<5$. 
         \item Upper 2-sigma limit = 0.14265 and lower 2-sigma limit = 0.01735.
         \item The process is under statistical control for the samples shown, as none of the WECO rules have been violated.
     \end{enumerate}
@@ -30866,13 +30935,13 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \begin{enumerate}
         \item $0.11+3\times\sqrt{\dfrac{0.11\times 0.89}{50}}=0.2427$
         \item The calculated lower limit would be -0.0227. However, a negative sample proportion is not possible, so the lower control limit is set as 0.
-        \item The process is out of statistical control since, from samples 3 to 7, four out of five samples lie below the lower 2-sigma limit.
-        \item Since these sample proportions suggest less seeds aere failing to germinate than expected, which is a good thing, the company many not be concerned.
+        \item The process is out of statistical control since, from samples 3 to 7, four out of five samples lie below the lower 1-sigma limit.
+        \item These sample proportions indicate that fewer seeds are failing to germinate than expected, which represents an improvement. The company may therefore not be concerned about the change.
     \end{enumerate}
     \item 
     \begin{enumerate}
         \item UCL = 0.9549, LCL = 0.6451.
-        \item The process is out of statistical control since, from February to September, eight consecutive sample proportions fall below the target value.
+        \item The process is out of statistical control since, from February to September, eight consecutive sample proportions fall below the target value. This can first be identified when the September result is plotted.
         \item The sample size needs to be at least 30 to ensure both $np>5$ and $nq>5$.
     \end{enumerate}
     \item 
@@ -30899,7 +30968,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item
     \begin{enumerate}
         \item Upper 2-sigma limit $=60.12$ and lower 2-sigma limit $=55.88$.
-        \item The process is out of statistical control since the sample mean is below the lower control limit at sample 14.
+        \item The process is out of statistical control since the sample mean is below the lower control limit at sample 14. This can first be identified when sample 14 is plotted.
     \end{enumerate}
     \item 
     \begin{enumerate}

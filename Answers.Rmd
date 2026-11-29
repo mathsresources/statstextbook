@@ -2437,121 +2437,185 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \end{enumerate}
 \end{multicols}
 
-
 #### Chapter 9 - Distribution of the Sample Mean {-}
-
 
 []{#ex91a}
 
 #### [Exercise 9.1](#ex91q) {-}
 
-\begin{multicols}{3}
 \begin{enumerate}
     \item
     \begin{enumerate}
         \item
+        \begin{multicols}{3}
         \begin{enumerate}
-            \item $0.3821$
-            \item $0.4404$
+            \item $\text{P}(X>\text{25.2})=\text{0.3821}$
+            \item $\text{P}(X<\text{23.4})=\text{0.4404}$
         \end{enumerate}
+        \end{multicols}
         \item
+        \begin{multicols}{3}
         \begin{enumerate}
-            \item $N(24,\tfrac{4^2}{3})$
-            \item $0.3015$
-            \item $0.3974$
+            \item $\overline{X}\sim \text{N}\left(\text{24},\dfrac{\text{4}^2}{\text{3}}\right)$
+            \item $\text{P}(\overline{X}>\text{25.2})=\text{0.3015}$
+            \item $\text{P}(\overline{X}<\text{23.4})=\text{0.3974}$
         \end{enumerate}
+        \end{multicols}
     \end{enumerate}
-    \columnbreak
-    \item $0.1922$
-    \item
-    \begin{enumerate}
-        \item $0.3085$
-        \item $0.1314$
-    \end{enumerate}
-    \item $0.0228$
-    \columnbreak
-    \item
-    \begin{enumerate}
-        \item $0.0082$
-        \item $0.3974$
-    \end{enumerate}
-    \item $0.2148$
-\end{enumerate}
-\end{multicols}
 
-\newpage
+
+
+    \item $\text{P}(\overline{X}<\text{5})=\text{0.1922}$
+
+    \item
+    \begin{enumerate}
+        \item $\text{P}(X>\text{30})=\text{0.3085}$
+
+        \item Assuming that the durations of the five interviews are independent,
+        $\text{P}(\overline{X}>\text{30})=\text{0.1314}$.
+    \end{enumerate}
+
+    \item $\text{P}(\overline{X}<\text{2.4})=\text{0.0228}$
+
+ 
+
+    \item
+    \begin{enumerate}
+        \item $\text{P}(X<\text{1})=\text{0.0082}$
+
+        \item Assuming that the amounts of food waste discarded on the seven days are independent,
+        $\text{P}(\overline{X}>\text{2})=\text{0.3974}$.
+
+        \item The amounts of food waste discarded on consecutive days may not be independent. For example, leftovers from one day may affect the amount discarded on the next day, and waste levels may differ systematically between weekdays and weekends.
+    \end{enumerate}
+
+    \item Assuming that all of the observed attempts are independent,
+    $\text{P}\left(\overline{X}_{\mathrm{H}}>\overline{X}_{\mathrm{L}}\right)=\text{0.2148}$, where $\overline{X}_{\mathrm{H}}$ and $\overline{X}_{\mathrm{L}}$ are the mean distances of the heptathletes and long-jump specialists respectively.
+\end{enumerate}
 
 []{#ex92a}
 
 #### [Exercise 9.2](#ex92q) {-}
 
-\begin{multicols}{3}
 \begin{enumerate}
     \item
     \begin{enumerate}
-        \item $\bar{X}\approx N(2.3,\tfrac{5^2}{40})$
-        \item $\bar{Y}\sim N(83,\tfrac{9}{25})$
-        \item $\bar{D}\sim N(126,\tfrac{10}{7})$
-        \item Comment.
+        \item Since $n=\text{40}>\text{20}$, the Central Limit Theorem can be invoked:
+        \(
+        \overline{X}\approx
+        \text{N}\left(\text{2.3},\dfrac{\text{5}^2}{\text{40}}\right).
+        \)
+
+        \item Since $Y$ is normally distributed:
+        \(
+        \overline{Y}\sim
+        \text{N}\left(\text{83},\dfrac{\text{9}}{\text{25}}\right).
+        \)
+
+        \item Since $D$ is normally distributed:
+        \(
+        \overline{D}\sim
+        \text{N}\left(\text{126},\dfrac{\text{10}}{\text{7}}\right).
+        \)
+
+        \item The distribution of $\overline{W}$ cannot be stated. The underlying population distribution is unknown and the sample size of 12 is not sufficiently large to invoke the Central Limit Theorem.
     \end{enumerate}
-    \columnbreak
-    \item $0.9857$
-    \item $0.0071$
-    \item $0.1038$
-    \columnbreak
-    \item $0.3758$
+
+ 
+
+    \item $\text{P}(\overline{A}<\text{20})=\text{0.9857}$
+
+    \item $\text{P}(\overline{B}>\text{250})=\text{0.0071}$
+
+    \item $\text{P}(\overline{X}<\text{1})=\text{0.1038}$
+
+
+
+    \item For the rounded sample mean to be 78 grams:\(
+    \text{P}(\text{77.5}\leqslant\overline{X}<\text{78.5})
+    =\text{0.3758}.
+    \)
     \item
     \begin{enumerate}
-        \item[(b)] $0.0526$
+        \item The distribution of individual fill volumes is unknown, so the information given is insufficient to calculate the required probability for a single fill.
+
+        \item $\text{P}(\overline{X}<\text{40})=\text{0.0526}$
+
+        \item The distribution of individual fill volumes is unknown. Since the $n=\text{32}>\text{20}$, the Central Limit Theorem can be invoked to treat the sampling distribution of the sample mean as approximately normal.
     \end{enumerate}
 \end{enumerate}
-\end{multicols}
 
 []{#re9a}
 
 #### [Chapter 9 Review Exercise](#re9q) {-}
 
-\begin{multicols}{3}
 \begin{enumerate}
     \item
+    \begin{multicols}{2}
     \begin{enumerate}
-        \item $\bar{X}\sim N(15,\tfrac{3^2}{8})$
-        \item $0.9706$
+        \item $\overline{X}\sim
+        \text{N}\left(\text{15},\dfrac{\text{3}^2}{\text{8}}\right)$
+
+        \item $\text{P}(\overline{X}<\text{17})=\text{0.9706}$
     \end{enumerate}
-    \item $0.0125$
+    \end{multicols}
+
+    \item 
+    \(
+    \text{P}(\overline{X}>\text{3})=\text{0.0125}.
+    \)
+
     \item
     \begin{enumerate}
-        \item[(b)] $\bar{X}\approx N(600,\tfrac{70^2}{40})$
-        \item[(c)] $0.1489$
+        \item Although the distribution of individual water-consumption volumes is unknown, the Central Limit Theorem means that the sampling distribution of the mean volume consumed by random samples of 40 runners will be approximately normal.
+
+        \item $\overline{X}\approx
+        \text{N}\left(\text{600},\dfrac{\text{70}^2}{\text{40}}\right)$
+
+        \item $\text{P}(\text{610}<\overline{X}<\text{620})=\text{0.1489}$
     \end{enumerate}
-    \columnbreak
+
+
     \item
+    \begin{multicols}{2}
     \begin{enumerate}
         \item
         \begin{enumerate}
-            \item $X\sim N(60,2^2)$
-            \item $0.3085$
+            \item $X\sim\text{N}\left(\text{60},\text{2}^2\right)$
+
+            \item $\text{P}(X<\text{59})=\text{0.3085}$
         \end{enumerate}
+
         \item
         \begin{enumerate}
-            \item $\bar{X}\sim N(60, \tfrac{2^2}{8})$
-            \item $0.0793$
+            \item $\overline{X}\sim
+            \text{N}\left(\text{60},\dfrac{\text{2}^2}{\text{8}}\right)$
+
+            \item $\text{P}(\overline{X}<\text{59})=\text{0.0793}$
         \end{enumerate}
-        \item Comment.
     \end{enumerate}
-    \columnbreak
+    \end{multicols}
+    \begin{enumerate}[resume]
+        \item If staff use the running total to decide which pie is selected next, the selections are no longer independent. This means the sampling distribution stated in part (b) may no longer be valid.
+    \end{enumerate}
+
     \item
     \begin{enumerate}
-        \item $X\sim Po(4.5)$
-        \item $0.1736$
-        \item $\bar{X}\approx N(4.5,\tfrac{4.5}{30})$
-        \item $0.0985$
+        \item $X\sim\text{Po}(\text{4.5})$
+
+        \item $\text{P}(X\leqslant\text{2})=\text{0.1736}$
+
+        \item 
+        \(
+        \overline{X}\approx
+        \text{N}\left(\text{4.5},\dfrac{\text{4.5}}{\text{30}}\right).
+        \)
+
+        \item $\text{P}(\overline{X}>\text{5})=\text{0.0985}$
     \end{enumerate}
 \end{enumerate}
-\end{multicols}
 
 \newpage
-
 
 #### Chapter 10 - An Introduction to Hypothesis Testing {-}
 
