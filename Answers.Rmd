@@ -2878,7 +2878,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     
     \item
     \begin{enumerate}
-        \item The test statistic is $-\text{0.48}$. A decision cannot be made without a specified significance level.
+        \item Since $\text{-0.48}>\text{-1.64}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that the population mean speed of cars has decreased from 33mph.
         
         \item Assume that the population standard deviation of car speeds remains unchanged at 16 miles per hour.
     \end{enumerate}
@@ -3456,7 +3456,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item 
     \begin{enumerate}
         \item The samples of mugs would not be random. Also, for appropriate use of a $p$-chart it is required that $np>5$ and $nq>5$. Here, $0.08\times 30=2.4<5$. 
-        \item Upper 2-sigma limit = 0.14265 and lower 2-sigma limit = 0.01735.
+        \item Upper 1-sigma limit = 0.11133 and lower 1-sigma limit = 0.04867.
         \item The process is under statistical control for the samples shown, as none of the WECO rules have been violated.
     \end{enumerate}
     \item 
@@ -3502,6 +3502,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item Upper 1-sigma limit $=0.926$ and lower 1-sigma limit $=0.834$.
         \item $0.88\leqslant \hat{p} \leqslant 1$
     \end{enumerate}
+    \item $0.0027$
 \end{enumerate}
 
 #### Chapter 14 - Chi-Squared Test for Association {-}

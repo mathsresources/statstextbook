@@ -53,7 +53,7 @@ However, if something occurs within the process that results in variation that i
 
 ### The Principle of a Control Chart {-}
 
-The control chart was invented in the 1920s by Walter Shewhart, who was working for a communications company whose engineers wanted to improve the reliability of their telephone transmission systems. His theory was based around the bell-shaped curve of the normal distribution.
+The control chart was invented in the 1920s by Walter Shewhart, who was working for a communications company whose engineers wanted to improve the reliability of their telephone transmission systems. His work made use of the statistical properties of sampling distributions, particularly the normal distribution.
 
 The Advanced Higher Statistics course covers two types of control charts:
 
@@ -62,18 +62,18 @@ The Advanced Higher Statistics course covers two types of control charts:
     \item A Shewhart $p$-chart for the sample \textbf{proportion}.
 \end{itemize}
 
-In either case, random samples from the process are taken at regular intervals and the sample means or sample proportions are plotted onto the control chart. A line on the chart is drawn to indicate the target value for the population mean or population proportion, as well as 1-sigma, 2-sigma and 3-sigma lines either side of the target value. The sigma limits are based on the process standard deviation and the sample size.
+In either case, random samples from the process are taken at regular intervals and the sample means or sample proportions are plotted onto the control chart. A line on the chart is drawn to indicate the target value for the population mean or population proportion, as well as 1-sigma, 2-sigma and 3-sigma lines either side of the target value. The sigma limits are based on the *standard error* of the sample statistic used.
 
 The 3-sigma (3$\sigma$) limits are often referred to as the *upper* and *lower control limits*, with the other limits called *warning lines*. The diagram below indicates the probability that a sample statistic falls within each set of limits, assuming the process is *in control* and certain conditions are met.
 
-Note that the 1$\sigma$, 2$\sigma$ and 3$\sigma$ limits are located one, two and three *standard errors of the sample statistic* from the centre line. Here, $\sigma$ does not represent the population standard deviation of individual observations.
+Note that the 1$\sigma$, 2$\sigma$ and 3$\sigma$ limits are located one, two and three standard errors of the sample statistic from the centre line. Here, $\sigma$ does not represent the population standard deviation of individual observations.
 
 \begin{center}
 \begin{tikzpicture}[scale=0.8,declare function={gaussy(\x,\y,\z)=1/(\y*sqrt(2*pi))*exp(-((\x-\z)^2)/(2*\y^2));}]
 \draw[smooth,domain=-4.8:4.8]  plot ({25*gaussy(\x,1.5,0)+11.2},\x);
     \draw[very thick] (0,0) -- (9,0);
     \node[above right] at (0,0) {$\mathbf{CL}$};
-    \node[below right] at (0,0) {Centre Line};
+    \node[below right] at (0,0) {Target value};
     \draw[very thick, dashed] (0,4.5) -- (9,4.5);
     \node[above right] at (0,4.5) {$\mathbf{UCL}$};
     \node[below right] at (0,4.5) {Upper Control Limit};
@@ -152,14 +152,14 @@ These rules help detect patterns that are unlikely to occur due to random variat
 
 ## Applying the WECO Rules
 
-Each rule must be carefully checked for to determine whether a process is *in statistical control*. If it is *not* in statistical control, it is often necessary to identify the relevant WECO rule and at which point this could be declared. The following examples focus on context-free control charts for the purpose of practising *applying the WECO rules*.
+Each rule must be carefully checked in order to determine whether a process is *in statistical control*. If it is *not* in statistical control, it is often necessary to identify the relevant WECO rule and at which point this could be declared. The following examples focus on context-free control charts for the purpose of practising *applying the WECO rules*.
 
 \begin{tcolorbox}[title=Example,colback=RoyalBlue!1!,colframe=RoyalBlue]
-\textbf{Problem:} For the control chart below, determine whether the process is in control. If it is out of control, identify at which sample this could be determined, with justification.
+\textbf{Problem:} For the control chart below, determine whether the process is in control. If it is out of control, identify at which sample this would be determined, with justification.
 
 \begin{center}
 \begin{tikzpicture}
-    \node[text width = 7.35cm] at (12,0) {\textbf{Solution:} The process is out of control, as two out of the three consecutive points (from samples 5 to 7) lie below the lower 2-sigma limit. The process could have been identified as out of control at sample 7.};
+    \node[text width = 7.35cm] at (12,0) {\textbf{Solution:} The process is out of control, as two out of the three consecutive points (from samples 5 to 7) lie below the lower 2-sigma limit. The process would be identified as out of control at sample 7.};
     \coordinate (A) at (0.6,0.3);
     \coordinate (B) at (1.2,1);
     \coordinate (C) at (1.8,-0.4);
@@ -422,10 +422,10 @@ The standard error of each sample mean obtained is given by $\dfrac{\sigma}{\sqr
 
 \vspace{-0.5cm}
 
-A control chart is created with horizontal lines indicating the population mean and each of the 6 sigma limits calculated. The sample mean for each of the samples drawn at regular intervals is plotted on the chart, and the *WECO rules* applied to determine if or when the production process is out of control. 
+A control chart is created with horizontal lines indicating the population mean (as the centre line) and each of the 6 sigma limits. The sample mean for each of the samples drawn at regular intervals is plotted on the chart, and the *WECO rules* applied to determine if or when the production process is out of control. 
 
 \begin{tcolorbox}[title=Example,colback=RoyalBlue!1!,colframe=RoyalBlue]
-\textbf{Problem:} A machine fills cans with mean mass 300 grams and standard deviation 5 grams of chopped tomatoes. Every hour a sample of 4 cans is taken, the masses of their contents measured, and the sample mean calculated before being added to an $x$-bar chart. 
+\textbf{Problem:} A machine fills tins of chopped tomatoes with mean mass 300 grams and standard deviation 5 grams. Every hour a sample of 4 is taken, the masses of their contents measured, and the sample mean calculated before being added to an $x$-bar chart. 
 
 \begin{center}
     \begin{tabular}{|c|c|c|c|c|c|c|c|c|}
@@ -623,7 +623,7 @@ A control chart is created with horizontal lines indicating the population mean 
 \end{center}
     \begin{enumerate}
         \item Calculate the 1-sigma limits for the $x$-bar chart.
-        \item Determine if the machine is under statistical control during this period.
+        \item Determine if the machine is in statistical control during this period.
         \item State an assumption required for the described use of the $x$-bar chart to be appropriate.
     \end{enumerate}
 \end{enumerate}
@@ -660,10 +660,13 @@ A control chart is created with horizontal lines indicating the population mean 
         \node[right] at (13,-2) {$=$ 130.4};
         \node[right] at (13,-3) {$=$ 123.6};
         \foreach \x in {1,3,...,11}{
-        \draw (0.7*\x,-3.5) -- (0.7*\x,-3.7) node[below] {\x am};
+        \node[below] at (0.7*\x,-3.7) {\x am};
         }
         \foreach \x in {1,3}{
-        \draw (0.7*\x+8.4,-3.5) -- (0.7*\x+8.4,-3.7) node[below] {\x pm};
+        \node[below] at (0.7*\x+8.4,-3.7) {\x pm};
+        }
+        \foreach \x in {1,2,...,16}{
+        \draw (0.7*\x+8.4,-3.5) -- (0.7*\x+8.4,-3.7);
         }
         \node[left] at (0,16*0.147) {160};
         \node[left] at (0,6*0.147) {150};
@@ -711,16 +714,16 @@ A control chart is created with horizontal lines indicating the population mean 
 \begin{enumerate}
     \item Show the calculation required to obtain the lower control limit shown on the chart.
 \end{enumerate}
-It can be determined from the control chart that the process is under statistical control for the duration of the times shown, since none of the WECO Rules have been broken.
+It can be determined from the control chart that the process is in statistical control for the duration of the times shown, since none of the WECO Rules have been broken.
 \begin{enumerate}[resume]
     \item State the range of possible values for the next sample mean, $\bar{x}$, to be taken at 5pm, such that the process would remain in statistical control.
 \end{enumerate}
-    \item A camera lens manufacturer uses an $x$-bar control chart to monitor the quality of copies of a particular model of lens which it produces. The resolution of the lenses are measured using \textit{MTF testing}, where a higher score indicates a higher resolution, which is desired. The manufacturer knows that the resolution of copies of the lens it produces varies, with a mean of 3600 and standard deviation of 120. Samples are taken at regular intervals, and their sample means plotted on the chart are below.
+    \item A camera lens manufacturer uses an $x$-bar control chart to monitor the quality of copies of a particular model of lens which it produces. The resolution of the lenses are measured using \textit{MTF testing}, where a higher score indicates a higher resolution, which is desired. The manufacturer knows that the resolution its lenses varies, with a mean of 3600 and standard deviation of 120. Samples are taken at regular intervals, and their sample means plotted on the chart are below.
     \begin{center}
     \begin{tikzpicture}[scale=0.8]
         \draw (0,-3.5) rectangle (12,3.5);
         \node at (6,-4.7) {sample number};
-        \node[rotate=90] at (-1.8,0) {resolution (MTF)};
+        \node[rotate=90] at (-1.8,0) {sample mean (MTF)};
         \node at (6,4) {$x$-bar chart for lens resolution};
         \draw[thick, densely dashed] (0.1,3) -- (11.9,3);
         \draw[dashed] (0.1,2) -- (11.9,2);
@@ -892,7 +895,7 @@ It can be determined from the control chart that the process is under statistica
 
 ## Shewhart \textit{p} Charts for a Proportion
 
-For some quality control processes the attribute of interest will be a *quality* rather than a numerical value, hence calculating a mean is not possible. For such cases, an $x$-bar chart is not appropriate. Such a *quality* typically takes the form of a binary outcome, such as *defective* or *not defective*. The *proportion* of products within each random sample (of size $n$) that take a particular outcome (such as *defective*) may instead be calculated, and a control chart for proportion, or $p$-chart, created.
+For some quality control processes the attribute of interest will be a *quality* rather than a numerical value. For such cases, calculating a mean is not possible and an $x$-bar chart is not appropriate. Such a *quality* typically takes the form of a binary outcome, such as *defective* or *not defective*. The *proportion* of products within each random sample (of size $n$) that take a particular outcome (such as *defective*) may instead be calculated, and a control chart for proportion, or $p$-chart, created.
 
 For $np>\text{5}$ and $nq>\text{5}$ the sampling distribution of the sample proportion may be described by $\hat{P}\approx \text{N}\left(p,\dfrac{pq}{n}\right)$.
 
@@ -902,8 +905,10 @@ Similarly, the $\text{1}\sigma$ and $\text{2}\sigma$ limits can be calculated re
 
 It should be noted that, depending on the value of $p$, it is not unusual for the lower control limit to be negative or the upper control limit to be greater than 1. When this happens the lower control limit should be given as 0 or the upper control limit given as 1.
 
+If no historical value of the population proportion has been suggested, then it may be appropriate to calculate an overall sample proportion $\hat{p}$ from initial data, to be used as an estimate for the population proportion $p$.
+
 \begin{tcolorbox}[title=Example,colback=RoyalBlue!1!,colframe=RoyalBlue]
-\textbf{Problem:} A machine produces packs of football stickers. 15\% of the packs are supposed to contain a \textit{`shiny'} sticker. Every 30 minutes a sample of 60 packs are taken and the number containing a `shiny' is counted, with the proportion for each sample plotted on a $p$-chart.
+\textbf{Problem:} A machine produces packs of football stickers. 15\% of the packs are supposed to contain a \textit{`shiny'} sticker. Every 30 minutes a random sample of 60 packs are taken and the number containing a `shiny' is counted, with the proportion for each sample plotted on a $p$-chart.
 
 \begin{center}
     \begin{tikzpicture}[scale=0.8]
@@ -965,8 +970,6 @@ $3\sigma$ limits: $p \text{ }\pm \text{ } \text{3}\times\sqrt{\dfrac{pq}{n}}=\te
 The process is out of statistical control at sample 11 as two out of three consecutive sample proportions (from 9 to 11) lie above the upper 2$\sigma$ limit. The process needs to be investigated.
 
 \end{tcolorbox}
-
-If no historical value of the population proportion has been suggested, then it may be appropriate to calculate an overall sample proportion $\hat{p}$ from initial data, to be used as an estimate for the population proportion $p$.
 
 \pagebreak
 
@@ -1038,7 +1041,7 @@ If no historical value of the population proportion has been suggested, then it 
         \draw[thick, densely dashed] (0.1,3) -- (11.9,3) node[right] {UCL};
         \draw[dashed] (0.1,2) -- (11.9,2) node[right] {$+$2$\sigma$};
         \draw[dashed] (0.1,1) -- (11.9,1) node[right] {$+$1$\sigma$};
-        \draw[thick] (0.1,0) -- (11.9,0) node[right] {target};
+        \draw[thick] (0.1,0) -- (11.9,0) node[right] {$p$};
         \draw[dashed] (0.1,-1) -- (11.9,-1) node[right] {$-$1$\sigma$};
         \draw[dashed] (0.1,-2) -- (11.9,-2) node[right] {$-$2$\sigma$};
         \draw[thick, densely dashed] (0.1,-8*0.32) -- (11.9,-8*0.32) node[right] {LCL};
@@ -1087,8 +1090,8 @@ If no historical value of the population proportion has been suggested, then it 
         \end{tikzpicture}
 \end{center}
     \begin{enumerate}[resume]
-        \item Calculate the 2-sigma limits for the $p$-chart.
-        \item Determine whether the manufacturing process is in statistical control.
+        \item Calculate the 1-sigma limits for the $p$-chart.
+        \item Determine whether the manufacturing process is in statistical control, giving a reason for your answer.
     \end{enumerate}
 \end{enumerate}
 
@@ -1219,7 +1222,7 @@ If no historical value of the population proportion has been suggested, then it 
         \draw[thick] (0.1,0) -- (11.9,0);
         \draw[dashed] (0.1,-1) -- (11.9,-1);
         \draw[dashed] (0.1,-2) -- (11.9,-2);
-        \draw[thick, densely dashed] (0.1,-13*0.2176) -- (11.9,-13*0.2176);
+        \draw[thick, densely dashed] (0.1,-12*0.2176) -- (11.9,-12*0.2176);
         \draw[thick] (0.1,-12*0.2176) -- (11.9,-12*0.2176);
         \node[left] at (13.2,3) {UCL};
         \node[left] at (13.2,2) {$+$2$\sigma$};
@@ -1227,10 +1230,7 @@ If no historical value of the population proportion has been suggested, then it 
         \node[left] at (13.2,-0.05) {target};
         \node[left] at (13.2,-1) {$-$1$\sigma$};
         \node[left] at (13.2,-2) {$-$2$\sigma$};
-        \node[left] at (13.2,-13*0.2176) {LCL};
-        \node[right] at (13,2) {$=$ 0.212};
-        \node[right] at (13,0) {$=$ 0.12};
-        \node[right] at (13,-2) {$=$ 0.028};
+        \node[left] at (13.2,-12*0.2176) {LCL};
         \foreach \x in {1,2,...,14}{
         \draw (0.8*\x,-3.5) -- (0.8*\x,-3.7) node[below] {\x};
         }
@@ -1239,7 +1239,6 @@ If no historical value of the population proportion has been suggested, then it 
         \node[left] at (0,3*0.2176) {0.15};
         \node[left] at (0,-2*0.2176) {0.10};
         \node[left] at (0,-7*0.2176) {0.05};
-        \node[left] at (0,-13*0.2176) {0.00};
         \node[left] at (0,-12*0.2176) {0.00};
 \coordinate (A) at (1*0.8,21.76*0.02*8-0.12*21.76);
 \coordinate (B) at (2*0.8,21.76*0.02*3-0.12*21.76);
@@ -1291,11 +1290,11 @@ If no historical value of the population proportion has been suggested, then it 
 ## [Review Exercise](#re18a) {-}
 
 \begin{enumerate}
-    \item Eggs are grouped according to size by a machine, and the eggs sorted into the \textit{medium} category are known to have a mean mass of 58 grams with standard deviation 3 grams. To monitor the performance of the machine, eight eggs are randomly selected every fifteen minutes and the mean mass for each sample recorded on an $x$-bar chart, shown below.
+    \item Eggs are grouped according to size by a machine, and the eggs sorted into the \textit{medium} category are known to have a mean mass of 58 grams with standard deviation 3 grams. To monitor the performance of the machine, eight medium eggs are randomly selected every fifteen minutes and the mean mass for each sample recorded on an $x$-bar chart, shown below.
 \begin{center}
     \begin{tikzpicture}[scale=0.8]
         \draw (0,-3.5) rectangle (12,3.5);
-        \node at (6,-4.7) {sample time};
+        \node at (6,-4.7) {sample number};
         \node[rotate=90] at (-1.8,0) {sample mean (g)};
         \node at (6,4) {$x$-bar chart for medium egg mass};
         \draw[thick, densely dashed] (0.1,3) -- (11.9,3);
@@ -1358,9 +1357,9 @@ If no historical value of the population proportion has been suggested, then it 
 \end{center}
 \begin{enumerate}
     \item Calculate the 2-sigma limits for the $x$-bar chart
-    \item Determine whether the process is under statistical control for the 16 samples shown.
+    \item Determine whether the process is in statistical control for the 16 samples shown.
 \end{enumerate}
-    \item A large company which employs tens of thousands of people uses $p$-charts to monitor its employee satisfaction. Each month, 50 employees are selected at random and asked to complete a short questionnaire, including being asked to rate their current satisfaction with their job. It is known that historically 88\% of employees respond that they are either \textit{satisfied} or \textit{very satisfied}. The results of the last 14 months data is below, which is found to be \textit{under statistical control}.
+    \item A large company which employs tens of thousands of people uses $p$-charts to monitor its employee satisfaction. Each month, 50 employees are selected at random and asked to complete a short questionnaire, including being asked to rate their current satisfaction with their job. It is known that historically 88\% of employees respond that they are either \textit{satisfied} or \textit{very satisfied}. The results for the last 14 months data is below, which is found to be \textit{in statistical control}.
     \begin{center}
     \begin{tikzpicture}[scale=0.8]
         \draw (0,-3.5) rectangle (12,3.5);
@@ -1399,11 +1398,11 @@ If no historical value of the population proportion has been suggested, then it 
 \coordinate (G) at (7*0.8,21.76*0.02*45-0.88*21.76);
 \coordinate (H) at (8*0.8,21.76*0.02*43-0.88*21.76);
 \coordinate (I) at (9*0.8,21.76*0.02*39-0.88*21.76);
-\coordinate (J) at (10*0.8,21.76*0.02*41-0.88*21.76);
+\coordinate (J) at (10*0.8,21.76*0.02*43-0.88*21.76);
 \coordinate (K) at (11*0.8,21.76*0.02*40-0.88*21.76);
 \coordinate (L) at (12*0.8,21.76*0.02*43-0.88*21.76);
-\coordinate (M) at (13*0.8,21.76*0.02*41-0.88*21.76);
-\coordinate (N) at (14*0.8,21.76*0.02*42-0.88*21.76);
+\coordinate (M) at (13*0.8,21.76*0.02*42-0.88*21.76);
+\coordinate (N) at (14*0.8,21.76*0.02*41-0.88*21.76);
         \draw[fill=black] (A) circle (2pt);
         \draw[fill=black] (B) circle (2pt);
         \draw[fill=black] (C) circle (2pt);
@@ -1423,8 +1422,9 @@ If no historical value of the population proportion has been suggested, then it 
 \end{center}
     \begin{enumerate}
         \item Calculate the 1-sigma limits for the control chart.
-        \item Given that the process remains to be in statistical control after the next month's data, state the range of possible values for the sample proportion $\hat{p}$ obtained from sample 15.
+        \item Given that the process remains in statistical control after the next month's data, state the range of possible values for the sample proportion $\hat{p}$ obtained from sample 15.
     \end{enumerate}
+    \item A company produces an $x$-bar chart to monitor a process in their factory. Assuming that the process is operating as intended, calculate the probability that, by random chance, the first sample taken results in sample mean outwith the $\pm3\sigma$control limits.
 \end{enumerate}
 
 \pagebreak
