@@ -333,6 +333,12 @@ ui <- fluidPage(
       h4("Statistical Control"),
 
       checkboxInput(
+        "stopOutOfControl",
+        "Stop When Out of Control",
+        value = TRUE
+      ),
+
+      checkboxInput(
         "weco",
         "WECO Rule Check",
         FALSE
@@ -439,15 +445,16 @@ server <- function(input, output, session) {
   }
 
 
-  # ----------------------------------------
+  # ==========================================
   # ANIMATION FUNCTION
-  # ----------------------------------------
+  # ==========================================
 
   animateSample <- function(token, k, total, delay) {
 
     later::later(function() {
 
       # Ignore callbacks from previous animations
+
       if (isolate(animationToken()) != token) {
         return()
       }
@@ -457,25 +464,78 @@ server <- function(input, output, session) {
       }
 
       # Do not advance while paused
+
       if (isTRUE(isolate(paused()))) {
         return()
       }
 
+      # Plot the next sample
+
       shown(k)
 
-      if (k >= total) {
-        running(FALSE)
-        return()
+
+      # ======================================
+      # AUTOMATIC WECO STOP
+      # ======================================
+
+      # Only stop automatically when
+      # Exam Question mode is OFF.
+
+      if (isTRUE(isolate(input$stopOutOfControl))) {
+
+        p <- isolate(parameters())
+
+        x <- isolate(samples())[seq_len(k)]
+
+        # Convert sample means to Z-scores
+
+        z <- (x - p$mu) / p$se
+
+        # Check all four WECO rules
+
+        result <- checkRules(z)
+
+        # Stop if any rule has been violated
+
+        if (length(result$rules) > 0) {
+
+          running(FALSE)
+
+          return()
+
+        }
+
       }
 
-      # Remaining samples appear over 4 seconds,
-      # with exponentially decreasing intervals.
+
+      # ======================================
+      # END OF SAMPLING
+      # ======================================
+
+      if (k >= total) {
+
+        running(FALSE)
+
+        return()
+
+      }
+
+
+      # ======================================
+      # ANIMATION TIMING
+      # ======================================
+
+      # Remaining samples appear over
+      # approximately four seconds,
+      # with exponentially decreasing delays.
 
       rates <- exp(
-        -2.5 * (0:(total - 2)) / max(1, total - 1)
+        -2.5 * (0:(total - 2)) /
+          max(1, total - 1)
       )
 
       nextDelay <- 4 * rates[k] / sum(rates)
+
 
       animateSample(
         token,
