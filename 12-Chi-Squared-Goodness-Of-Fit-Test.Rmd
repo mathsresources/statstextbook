@@ -44,7 +44,7 @@ If the null hypothesis is reject it should be concluded that there is sufficient
 \pagebreak
 
 \begin{centering}
-\tcbset{width=15cm}
+\tcbset{width=15.5cm}
 \begin{tcolorbox}[adjusted title=For a $\chi^{\text{2}}$ goodness-of-fit test:, halign title = center,colback=red!5,colframe=red!70!black, halign = center]
 Test statistic: $\chi^{\text{2}}=\cfrac{(O_\text{1}-E_\text{1})^\text{2}}{E_\text{1}}+\cfrac{(O_\text{2}-E_\text{2})^\text{2}}{E_\text{2}}+...+\cfrac{(O_n-E_n)^\text{2}}{E_n}=\sum{\cfrac{(O_i-E_i)^\text{2}}{E_i}}$
 \end{tcolorbox}
@@ -328,7 +328,7 @@ Test statistic: $\chi^{\text{2}}=\frac{(\text{33}-\text{30})^\text{2}}{\text{30}
 
 \vspace{0.3cm}
 
-Critical value: $\chi^{\text{2}}=\text{9.210}$
+Critical value: $\chi^{\text{2}}_{\text{}}=\text{9.210}$
 \hspace{6.5cm}
 \begin{tikzpicture}[overlay,
     declare function={

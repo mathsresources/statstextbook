@@ -3311,7 +3311,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item 
     \begin{enumerate}
         \item $+1\sigma=231.79$, $-1\sigma=228.21$
-        \item The process is out of statistical control since, from samples 9 to 11, two of the three samples lie above the upper 2-sigma limit. The process should have been stopped after sample 11.
+        \item The process is out of statistical control since, from samples 9 to 11, two of the three samples lie above the upper 2-sigma limit. The process should have been investigated after sample 11.
         \item A required assumption is that the samples of bottles are random.
     \end{enumerate}
     \item 
@@ -3455,7 +3455,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{multicols}
     \item 
     \begin{enumerate}
-        \item The samples of mugs would not be random. Also, for appropriate use of a $p$-chart it is required that $np>5$ and $nq>5$. Here, $0.08\times 30=2.4<5$. 
+        \item The samples of mugs would not be random. Also, for appropriate use of a $p$-chart it is required that $np>5$ and $nq>5$. Here, $0.08\times 30=2.4<5$, so a $p$-chart is not appropriate. 
         \item Upper 1-sigma limit = 0.11133 and lower 1-sigma limit = 0.04867.
         \item The process is under statistical control for the samples shown, as none of the WECO rules have been violated.
     \end{enumerate}
@@ -3515,7 +3515,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item $3.436>2.706$, reject $\text{H}_0$
     \item $0.807<3.841$, do not reject $\text{H}_0$
     \item $4.121>2.706$, reject $\text{H}_0$
-    \item $0.0465<5.991$, do not reject $\text{H}_0$
+    \item $0.0456<5.991$, do not reject $\text{H}_0$
     \item $0.282<11.345$, do not reject $\text{H}_0$
 \end{enumerate}
 
@@ -3524,7 +3524,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 #### [Exercise 14.2](#ex142q) {-}
 
 \begin{enumerate}
-    \item $3.328>7.815$, do not reject $\text{H}_0$
+    \item $2.933<5.991$, do not reject $\text{H}_0$
+    \item $3.328<7.815$, do not reject $\text{H}_0$
     \item $15.737>12.592$, reject $\text{H}_0$
     \item $25.106>4.605$, reject $\text{H}_0$
 \end{enumerate}
@@ -3550,16 +3551,81 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 #### Chapter 15 - Two-Sample Parametric Tests {-}
 
 
-
-
 []{#ex151a}
 
 #### [Exercise 15.1](#ex151q) {-}
 
 
+\begin{enumerate}
+    \item
+    \begin{enumerate}
+        \item $H_0:\mu_\text{A}=\mu_\text{B}$ and $H_1:\mu_\text{A}\ne\mu_\text{B}$.
+
+        \item $z=\dfrac{\text{87}-\text{92}}{\sqrt{\dfrac{\text{7}^2}{\text{11}}+\dfrac{\text{5}^2}{\text{13}}}}=-\text{1.98}$
+
+        \item Since $-\text{1.98}<-\text{1.96}$, reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is sufficient evidence to suggest that the population means of A and B are different.
+    \end{enumerate}
+
+    \item Assume that customer spending at both supermarkets is normally distributed.\newline
+    Since $\text{1.37}<\text{1.64}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that the population mean customer spend at Thyme to Shop is greater than at The Food Maze.
+
+    \item
+    \begin{enumerate}
+        \item Assume that the fuel efficiency of both models is normally distributed.
+
+        \item Since $-\text{3.04}<-\text{1.64}$, reject $\text{H}_{\text{0}}$ at the 10\% level of significance. There is sufficient evidence to suggest that the population mean fuel efficiency differs between the Ugo and Theiris models.
+    \end{enumerate}
+
+    \item Since $\text{1.68}<\text{1.96}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that the population mean waiting times for food differ between the Edinburgh and Glasgow branches.
+
+    \item
+    \begin{enumerate}
+        \item Both sample sizes are greater than 20, so the Central Limit Theorem can be invoked. The sampling distributions of the sample means may therefore be treated as approximately normal, even though the underlying population distributions are unknown.
+
+        \item Since $-\text{3.69}<-\text{2.33}$, reject $\text{H}_{\text{0}}$ at the 1\% level of significance. There is sufficient evidence to suggest that teenagers who use their phones in the hour before bed have a lower population mean sleep quality score than those who do not.
+    \end{enumerate}
+\end{enumerate}
+
+
 []{#ex152a}
 
 #### [Exercise 15.2](#ex152q) {-}
+
+\begin{enumerate}
+    \item Since $\text{1.02}<\text{1.64}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that Brand B's textbooks contain a higher proportion of incorrect printed answers than Brand A's.
+
+    \item Since $-\text{1.87}>-\text{1.96}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that the population proportions of holidaymakers who read books whilst on holiday differ between the two age groups.
+
+    \item Since $-\text{0.46}>-\text{1.64}$, do not reject $\text{H}_{\text{0}}$ at the 10\% level of significance. There is insufficient evidence to suggest that the population proportions of customers rating their experience as positive differ between the two train services.
+
+    \item
+    \begin{enumerate}
+        \item For the airport branch, $n_\text{1}\hat{p}_\text{1}=\text{52}>5$ and $n_\text{1}\hat{q}_\text{1}=\text{88}>5$.\newline
+        For the city centre branch, $n_\text{2}\hat{p}_\text{2}=\text{68}>5$ and $n_\text{2}\hat{q}_\text{2}=\text{85}>5$.\newline
+        The conditions for a normal approximation are therefore satisfied.
+
+        \item Since $-\text{1.27}>-\text{1.96}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that the population proportions of customers using a loyalty card differ between the airport and city centre branches.
+    \end{enumerate}
+
+    \item Assume that both samples of Dollar residents are random.\newline
+    Assume that the two samples are independent of one another.\newline
+    Since $\text{2.04}>\text{1.64}$, reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is sufficient evidence to suggest that a higher proportion of Dollar residents have visited Islay than Orkney.
+
+    \item
+    \begin{enumerate}
+        \item $\hat{p}_\text{nonnative}=\text{0.1592}$
+
+        \item $H_0:p_\text{nonnative}=p_\text{native}$ and $H_1:p_\text{nonnative}>p_\text{native}$.
+
+        \item $\hat{p}=\text{0.1265625}$
+
+        \(
+        z=\dfrac{\dfrac{\text{46}}{\text{289}}-\dfrac{\text{35}}{\text{351}}}{\sqrt{\text{0.1265625}\times\text{0.8734375}\left(\dfrac{\text{1}}{\text{289}}+\dfrac{\text{1}}{\text{351}}\right)}}=\text{2.25}
+        \)
+
+        \item Since $\text{0.0122}<\text{0.05}$, reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is sufficient evidence to suggest that the non-native species of tree is more likely to be affected by the disease than the native species.
+    \end{enumerate}
+\end{enumerate}
 
 
 []{#ex153a}
@@ -3567,16 +3633,86 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 #### [Exercise 15.3](#ex153q) {-}
 
 
+\begin{enumerate}
+    \item
+    \begin{enumerate}
+        \item $H_0:\mu_\text{A}=\mu_\text{B}$ and $H_1:\mu_\text{A}\ne\mu_\text{B}$.
+
+        \item $s^2=\dfrac{(\text{11}-\text{1})\times\text{8}^2+(\text{13}-\text{1})\times\text{5}^2}{\text{11}+\text{13}-\text{2}}=\text{42.727}$
+
+        \(
+        t=\dfrac{\text{87}-\text{92}}{\sqrt{\text{42.727}}\sqrt{\dfrac{\text{1}}{\text{11}}+\dfrac{\text{1}}{\text{13}}}}=-\text{1.867}
+        \)
+
+        \item Since $-\text{1.867}>-\text{2.074}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that the population means of A and B are different.
+    \end{enumerate}
+
+    \item Since $\text{0.903}<\text{1.796}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that the population mean fuel efficiency is higher when driving without air conditioning.
+
+    \item Assume that the population variances of the masses of coffee in bags from the two companies are equal.\newline
+    Since $\text{3.274}>\text{1.782}$, reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is sufficient evidence to suggest that the population mean mass of coffee in Brewhemian Rhapsody bags is greater than that in The Bean Supremacy bags.
+
+    \item Assume that the effectiveness scores for both populations are normally distributed.\newline
+    Assume that the population variances of the effectiveness scores are equal.\newline
+    Since $-\text{2.762}<-\text{2.552}$, reject $\text{H}_{\text{0}}$ at the 2\% level of significance. There is sufficient evidence to suggest that the population mean effectiveness scores differ between the two painkillers.
+
+    \item Since $-\text{3.440}<-\text{2.228}$, reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is sufficient evidence to suggest that the population mean time taken to run 5km differs between hockey and rugby players.
+\end{enumerate}
+
 []{#ex154a}
 
 #### [Exercise 15.4](#ex154q) {-}
+
+\begin{enumerate}
+    \item
+    \begin{enumerate}
+        \item $H_0:\mu_d=0$ and $H_1:\mu_d\ne0$.
+
+        \item Taking differences as Observation 1 minus Observation 2 gives $\text{4},\text{8},\text{4},-\text{5},\text{0},\text{1}$.\newline
+        $\bar{d}=\text{2}$, $s_d=\text{4.427}$ and $n=\text{6}$.
+
+        \(
+        t=\dfrac{\text{2}-\text{0}}{\dfrac{\text{4.427}}{\sqrt{\text{6}}}}=\text{1.107}
+        \)
+
+        \item Since $\text{1.107}<\text{2.571}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that the population mean difference between the two observations is not zero.
+    \end{enumerate}
+
+    \item Since $\text{1.253}<\text{1.440}$, do not reject $\text{H}_{\text{0}}$ at the 10\% level of significance. There is insufficient evidence to suggest that the population mean times tables score has improved following use of the digital homework platform.
+
+    \item Since $\text{2.393}>\text{2.365}$, reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is sufficient evidence to suggest that the population mean time taken to complete a 5000m run differs between running with and without consuming energy gels beforehand.
+
+    \item $t=\text{1.722}$
+
+    Since $\text{0.06798}<\text{0.1}$, reject $\text{H}_{\text{0}}$ at the 10\% level of significance. There is sufficient evidence to suggest that the population mean mass of red kites in the region has increased over the year.
+\end{enumerate}
 
 
 []{#re15a}
 
 #### [Chapter 15 Review Exercise](#re15q) {-}
 
+\begin{enumerate}
+    \item Since $\text{0.802}<\text{1.771}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that the population mean density of fence posts from the new supplier is lower than that of posts from the old supplier.
 
+    \item
+    \begin{enumerate}
+        \item For fifth year pupils, $n_\text{1}\hat{p}_\text{1}=\text{14}>5$ and $n_\text{1}\hat{q}_\text{1}=\text{17}>5$.\newline
+        For sixth year pupils, $n_\text{2}\hat{p}_\text{2}=\text{11}>5$ and $n_\text{2}\hat{q}_\text{2}=\text{16}>5$.\newline
+        The conditions for a normal approximation are therefore satisfied.
+
+        \item Since $\text{0.34}<\text{2.58}$, do not reject $\text{H}_{\text{0}}$ at the 1\% level of significance. There is insufficient evidence to suggest that the population proportions of pupils attending maths support sessions differ between fifth and sixth year.
+    \end{enumerate}
+
+    \item Since $\text{2.647}>\text{1.860}$, reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is sufficient evidence to suggest that the population mean time taken to complete a 10km run is lower when wearing carbon plate running shoes than when wearing regular running shoes.
+
+    \item
+    \begin{enumerate}
+        \item Since $\text{3.26}>\text{1.28}$, reject $\text{H}_{\text{0}}$ at the 10\% level of significance. There is sufficient evidence to suggest that the population mean speed of cars travelling through the village has decreased since last year, supporting the council's claim.
+
+        \item The sample standard deviations are considerably different, at 4.3mph and 1.3mph. This casts doubt on the assumption of equal population variances required for the pooled two-sample $t$-test.
+    \end{enumerate}
+\end{enumerate}
 
 
 #### Chapter 16 - Wilcoxon Signed Rank Test {-}

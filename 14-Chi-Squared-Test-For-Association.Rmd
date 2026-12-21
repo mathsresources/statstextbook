@@ -1,10 +1,10 @@
 # Chi-Squared Test for Association
 
-Categorical variables can be described as *independent* if knowledge about one of the variables reveals nothing about the other. Another way of saying this is that there is **no association** between the variables. For example, knowing a person's *favourite colour* reveals nothing about whether or not they are *left-handed or right-handed*, and so there is no association between someone's favourite colour and their handedness. 
+Categorical variables can be described as *independent* if knowledge about one of the variables reveals nothing about the other. Another way of saying this is that there is **no association** between the variables. For example, it may be expected that there is no association between a person's *favourite colour* and their *handedness*.
 
-On the other hand, knowing whether or not someone *enjoys camping* is likely to help in predicting whether or not they *own a tent*, and so these variables are *not independent*. Another way of saying this is that there **is an association** between enjoying camping and owning a tent.
+On the other hand, knowing whether or not someone *enjoys camping* is likely to help in predicting whether or not they *own a tent*, and so these variables are likely to be *not independent*. This would mean that there **is an association** between enjoying camping and owning a tent.
 
-Suppose a researcher wishes to investigate whether there is a link between someone's *handedness* and whether they have colour vision deficiency (*CVD*), often known as *colour-blindness*. Data is obtained for a random sample of 800 people, and the data is displayed in a *contingency table*: 
+Suppose a researcher wishes to investigate whether there is an association between someone's *handedness* and whether they have colour vision deficiency (*CVD*), often known as *colour-blindness*. Data are obtained for a random sample of 800 people, and the data are displayed in a *contingency table*: 
 
 \begin{center}
 \begin{tabular}{ c | c c} 
@@ -32,9 +32,7 @@ The hypotheses for this test will be as follows:
 
 ## $\chi^\text{2}$ Test for Association
 
-The $\chi^\text{2}$ test for association is used to explore a possible *association* between *two categorical variables*, the data for which are typically displayed in a **contingency table**. 
-
-The hypotheses for this **non-parametric** test should be stated *in context* with reference to the *categorical variables*.
+The $\chi^\text{2}$ test for association is used to explore a possible *association* between *two categorical variables*, the data for which are typically displayed in a **contingency table**. The hypotheses for this **non-parametric** test should be stated *in context* with reference to the *categorical variables*.
 
 \vspace{0.3cm}
 
@@ -52,7 +50,7 @@ The hypotheses for this **non-parametric** test should be stated *in context* wi
 
 \vspace{0.3cm}
 
-The test uses the *same test statistic and conditions for validity* as the $\chi^\text{2}$ goodness-of-fit test, given on **page 6** of the Data Booklet. The decision rule also matches that for the goodness-of-fit test (stated in chapter 12). The calculation for degrees of freedom, however, is different.
+The test uses the *same test statistic and conditions for the expected values* as the $\chi^\text{2}$ goodness-of-fit test, given on **page 6** of the Data Booklet, and it is also required that the observations are *independent*, usually supported by random sampling. The decision rule also matches that for the goodness-of-fit test (stated in chapter 12). The calculation for degrees of freedom, however, is different.
 
 Returning to the data on handedness and colour-blindness, a $\chi^\text{2}$ test for association can now be performed. The first step is to include *marginal totals* for each row and column of the contingency table, as well as the total number of observations. The expected frequency for each cell can then be calculated by multiplying the corresponding row total and column total, and dividing by the grand total, as shown below:
 
@@ -157,9 +155,11 @@ Critical value: $\chi^\text{2}=\text{3.841}$
 \end{minipage}
 \end{figure}
 
+\vspace{-0.4cm}
+
 Since $\text{0.940}<\text{3.841}$, $\text{H}_\text{0}$ is not rejected at the 5\% level of significance.\newline There is insufficient evidence to suggest that there is an association between handedness and colour-blindness. 
 
-Note that whilst the $\chi^\text{2}$ test statistic is a measure of how well data fits a model of *no association* between the variables, the test for association does not show *evidence* of no association - it only assesses whether the data provides evidence of an association.
+Note that whilst the $\chi^\text{2}$ test statistic is a measure of how well data fits a model of *no association* between the variables, the test for association does not show *evidence* of no association - it only assesses whether the data provide evidence of an association.
 
 \pagebreak
 
@@ -399,7 +399,7 @@ Note that an equivalent conclusion would be that there is evidence to suggest th
       \end{tabularx}
     \end{center}
   Perform a $\chi^\text{2}$ test, at the 10\% level of significance, to assess whether there is evidence of an association between when a game is played and the result for the team.
-    \item A police service gives motorists caught speeding a choice between attending a speed awareness course and a fine together with points added to their licence. A random sample of such motorists has their records checked to see whether they committed a further offence in the following 12 months. The data is recorded in a contingency table:
+    \item A police service gives motorists caught speeding a choice between attending a speed awareness course and a fine together with points added to their licence. A random sample of such motorists has their records checked to see whether they committed a further offence in the following 12 months. The data are recorded in a contingency table:
     \begin{center}
       \begin{tabularx}{10.5cm}{>{\centering\arraybackslash}X|  >{\centering\arraybackslash}X >{\centering\arraybackslash}X } 
          & Awareness course & Fine and points\\ 
@@ -409,7 +409,7 @@ Note that an equivalent conclusion would be that there is evidence to suggest th
       \end{tabularx}
     \end{center}
   Carry out a non-parametric test, at the 5\% level of significance, to determine if there is an association between the choice of speeding penalty and whether a further speeding offence is committed.
-  \item A sports scientist is studying the effects of caffeine on the performance of professional darts players. 40 players are each randomly allocated to be given either a \textit{caffeinated} or \textit{caffeine-free} drink, each identical in appearance and taste. They are then given one attempt to hit a bullseye on a dart board. The results are as follows:
+  \item A sports scientist is studying the effects of caffeine on the performance of professional darts players. 50 players are each randomly allocated to be given either a \textit{caffeinated} or \textit{caffeine-free} drink, each identical in appearance and taste. They are then given one attempt to hit a bullseye on a dart board. The results are as follows:
     \begin{center}
       \begin{tabularx}{7.5cm}{>{\centering\arraybackslash}X|  >{\centering\arraybackslash}X >{\centering\arraybackslash}X } 
          & Caffeinated & Caffeine-free\\ 
@@ -492,7 +492,7 @@ Assess at the 5\% level of significance whether there is evidence of an associat
 \end{tabular}
 \end{center}
 
-\textit{Since less than 80\% of expected values are at least 5, the last two columns should be combined.}
+\textit{Since fewer than 80\% of expected values are at least 5, the last two columns should be combined.}
 
 \begin{center}
 \begin{tabular}{ c | c c  c c | c c }
@@ -585,7 +585,7 @@ There is insufficient evidence to suggest that there is an association between t
 \end{center}
 Perform a hypothesis test to assess whether there is an association between voting habit and town of residence.
 \vspace{1cm}
-    \item Data is collected from a random sample of people living across the United Kingdom on how many teaspoons (\text{tsp}) of sugar they typically add to a cup of tea. The contingency table below shows the results:
+    \item Data are collected from a random sample of people living across the United Kingdom on how many teaspoons (\text{tsp}) of sugar they typically add to a cup of tea. The contingency table below shows the results:
     \begin{center}
     \begin{tabular}{c | c c c c c c | c c c c}
         Observed & 0 tsp & 1 tsp & 2 tsp & 3+ tsp & & Expected & 0 tsp & 1 tsp & 2 tsp & 3+ tsp\\
@@ -620,7 +620,7 @@ Perform a non-parametric test at the 10\% level of significance to assess whethe
 ## [Review Exercise](#re14a) {-}
 
 \begin{enumerate}
-    \item In statistician Ronald Fisher's 1935 book, `\textit{A Design of Experiments}', he details setting up a test to judge a claim made by the scientist Muriel Bristol: that she could tell whether milk was added to a cup \textit{before} tea, or \textit{after}. A statistics student, whose friend claims to only like tea when the milk is added first, decides to set up a similar experiment for herself, disbelieving that her friend can really tell the difference.\\[1em]
+    \item In statistician Ronald Fisher's 1935 book, `\textit{A Design of Experiments}', he details setting up a test to judge a claim made by the scientist Muriel Bristol: that she could tell whether milk was added to a cup \textit{before} tea, or \textit{after}. A statistics student, whose friend claims to be more likely to enjoy a cup of tea when the milk has been added first, decides to set up a similar experiment for herself, disbelieving that her friend can really tell the difference.\\[1em]
     Over the course of a term, she makes 24 cups of tea for her friend, each time randomly selecting whether the milk is added before or after. Her friend then states whether he likes it or not, without knowing which method was used. The results are shown in a contingency table:
     \begin{center}
 \begin{tabularx}{15cm}{ >{\centering\arraybackslash}X >{\centering\arraybackslash}X | >{\centering\arraybackslash}X|  >{\centering\arraybackslash}X |} 
@@ -655,7 +655,7 @@ Perform a non-parametric test at the 10\% level of significance to assess whethe
         Feed B & 13 & 18 & 5 
     \end{tabular}
     \end{center}
-    Computer output for a hypothesis test conducted on this data is shown below:\\[0.5em]
+    Computer output for a hypothesis test conducted on this data are shown below:\\[0.5em]
     \texttt{chi-squared test for association}\\
     \texttt{n = 71}\qquad \qquad \texttt{df = 2}\\
     \texttt{alternative hypothesis: there is an association between the variables}\\
