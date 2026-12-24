@@ -317,12 +317,12 @@ Since $\text{P}(D\mid E) = \text{P}(D)$, events $D$ and $E$ are independent.
     \begin{enumerate}
     \begin{multicols}{2}
         \item A person is selected at random in a survey:
-        \begin{itemize}
+        \begin{itemize}[leftmargin=30pt]
             \item X: They were born in January.
             \item Y: They work in an office.
         \end{itemize}
         \item A mechanic is inspecting a car's tyre treads:
-        \begin{itemize}
+        \begin{itemize}[leftmargin=30pt]
             \item X: The front tyres have low tread.
             \item Y: The rear tyres have low tread.
         \end{itemize}
@@ -333,19 +333,19 @@ Since $\text{P}(D\mid E) = \text{P}(D)$, events $D$ and $E$ are independent.
     \begin{enumerate}
     \begin{multicols}{3}
         \item $A$ and $B$ given:
-        \begin{itemize}
+        \begin{itemize}[leftmargin=30pt]
             \item $\text{P}(A)=\text{0.3}$
             \item $\text{P}(B)=\text{0.8}$
             \item $\text{P}(A\cap B)=\text{0.16}$
         \end{itemize}
         \item $X$ and $Y$ given:
-        \begin{itemize}
+        \begin{itemize}[leftmargin=30pt]
             \item $\text{P}(X)=\frac{3}{4}$
             \item $\text{P}(Y)=\frac{7}{12}$
             \item $\text{P}(X\cap Y)=\frac{7}{16}$
         \end{itemize}
         \item $M$ and $N$ given:
-        \begin{itemize}
+        \begin{itemize}[leftmargin=30pt]
             \item $\text{P}(M\cup N)=\text{0.67}$
             \item $\text{P}(\overline{M})=\text{0.55}$
             \item $\text{P}(M\cap N)=\text{0.18}$
@@ -416,19 +416,19 @@ $\text{P}(\text{mutation}\cap \text{yellow}) = \text{P}(\text{mutation}) \times 
     \begin{enumerate}
     \begin{multicols}{3}
         \item $\text{P}(X\cap Y)$ given:
-        \begin{itemize}
+        \begin{itemize}[leftmargin=30pt]
             \item $\text{P}(X)=\text{0.4}$
             \item $\text{P}(Y)=\text{0.26}$
             \item $\text{P}(Y\mid X)=\text{0.18}$
         \end{itemize}
         \item $\text{P}(\text{blue}\cap \text{yellow})$ given:
-        \begin{itemize}
+        \begin{itemize}[leftmargin=30pt]
             \item $\text{P}(\text{blue})=\frac{\text{2}}{\text{3}}$
             \item $\text{P}(\text{yellow})=\frac{\text{1}}{\text{2}}$
             \item $\text{P}(\text{blue }|\text{ yellow})=\frac{\text{3}}{\text{4}}$
         \end{itemize}
         \item $\text{P}(E\cap F)$ given:
-        \begin{itemize}
+        \begin{itemize}[leftmargin=30pt]
             \item $E$ and $F$ are independent
             \item $\text{P}(E)=\text{0.82}$
             \item $\text{P}(\overline{F})=\text{0.7}$
@@ -447,7 +447,7 @@ $\text{P}(\text{mutation}\cap \text{yellow}) = \text{P}(\text{mutation}) \times 
     \item A large box in a maths classroom contains a number of calculators, with 85\% of them made by Arizona Instruments and the rest made by Calculo. 70\% of the calculators overall are working, whilst 80\% of those made by Calculo are working. Determine the probability that a calculator selected at random from the box is a working Calculo calculator.
     \item As part of an analysis of a large company's vulnerability to a cyber attack, it is found that 16\% of company-issued employee laptops have out-of-date antivirus protection, whilst 24\% are only protected by a weak password. Of those with out-of-date antivirus protection, 60\% are only protected by a weak password.\\[1em] If a laptop is selected at random, determine the probability that it both has out-of-date antivirus protection and is only protected by a weak password.
     \item Given:
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item $\text{P}(\overline{\text{pink}})=\text{0.5}$
         \item $\text{P}(\overline{\text{pink}}\text{ }|\text{ }\overline{\text{blue}})=\text{0.4}$
         \item $\text{P}(\overline{\text{pink}}\cap \overline{\text{blue}})=\text{0.32}$
@@ -519,14 +519,14 @@ $\text{P}(\text{garage }|\text{ garden}) = \dfrac{\text{P}(\text{garden }|\text{
     \begin{enumerate}
     \begin{multicols}{2}
     \item Events $X$ and $Y$ are such that:\\[0.5em]
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item $\text{P}(X)=\text{0.7}$
         \item $\text{P}(Y)=\text{0.6}$
         \item $\text{P}(Y\mid )=\text{0.5}$\\[0.5em]
     \end{itemize}
     Calculate $\text{P}(X\mid Y)$.
     \item For events $V$ and $W$:\\[0.5em]
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item $\text{P}(W)=\frac{\text{4}}{\text{5}}$
         \item $\text{P}(\overline{V})=\frac{\text{1}}{\text{3}}$
         \item $\text{P}(W\mid V)=\frac{\text{3}}{\text{4}}$\\[0.5em]
@@ -543,14 +543,14 @@ $\text{P}(\text{garage }|\text{ garden}) = \dfrac{\text{P}(\text{garden }|\text{
         \item Calculate $\text{P}(\overline{M}\mid N)$.
     \end{enumerate}
     \item An MOT test is an annual examination of cars and other vehicles required to check they are roadworthy. 83\% of the vehicles a local garage performs MOT tests on are cars, whilst the rest are vans. Considering only the first MOT test performed on each vehicle, before any repairs are carried out:
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item 15\% of all tests result in a fail
         \item Cars account for 86\% of all failed tests.
     \end{itemize}
     Determine the proportion of cars that \textit{pass} their first MOT.
     \item A region has access to a local radio station, \textit{Pacific 525}, as well as a number of national stations. When a resident of the region directs their car radio to automatically find a station, the probability that it will connect to \textit{Pacific 525} is 0.64, otherwise it will instead connect to a national station. 72\% of the time, when their car automatically connects there will be music playing.\\[1em] When their car radio connects to \textit{Pacific 525} the probability music will be playing is 0.84. If the car radio connects to a station and music is playing, determine the probability that the station is \textit{Pacific 525}.
     \item Events $E$ and $F$ are such that:
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item $\text{P}(\overline{F}\mid E)=\text{0.23}$.
         \item $\text{P}(F)=\text{0.87}$.
         \item $\text{P}(\overline{E})=\text{0.09}$.
@@ -702,14 +702,14 @@ The advantage of tree diagrams, for questions where they are suitable, is that t
 
 \begin{enumerate}
     \item A UK-based car company makes a special edition model with a colour choice of blue or yellow. It sells cars both within the UK as well as exporting to Europe. 
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item 72\% of the special edition models manufactured by the company are blue.
         \item The rest are yellow.
         \item 84\% of the blue cars are sold within the UK and 95\% of the yellow cars are sold within the UK.
     \end{itemize}
     Calculate the probability that a randomly selected special edition model is sold within the UK.
     \item A large number of trees are planted as part of a tree-planting project.
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item Three-quarters of trees are oak.
         \item The rest are alder trees.
         \item The probability of an oak tree failing is 0.356.
@@ -718,7 +718,7 @@ The advantage of tree diagrams, for questions where they are suitable, is that t
     Calculate the probability that a tree randomly selected for observation survives.
     \item The star striker for a football team has a probability of 0.7 of scoring in any given game. When they score, the probability that the team goes on to win is 0.8, whilst when they don't score, the probability of a win drops to 0.45. Calculate the probability that the team wins a randomly chosen game.
     \item When Betty hears a song on the radio:
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item The probability that it is a song she knows is 0.8.
         \item When she knows it, the probability that it is a song she likes is 0.6.
         \item When she doesn't know it, the probability she will like it is 0.3.
@@ -824,7 +824,7 @@ It may be surprising that such a high proportion of positives are false positive
 
 \begin{enumerate}
     \item A company sends customers' orders by either regular or express delivery.
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item 35\% of orders are sent by express delivery.
         \item Of those sent by express delivery, 98\% arrive undamaged.
         \item 91\% of the orders sent by regular deliveries arrive undamaged.
@@ -863,7 +863,7 @@ It may be surprising that such a high proportion of positives are false positive
 \begin{enumerate}
     \itemsep2em
     \item Events $E$ and $F$ are such that:
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item $\text{P}(F\cap E)=\text{0.7}$
         \item $\text{P}(\overline{E})=\text{0.2}$
         \item $E$ and $F$ are exhaustive.

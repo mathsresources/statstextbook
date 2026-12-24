@@ -15,15 +15,19 @@ In probability theory, A *random experiment* is a repeatable process whose possi
 
 For example, in the context of rolling a fair six-sided die:
 
-- the procedure of rolling the die and observing the result is a **random experiment**.
+\begin{itemize}[leftmargin=30pt]
 
-- each roll of the die may be referred to as a **trial**.
+\item the procedure of rolling the die and observing the result is a \textbf{random experiment}.
 
-- the **sample space** consists of a list of all of the possible **outcomes**: $\{\text{1},\text{2},\text{3},\text{4},\text{5},\text{6}\}$
+\item each roll of the die may be referred to as a \textbf{trial}.
 
-- the **probability** of rolling a $5$ is $\frac{\text{1}}{\text{6}}$ since *in the long run* it can be expected to occur $\frac{\text{1}}{\text{6}}$ of the time.
+\item the \textit{sample space} consists of a list of all of the possible \textbf{outcomes}: $\{\text{1},\text{2},\text{3},\text{4},\text{5},\text{6}\}$
 
-- a possible **event** of interest may be that the outcome is *prime*: $\{\text{2},\text{3},\text{5}\}$ 
+\item the \textbf{probability} of rolling a $5$ is $\frac{\text{1}}{\text{6}}$ since \textit{in the long run} it can be expected to occur $\frac{\text{1}}{\text{6}}$ of the time.
+
+\item a possible \textbf{event} of interest may be that the outcome is \textit{prime}: $\{\text{2},\text{3},\text{5}\}$ 
+
+\end{itemize}
 
 #### Probability notation {-}
 

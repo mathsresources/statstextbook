@@ -968,7 +968,7 @@ There are two main types of summary statistic: those that describe the \textit{c
 
 The three main measures of *location* may already be familiar. Each is sometimes called an *average*, but this word can be ambiguous. It is therefore better to specify whether the mode, median or mean is being used.
 
-\begin{itemize}
+\begin{itemize}[leftmargin=30pt]
     \item \textbf{Mode}: the most frequently occurring value.
     \item \textbf{Median}: the middle value after the data has been put into numerical order.
     \item \textbf{Mean}: the sum of the values divided by the number of values.
@@ -1019,7 +1019,7 @@ The three main measures of *location* may already be familiar. Each is sometimes
 
 Several measures of *spread* are commonly used. The *range* is simple to calculate but uses only the two most extreme values. In this course, particular attention will be given to the interquartile range, variance and standard deviation.
 
-\begin{itemize}
+\begin{itemize}[leftmargin=30pt]
     \item \textbf{Interquartile range}: the difference between the upper quartile and the lower quartile.
     \item \textbf{Variance}: a measure based on the \textit{squared differences} between the values and their mean.
     \item \textbf{Standard deviation}: the square root of the variance.
@@ -1744,7 +1744,7 @@ As well as considering whether the underlying population distribution of data ap
 \begin{tcolorbox}[title=Example,colback=RoyalBlue!1!,colframe=NavyBlue]
 \textbf{Problem:} An environmental scientist collected water samples from a number of rivers in a region to explore whether the concentration of a harmful chemical in the water has changed since farming practices used locally have changed. They are considering the following choices of hypothesis test:
 
-\begin{itemize}
+\begin{itemize}[leftmargin=30pt]
     \item A \textit{t-test}, the most appropriate choice if the data follow a normal distribution.
     \item A \textit{Wilcoxon signed-rank test}, appropriate if the data are distributed symmetrically.
 \end{itemize}
@@ -2005,10 +2005,10 @@ As well as considering whether the underlying population distribution of data ap
 
 When comparing two or more samples of data, a good starting point is to create suitable plots and obtain summary statistics. Differences and similarities should be noted, considering:
 
-\begin{itemize}
-    \item \textbf{Location} (for example, means, medians, or clear visual differences in centre)
-    \item \textbf{Spread} (for eaxmple, standard deviations, interquartile ranges, or clear visual differences in spread)
-    \item \textbf{Shape} (for example, symmetric, skewed, bimodal, bell-shaped)
+\begin{itemize}[leftmargin=30pt]
+    \item \textbf{Location} (such as means, medians, or clear visual differences in centre)
+    \item \textbf{Spread} (such as standard deviations, interquartile ranges, or clear visual differences in spread)
+    \item \textbf{Shape} (such as symmetric, skewed, bimodal, bell-shaped)
 \end{itemize}
 
 At this *exploratory* stage, it is again important to avoid drawing firm conclusions about the populations from which the sample data were drawn.
