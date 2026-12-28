@@ -84,7 +84,7 @@ Whilst the Sign Test is only concerned with the *number* of values that fall on 
 
 \textbf{Tied ranks:} Values that are equally distant from the median, $\eta$, share ranks. For example, if two values are equally far from $\eta$ when looking to assign rank 4, then they are each ranked 4.5, since $\frac{\text{4}+\text{5}}{\text{2}}=\text{4.5}$. If three values are equally distant from $\eta$ when assigning rank 7, then they are each ranked 8 since $\frac{\text{7}+\text{8}+\text{9}}{\text{3}}=\text{8}$.
 
-\begin{itemize}[itemsep=0pt]
+\begin{itemize}[itemsep=0pt,leftmargin=30pt]
     \item Ranks of values greater than the median are denoted as \textit{positive ranks}, and their total as $W_{+}$.
     \item Ranks of values less than the median are denoted as \textit{negative ranks}, and their total as $W_{-}$. 
 \end{itemize}
@@ -251,7 +251,7 @@ The Wilcoxon Signed Rank test is often used for small samples for which the Cent
 
 A suggested approach to obtaining $W_+$ and $W_-$ without a diagram is:
 
-\begin{itemize}[itemsep=0pt]
+\begin{itemize}[itemsep=0pt,leftmargin=30pt]
     \item \textbf{Subtract} $\eta$ from each value.
     \item Ignoring any \textbf{zeros}, assign ranks in ascending order by \textbf{absolute} value.
 \end{itemize}

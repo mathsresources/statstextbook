@@ -164,7 +164,7 @@ Note that whilst the $\chi^\text{2}$ test statistic is a measure of how well dat
 \pagebreak
 
 \begin{tcolorbox}[title=Example,colback=RoyalBlue!1!,colframe=RoyalBlue]
-\textbf{Problem:} Researchers working for an educational organisation wish to explore a possible connection between playing a musical instrument and learning a foreign language in school-age teenagers. They randomly select three schools within the region and then, within each school, select a number of S4 pupils to interview.\\[0.5em]
+\textbf{Problem:} Researchers randomly select 80 S4 pupils from schools across a region to investigate a possible association between playing a musical instrument and studying a modern language.\\[0.5em]
 During the interview, each pupil is asked whether or not they play at least one musical instrument, and whether or not they are studying at least one modern language at National 5 level. The results are summarised in the contingency table below:
 
 \vspace{0.3cm}
@@ -419,7 +419,7 @@ Note that an equivalent conclusion would be that there is evidence to suggest th
       \end{tabularx}
     \end{center}
     The sports scientist claims that this shows that caffeine has an effect on the performance of darts players. Perform a $\chi^\text{2}$ test of association to determine whether the data supports the claim, at the 10\% level of significance.
-    \item Some modern cameras allow greater control over the sound the shutter makes when taking a photograph; however, some photographers claim that for one particular model there is an association between the shutter mode used and autofocus performance. 90 photos are taken with this model using the three different shutter modes, and each photograph is carefully checked to see whether it was in focus or not.
+    \item Some modern cameras allow greater control over the sound the shutter makes when taking a photograph; however, some photographers claim that for one particular model there is an association between the shutter mode used and autofocus performance. 60 photos are taken with this model using the three different shutter modes, and each photograph is carefully checked to see whether it was in focus or not.
     \begin{center}
       \begin{tabularx}{9cm}{>{\centering\arraybackslash}X|  >{\centering\arraybackslash}X >{\centering\arraybackslash}X } 
          & In focus & Not in focus\\ 
@@ -446,9 +446,9 @@ Note that an equivalent conclusion would be that there is evidence to suggest th
 
 ## Combining Columns or Rows
 
-Where the conditions for validity for a $\chi^\text{2}$ test of association are not met, it may be still possible to carry out a test by *combining rows and/or columns*. It is generally advised to combine either:
+Where the conditions for validity for a $\chi^\text{2}$ test of association are not met, it may still be possible to carry out a test by *combining rows and/or columns*. It is generally advised to combine either:
 
-\begin{itemize}
+\begin{itemize}[leftmargin=30pt]
     \item Those rows or columns with the lowest expected frequencies.
     \item Those rows or columns which most naturally fit together.
 \end{itemize}
@@ -562,7 +562,7 @@ There is insufficient evidence to suggest that there is an association between t
 #### [Exercise 14.2](#ex142a) {-}
 
 \begin{enumerate}
-    \item A website invited visitors via a pop-up survey to indicate whether their experience of using the site's new layout was \textit{positive} or \textit{negative}. The website logged the device type (\textit{desktop} or \textit{mobile}) used by each visitor, as well as the outcome of the survey. Some users ignored the survey, and this data was also captured as \textit{NR} (no response). The results are shown in the table below:
+    \item A website invited visitors via a pop-up survey to indicate whether their experience of using the site's new layout was \textit{positive} or \textit{negative}. The website logged the device type (\textit{desktop} or \textit{mobile}) used by each visitor, as well as the outcome of the survey. Some users ignored the survey, and these data were also captured as \textit{NR} (no response). The results are shown in the table below:
     \begin{center}
         \begin{tabular}{ C{3cm} | C{1cm} C{1cm} C{1cm}} 
            & Positive & Negative & NR\\ 
@@ -635,7 +635,7 @@ Perform a non-parametric test at the 10\% level of significance to assess whethe
     \hline
 \end{tabularx}
 \end{center}
-    Perform a non-parametric hypothesis test to assess at the 10\% level of significance the evidence for an association between the order the milk is added in and whether her friend likes the tea.
+    Assume that the responses to the individual cups of team are independent. Perform a non-parametric hypothesis test to assess at the 10\% level of significance the evidence for an association between the order the milk is added in and whether her friend likes the tea.
     \item Two bird feeders are placed in a garden, with a different type of bird food in each: \textit{sunflower hearts} and \textit{mealworms}. The garden's owner observes the number of each species of bird that visit each of the two feeders over the course of a week:
     \begin{center}
     \begin{tabular}{c | c  c c c}
@@ -655,7 +655,7 @@ Perform a non-parametric test at the 10\% level of significance to assess whethe
         Feed B & 13 & 18 & 5 
     \end{tabular}
     \end{center}
-    Computer output for a hypothesis test conducted on this data are shown below:\\[0.5em]
+    Computer output for a hypothesis test conducted on these data are shown below:\\[0.5em]
     \texttt{chi-squared test for association}\\
     \texttt{n = 71}\qquad \qquad \texttt{df = 2}\\
     \texttt{alternative hypothesis: there is an association between the variables}\\

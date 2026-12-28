@@ -484,7 +484,7 @@ This is reasonable, since two cubes are drawn and 60\% of the cubes are red, giv
         \item Calculate $\mu$, the mean value of $M$.
     \end{enumerate}
     \item A game costs £4 to enter and consists of tossing a coin three times.
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item £8 is paid out if the coin comes up tails three times.
         \item £5 is paid out if the coin comes up tails exactly twice.
         \item £2 is paid out if the coin only comes up tails once.
@@ -715,7 +715,7 @@ Proof:
 
 Knowing the *expectation* and *variance* of random variables help statisticians better understand the *long-run* behaviour of repeated observations:
 
-\begin{itemize}
+\begin{itemize}[leftmargin=30pt]
     \item $\text{E}(X)=\mu_X$, the \textit{long-run mean} of the distribution of $X$.
     \item $\text{V}(X)=\sigma_X^\text{2}$, the \textit{variance} of the distribution of $X$.
 \end{itemize}

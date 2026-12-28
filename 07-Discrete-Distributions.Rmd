@@ -10,7 +10,7 @@ The above quote, attributed to the statistician George Box, highlights that no m
 
 In this chapter, three *discrete probability distributions* that can model real-life data will be introduced:
 
-\begin{itemize}
+\begin{itemize}[leftmargin=30pt]
     \item The Discrete Uniform Distribution
     \item The Binomial Distribution
     \item The Poisson Distribution
@@ -218,7 +218,7 @@ The previously stated values for the expectation and variance of $X$ and $Y$ can
         \item Find $\text{E}(\text{1}-\text{2}Y)$.
     \end{enumerate}
     \item Discrete, independent random variables $X$ and $Y$ are uniformly distributed such that:
-    \begin{itemize}
+    \begin{itemize}[leftmargin=30pt]
         \item $\text{P}(X=\text{1})<\text{P}(Y=\text{1})$
         \item $\text{E}(X-Y)=\text{2}$ and $\text{V}(X-Y)=\text{14}$
     \end{itemize}
@@ -265,7 +265,7 @@ If $X$ represents the number of heads shown then it is a *discrete random variab
 
 For the coin tosses above (assuming the coin is fair):
 
-\begin{itemize}[itemsep=0.5pt]
+\begin{itemize}[itemsep=0.5pt,leftmargin=30pt]
     \item There are a fixed number of trials ($n=\text{3}$).
     \item Each trial results in one of two outcomes: success (heads) or failure (tails).
     \item The outcome of each trial is independent (since one coin toss does not affect another).

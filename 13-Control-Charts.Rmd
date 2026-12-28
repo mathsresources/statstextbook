@@ -57,7 +57,7 @@ The control chart was invented in the 1920s by Walter Shewhart, who was working 
 
 The Advanced Higher Statistics course covers two types of control charts:
 
-\begin{itemize}
+\begin{itemize}[leftmargin=30pt]
     \item A Shewhart $x$-bar chart for the sample \textbf{mean}.
     \item A Shewhart $p$-chart for the sample \textbf{proportion}.
 \end{itemize}
@@ -139,7 +139,7 @@ The Western Electric Company Rules (*WECO Rules*) are commonly used to determine
 
 A process may be considered out of statistical control using the WECO Rules when:
 
-\begin{itemize}
+\begin{itemize}[leftmargin=30pt]
   \item \textit{Any} single data point falls beyond a 3$\sigma$ limit.
   \item \textit{Two out of three} consecutive points fall beyond the \textit{same }2$\sigma$ limit.
   \item \textit{Four out of five} consecutive points fall beyond the \textit{same }1$\sigma$ limit.
