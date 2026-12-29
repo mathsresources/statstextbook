@@ -15,7 +15,7 @@ Suppose a researcher wishes to investigate whether there is an association betwe
 \end{tabular}
 \end{center}
 
-The contingency table shows that 5\% (4 out of 80) of left-handed people had colour-blindness, whilst approximately 8.1\% (58 out of 720) of right-handed people had colour-blindness. However, this difference in proportions may have occurred due to an association between colour-blindness and handedness, or through *random chance*.
+The contingency table shows that 5\% (4 out of 80) of left-handed people had colour-blindness, whilst approximately 8.1\% (58 out of 720) of right-handed people had colour-blindness. However, the observed difference in proportions may reflect a genuine *association* between the variables, or it may simply be due to *random sampling variation*.
 
 A hypothesis test is required to assess whether the data in the contingency table gives sufficient evidence to suggest that there is in fact an association between handedness and colour-blindness.
 
@@ -125,7 +125,7 @@ Critical value: $\chi^\text{2}=\text{3.841}$
 ]
 \begin{axis}[
   no markers, 
-  domain=0:15, 
+  domain=0:5, 
   samples=100,
   ymin=0,
   axis lines*=left, 
@@ -138,17 +138,17 @@ Critical value: $\chi^\text{2}=\text{3.841}$
   enlargelimits=false, 
   clip=false, 
   axis on top,
-  grid = major,
-  hide y axis
+  grid = major
   ]
-\addplot [smooth, domain=0:15] {gammapdf(x,2,2)};
-\addplot [draw=none, fill=black!50, domain=9.5:15] {gammapdf(x,2,2)} \closedcycle;
-\draw [semithick, black]  (axis cs: 9.5,0) -- (axis cs: 9.5,0.0205);
+\addplot [smooth, domain=0.15:5] {gammapdf(x,0.5,2)};
+\addplot [draw=none, fill=black!50, domain=3.841:5] {gammapdf(x,0.5,2)} \closedcycle;
+\draw [semithick, black] (axis cs: 3.841,0) -- (axis cs: 3.841,{gammapdf(3.841,0.5,2)});
 \node[below] at (axis cs: 0,0)  {0};
-\node[above] at (axis cs: 6,0.1)  {$\chi^\text{2}_\text{1}$};
-\node[below] at (axis cs: 9.5,0) {3.841};
-\node[above] at (axis cs: 12,0.03) {5\%};
-\draw[very thick] (axis cs: 0.940,0) -- (axis cs: 0.940,0.25) node[above] {0.940};
+\node[above] at (axis cs: 2.5,0.3)  {$\chi^\text{2}_\text{1}$};
+\node[below] at (axis cs: 3.841,0) {3.841};
+\node[above] at (axis cs: 4,0.03) {5\%};
+\draw[very thick] (axis cs: 0.940,0) -- (axis cs: 0.940,0.4);
+\node[above] at (axis cs: 0.940,0.4) {0.940};
 \end{axis}
 \end{tikzpicture}
 \end{center}
@@ -228,29 +228,28 @@ Critical value: $\chi^\text{2}=\text{6.635}$
 ]
 \begin{axis}[
   no markers, 
-  domain=0:10, 
+  domain=0.4:8, 
   samples=100,
   ymin=0,
   axis lines*=left, 
   every axis y label/.style={at=(current axis.above origin),anchor=south},
   every axis x label/.style={at=(current axis.right of origin),anchor=west},
-  height=3cm, 
+  height=3.5cm, 
   width=6.5cm,
   xtick=\empty, 
   ytick=\empty,
   enlargelimits=false, 
   clip=false, 
   axis on top,
-  grid = major,
-  hide y axis
+  grid = major
   ]
-\addplot [smooth, domain=0:10] {gammapdf(x,1.5,2)};
-\addplot [draw=none, fill=black!50, domain=6:10] {gammapdf(x,1.5,2)} \closedcycle;
-\draw [semithick, black]  (axis cs:6,0) -- (axis cs: 6,0.04865);
+\addplot [smooth, domain=0.4:8] {gammapdf(x,0.5,2)};
+\addplot [draw=none, fill=black!50, domain=6.635:8] {gammapdf(x,0.5,2)} \closedcycle;
+\draw [semithick, black]  (axis cs:6.635,0) -- (axis cs: 6.635,{gammapdf(6.635,0.5,2)});
 \node[below] at (axis cs: 0,0)  {0};
-\node[above] at (axis cs: 4,0.13)  {$\chi^\text{2}_\text{1}$};
-\node[below] at (axis cs: 6, 0) {6.635};
-\node[above] at (axis cs: 8,0.05) {1\%};
+\node[above] at (axis cs: 3.5,0.13)  {$\chi^\text{2}_\text{1}$};
+\node[below] at (axis cs: 6.635, 0) {6.635};
+\node[above] at (axis cs: 6,0.05) {1\%};
 \draw[very thick] (axis cs: 7.071,0) -- (axis cs: 7.071,0.25) node[above] {7.071};
 \end{axis}
 \end{tikzpicture}\\
@@ -340,14 +339,14 @@ Test statistic: $\chi^\text{2}=\dfrac{(\text{19}-\text{14.4})^\text{2}}{\text{14
 
 Critical value: $\chi^\text{2}=\text{4.605}$
 \hspace{6.5cm}
-\begin{tikzpicture}[overlay, 
+\begin{tikzpicture}[overlay,
     declare function={gamma(\z)=
     (2.506628274631*sqrt(1/\z) + 0.20888568*(1/\z)^(1.5) + 0.00870357*(1/\z)^(2.5) - (174.2106599*(1/\z)^(3.5))/25920 - (715.6423511*(1/\z)^(4.5))/1244160)*exp((-ln(1/\z)-1)*\z);},
     declare function={gammapdf(\x,\k,\theta) = \x^(\k-1)*exp(-\x/\theta) / (\theta^\k*gamma(\k));}
 ]
 \begin{axis}[
   no markers, 
-  domain=0:10, 
+  domain=0.2:9, 
   samples=100,
   ymin=0,
   axis lines*=left, 
@@ -360,15 +359,14 @@ Critical value: $\chi^\text{2}=\text{4.605}$
   enlargelimits=false, 
   clip=false, 
   axis on top,
-  grid = major,
-  hide y axis
+  grid = major
   ]
-\addplot [smooth, domain=0:10] {gammapdf(x,1.5,2)};
-\addplot [draw=none, fill=black!50, domain=4.6:10] {gammapdf(x,1.5,2)} \closedcycle;
-\draw [semithick, black]  (axis cs:4.6,0) -- (axis cs: 4.6,0.0865);
+\addplot [smooth, domain=0.2:9] {gammapdf(x,1,2)};
+\addplot [draw=none, fill=black!50, domain=4.6:9] {gammapdf(x,1,2)} \closedcycle;
+\draw [semithick, black]  (axis cs:4.605,0) -- (axis cs: 4.605,{gammapdf(4.605,1,2)});
 \node[below] at (axis cs: 0,0)  {0};
-\node[above] at (axis cs: 4,0.13)  {$\chi^\text{2}_\text{2}$};
-\node[below] at (axis cs: 4.6, 0) {4.605};
+\node[above] at (axis cs: 3.5,0.16)  {$\chi^\text{2}_\text{2}$};
+\node[below] at (axis cs: 4.605, 0) {4.605};
 \node[above] at (axis cs: 8.5,0.06) {10\%};
 \draw[very thick] (axis cs: 6.726,0) -- (axis cs: 6.726,0.25) node[above] {6.726};
 \end{axis}
@@ -450,7 +448,7 @@ Where the conditions for validity for a $\chi^\text{2}$ test of association are 
 
 \begin{itemize}[leftmargin=30pt]
     \item Those rows or columns with the lowest expected frequencies.
-    \item Those rows or columns which most naturally fit together.
+    \item Those rows or columns which most meaningfully fit together.
 \end{itemize}
 
 In the example below, it would feel counterproductive to combine those patients who experienced a *reduction* in reported pain with those who experienced an *increase*.
@@ -514,14 +512,14 @@ Test statistic: $\chi^\text{2}=\dfrac{(\text{45}-\text{40.15})^\text{2}}{\text{4
 
 Critical value: $\chi^\text{2}=\text{3.841}$
 \hspace{6.5cm}
-\begin{tikzpicture}[overlay, 
+\begin{tikzpicture}[overlay,
     declare function={gamma(\z)=
     (2.506628274631*sqrt(1/\z) + 0.20888568*(1/\z)^(1.5) + 0.00870357*(1/\z)^(2.5) - (174.2106599*(1/\z)^(3.5))/25920 - (715.6423511*(1/\z)^(4.5))/1244160)*exp((-ln(1/\z)-1)*\z);},
     declare function={gammapdf(\x,\k,\theta) = \x^(\k-1)*exp(-\x/\theta) / (\theta^\k*gamma(\k));}
 ]
 \begin{axis}[
   no markers, 
-  domain=0:10, 
+  domain=0.3:6, 
   samples=100,
   ymin=0,
   axis lines*=left, 
@@ -534,16 +532,15 @@ Critical value: $\chi^\text{2}=\text{3.841}$
   enlargelimits=false, 
   clip=false, 
   axis on top,
-  grid = major,
-  hide y axis
+  grid = major
   ]
-\addplot [smooth, domain=0:10] {gammapdf(x,1.5,2)};
-\addplot [draw=none, fill=black!50, domain=4.6:10] {gammapdf(x,1.5,2)} \closedcycle;
-\draw [semithick, black]  (axis cs:4.6,0) -- (axis cs: 4.6,0.0865);
+\addplot [smooth, domain=0.3:6] {gammapdf(x,0.5,2)};
+\addplot [draw=none, fill=black!50, domain=3.841:6] {gammapdf(x,0.5,2)} \closedcycle;
+\draw [semithick, black]  (axis cs:3.841,0) -- (axis cs: 3.841,{gammapdf(3.841,0.5,2)});
 \node[below] at (axis cs: 0,0)  {0};
-\node[above] at (axis cs: 4,0.13)  {$\chi^\text{2}_\text{1}$};
-\node[below] at (axis cs: 4.6, 0) {3.841};
-\node[above] at (axis cs: 7,0.06) {5\%};
+\node[above] at (axis cs: 2,0.2)  {$\chi^\text{2}_\text{1}$};
+\node[below] at (axis cs: 3.841, 0) {3.841};
+\node[above] at (axis cs: 4.7,0.03) {5\%};
 \draw[very thick] (axis cs: 3.324,0) -- (axis cs: 3.324,0.25) node[above] {3.324};
 \end{axis}
 \end{tikzpicture}\\
@@ -635,7 +632,7 @@ Perform a non-parametric test at the 10\% level of significance to assess whethe
     \hline
 \end{tabularx}
 \end{center}
-    Assume that the responses to the individual cups of team are independent. Perform a non-parametric hypothesis test to assess at the 10\% level of significance the evidence for an association between the order the milk is added in and whether her friend likes the tea.
+    Assume that the responses to the individual cups of tea are independent. Perform a non-parametric hypothesis test to assess at the 10\% level of significance the evidence for an association between the order the milk is added in and whether her friend likes the tea.
     \item Two bird feeders are placed in a garden, with a different type of bird food in each: \textit{sunflower hearts} and \textit{mealworms}. The garden's owner observes the number of each species of bird that visit each of the two feeders over the course of a week:
     \begin{center}
     \begin{tabular}{c | c  c c c}
@@ -655,7 +652,7 @@ Perform a non-parametric test at the 10\% level of significance to assess whethe
         Feed B & 13 & 18 & 5 
     \end{tabular}
     \end{center}
-    Computer output for a hypothesis test conducted on these data are shown below:\\[0.5em]
+    Computer output for a hypothesis test conducted on these data is shown below:\\[0.5em]
     \texttt{chi-squared test for association}\\
     \texttt{n = 71}\qquad \qquad \texttt{df = 2}\\
     \texttt{alternative hypothesis: there is an association between the variables}\\

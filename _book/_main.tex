@@ -16219,8 +16219,7 @@ Critical value: $\chi^{\text{2}}=\text{13.277}$
     enlargelimits=false,
     clip=false,
     axis on top,
-    grid=major,
-    hide y axis
+    grid=major
 ]
 
 % Chi-squared density with 4 degrees of freedom
@@ -17826,7 +17825,7 @@ Suppose a researcher wishes to investigate whether there is an association betwe
 \end{tabular}
 \end{center}
 
-The contingency table shows that 5\% (4 out of 80) of left-handed people had colour-blindness, whilst approximately 8.1\% (58 out of 720) of right-handed people had colour-blindness. However, this difference in proportions may have occurred due to an association between colour-blindness and handedness, or through \emph{random chance}.
+The contingency table shows that 5\% (4 out of 80) of left-handed people had colour-blindness, whilst approximately 8.1\% (58 out of 720) of right-handed people had colour-blindness. However, the observed difference in proportions may reflect a genuine \emph{association} between the variables, or it may simply be due to \emph{random sampling variation}.
 
 A hypothesis test is required to assess whether the data in the contingency table gives sufficient evidence to suggest that there is in fact an association between handedness and colour-blindness.
 
@@ -17938,7 +17937,7 @@ Critical value: $\chi^\text{2}=\text{3.841}$
 ]
 \begin{axis}[
   no markers, 
-  domain=0:15, 
+  domain=0:5, 
   samples=100,
   ymin=0,
   axis lines*=left, 
@@ -17951,17 +17950,17 @@ Critical value: $\chi^\text{2}=\text{3.841}$
   enlargelimits=false, 
   clip=false, 
   axis on top,
-  grid = major,
-  hide y axis
+  grid = major
   ]
-\addplot [smooth, domain=0:15] {gammapdf(x,2,2)};
-\addplot [draw=none, fill=black!50, domain=9.5:15] {gammapdf(x,2,2)} \closedcycle;
-\draw [semithick, black]  (axis cs: 9.5,0) -- (axis cs: 9.5,0.0205);
+\addplot [smooth, domain=0.15:5] {gammapdf(x,0.5,2)};
+\addplot [draw=none, fill=black!50, domain=3.841:5] {gammapdf(x,0.5,2)} \closedcycle;
+\draw [semithick, black] (axis cs: 3.841,0) -- (axis cs: 3.841,{gammapdf(3.841,0.5,2)});
 \node[below] at (axis cs: 0,0)  {0};
-\node[above] at (axis cs: 6,0.1)  {$\chi^\text{2}_\text{1}$};
-\node[below] at (axis cs: 9.5,0) {3.841};
-\node[above] at (axis cs: 12,0.03) {5\%};
-\draw[very thick] (axis cs: 0.940,0) -- (axis cs: 0.940,0.25) node[above] {0.940};
+\node[above] at (axis cs: 2.5,0.3)  {$\chi^\text{2}_\text{1}$};
+\node[below] at (axis cs: 3.841,0) {3.841};
+\node[above] at (axis cs: 4,0.03) {5\%};
+\draw[very thick] (axis cs: 0.940,0) -- (axis cs: 0.940,0.4);
+\node[above] at (axis cs: 0.940,0.4) {0.940};
 \end{axis}
 \end{tikzpicture}
 \end{center}
@@ -17977,7 +17976,7 @@ Note that whilst the \(\chi^\text{2}\) test statistic is a measure of how well d
 \pagebreak
 
 \begin{tcolorbox}[title=Example,colback=RoyalBlue!1!,colframe=RoyalBlue]
-\textbf{Problem:} Researchers working for an educational organisation wish to explore a possible connection between playing a musical instrument and learning a foreign language in school-age teenagers. They randomly select three schools within the region and then, within each school, select a number of S4 pupils to interview.\\[0.5em]
+\textbf{Problem:} Researchers randomly select 80 S4 pupils from schools across a region to investigate a possible association between playing a musical instrument and studying a modern language.\\[0.5em]
 During the interview, each pupil is asked whether or not they play at least one musical instrument, and whether or not they are studying at least one modern language at National 5 level. The results are summarised in the contingency table below:
 
 \vspace{0.3cm}
@@ -18041,29 +18040,28 @@ Critical value: $\chi^\text{2}=\text{6.635}$
 ]
 \begin{axis}[
   no markers, 
-  domain=0:10, 
+  domain=0.4:8, 
   samples=100,
   ymin=0,
   axis lines*=left, 
   every axis y label/.style={at=(current axis.above origin),anchor=south},
   every axis x label/.style={at=(current axis.right of origin),anchor=west},
-  height=3cm, 
+  height=3.5cm, 
   width=6.5cm,
   xtick=\empty, 
   ytick=\empty,
   enlargelimits=false, 
   clip=false, 
   axis on top,
-  grid = major,
-  hide y axis
+  grid = major
   ]
-\addplot [smooth, domain=0:10] {gammapdf(x,1.5,2)};
-\addplot [draw=none, fill=black!50, domain=6:10] {gammapdf(x,1.5,2)} \closedcycle;
-\draw [semithick, black]  (axis cs:6,0) -- (axis cs: 6,0.04865);
+\addplot [smooth, domain=0.4:8] {gammapdf(x,0.5,2)};
+\addplot [draw=none, fill=black!50, domain=6.635:8] {gammapdf(x,0.5,2)} \closedcycle;
+\draw [semithick, black]  (axis cs:6.635,0) -- (axis cs: 6.635,{gammapdf(6.635,0.5,2)});
 \node[below] at (axis cs: 0,0)  {0};
-\node[above] at (axis cs: 4,0.13)  {$\chi^\text{2}_\text{1}$};
-\node[below] at (axis cs: 6, 0) {6.635};
-\node[above] at (axis cs: 8,0.05) {1\%};
+\node[above] at (axis cs: 3.5,0.13)  {$\chi^\text{2}_\text{1}$};
+\node[below] at (axis cs: 6.635, 0) {6.635};
+\node[above] at (axis cs: 6,0.05) {1\%};
 \draw[very thick] (axis cs: 7.071,0) -- (axis cs: 7.071,0.25) node[above] {7.071};
 \end{axis}
 \end{tikzpicture}\\
@@ -18153,14 +18151,14 @@ Test statistic: $\chi^\text{2}=\dfrac{(\text{19}-\text{14.4})^\text{2}}{\text{14
 
 Critical value: $\chi^\text{2}=\text{4.605}$
 \hspace{6.5cm}
-\begin{tikzpicture}[overlay, 
+\begin{tikzpicture}[overlay,
     declare function={gamma(\z)=
     (2.506628274631*sqrt(1/\z) + 0.20888568*(1/\z)^(1.5) + 0.00870357*(1/\z)^(2.5) - (174.2106599*(1/\z)^(3.5))/25920 - (715.6423511*(1/\z)^(4.5))/1244160)*exp((-ln(1/\z)-1)*\z);},
     declare function={gammapdf(\x,\k,\theta) = \x^(\k-1)*exp(-\x/\theta) / (\theta^\k*gamma(\k));}
 ]
 \begin{axis}[
   no markers, 
-  domain=0:10, 
+  domain=0.2:9, 
   samples=100,
   ymin=0,
   axis lines*=left, 
@@ -18173,15 +18171,14 @@ Critical value: $\chi^\text{2}=\text{4.605}$
   enlargelimits=false, 
   clip=false, 
   axis on top,
-  grid = major,
-  hide y axis
+  grid = major
   ]
-\addplot [smooth, domain=0:10] {gammapdf(x,1.5,2)};
-\addplot [draw=none, fill=black!50, domain=4.6:10] {gammapdf(x,1.5,2)} \closedcycle;
-\draw [semithick, black]  (axis cs:4.6,0) -- (axis cs: 4.6,0.0865);
+\addplot [smooth, domain=0.2:9] {gammapdf(x,1,2)};
+\addplot [draw=none, fill=black!50, domain=4.6:9] {gammapdf(x,1,2)} \closedcycle;
+\draw [semithick, black]  (axis cs:4.605,0) -- (axis cs: 4.605,{gammapdf(4.605,1,2)});
 \node[below] at (axis cs: 0,0)  {0};
-\node[above] at (axis cs: 4,0.13)  {$\chi^\text{2}_\text{2}$};
-\node[below] at (axis cs: 4.6, 0) {4.605};
+\node[above] at (axis cs: 3.5,0.16)  {$\chi^\text{2}_\text{2}$};
+\node[below] at (axis cs: 4.605, 0) {4.605};
 \node[above] at (axis cs: 8.5,0.06) {10\%};
 \draw[very thick] (axis cs: 6.726,0) -- (axis cs: 6.726,0.25) node[above] {6.726};
 \end{axis}
@@ -18233,7 +18230,7 @@ Note that an equivalent conclusion would be that there is evidence to suggest th
       \end{tabularx}
     \end{center}
     The sports scientist claims that this shows that caffeine has an effect on the performance of darts players. Perform a $\chi^\text{2}$ test of association to determine whether the data supports the claim, at the 10\% level of significance.
-    \item Some modern cameras allow greater control over the sound the shutter makes when taking a photograph; however, some photographers claim that for one particular model there is an association between the shutter mode used and autofocus performance. 90 photos are taken with this model using the three different shutter modes, and each photograph is carefully checked to see whether it was in focus or not.
+    \item Some modern cameras allow greater control over the sound the shutter makes when taking a photograph; however, some photographers claim that for one particular model there is an association between the shutter mode used and autofocus performance. 60 photos are taken with this model using the three different shutter modes, and each photograph is carefully checked to see whether it was in focus or not.
     \begin{center}
       \begin{tabularx}{9cm}{>{\centering\arraybackslash}X|  >{\centering\arraybackslash}X >{\centering\arraybackslash}X } 
          & In focus & Not in focus\\ 
@@ -18260,11 +18257,11 @@ Note that an equivalent conclusion would be that there is evidence to suggest th
 
 \section{Combining Columns or Rows}\label{combining-columns-or-rows}
 
-Where the conditions for validity for a \(\chi^\text{2}\) test of association are not met, it may be still possible to carry out a test by \emph{combining rows and/or columns}. It is generally advised to combine either:
+Where the conditions for validity for a \(\chi^\text{2}\) test of association are not met, it may still be possible to carry out a test by \emph{combining rows and/or columns}. It is generally advised to combine either:
 
 \begin{itemize}[leftmargin=30pt]
     \item Those rows or columns with the lowest expected frequencies.
-    \item Those rows or columns which most naturally fit together.
+    \item Those rows or columns which most meaningfully fit together.
 \end{itemize}
 
 In the example below, it would feel counterproductive to combine those patients who experienced a \emph{reduction} in reported pain with those who experienced an \emph{increase}.
@@ -18328,14 +18325,14 @@ Test statistic: $\chi^\text{2}=\dfrac{(\text{45}-\text{40.15})^\text{2}}{\text{4
 
 Critical value: $\chi^\text{2}=\text{3.841}$
 \hspace{6.5cm}
-\begin{tikzpicture}[overlay, 
+\begin{tikzpicture}[overlay,
     declare function={gamma(\z)=
     (2.506628274631*sqrt(1/\z) + 0.20888568*(1/\z)^(1.5) + 0.00870357*(1/\z)^(2.5) - (174.2106599*(1/\z)^(3.5))/25920 - (715.6423511*(1/\z)^(4.5))/1244160)*exp((-ln(1/\z)-1)*\z);},
     declare function={gammapdf(\x,\k,\theta) = \x^(\k-1)*exp(-\x/\theta) / (\theta^\k*gamma(\k));}
 ]
 \begin{axis}[
   no markers, 
-  domain=0:10, 
+  domain=0.3:6, 
   samples=100,
   ymin=0,
   axis lines*=left, 
@@ -18348,16 +18345,15 @@ Critical value: $\chi^\text{2}=\text{3.841}$
   enlargelimits=false, 
   clip=false, 
   axis on top,
-  grid = major,
-  hide y axis
+  grid = major
   ]
-\addplot [smooth, domain=0:10] {gammapdf(x,1.5,2)};
-\addplot [draw=none, fill=black!50, domain=4.6:10] {gammapdf(x,1.5,2)} \closedcycle;
-\draw [semithick, black]  (axis cs:4.6,0) -- (axis cs: 4.6,0.0865);
+\addplot [smooth, domain=0.3:6] {gammapdf(x,0.5,2)};
+\addplot [draw=none, fill=black!50, domain=3.841:6] {gammapdf(x,0.5,2)} \closedcycle;
+\draw [semithick, black]  (axis cs:3.841,0) -- (axis cs: 3.841,{gammapdf(3.841,0.5,2)});
 \node[below] at (axis cs: 0,0)  {0};
-\node[above] at (axis cs: 4,0.13)  {$\chi^\text{2}_\text{1}$};
-\node[below] at (axis cs: 4.6, 0) {3.841};
-\node[above] at (axis cs: 7,0.06) {5\%};
+\node[above] at (axis cs: 2,0.2)  {$\chi^\text{2}_\text{1}$};
+\node[below] at (axis cs: 3.841, 0) {3.841};
+\node[above] at (axis cs: 4.7,0.03) {5\%};
 \draw[very thick] (axis cs: 3.324,0) -- (axis cs: 3.324,0.25) node[above] {3.324};
 \end{axis}
 \end{tikzpicture}\\
@@ -18377,7 +18373,7 @@ There is insufficient evidence to suggest that there is an association between t
 \addcontentsline{toc}{subsubsection}{{Exercise 14.2}}
 
 \begin{enumerate}
-    \item A website invited visitors via a pop-up survey to indicate whether their experience of using the site's new layout was \textit{positive} or \textit{negative}. The website logged the device type (\textit{desktop} or \textit{mobile}) used by each visitor, as well as the outcome of the survey. Some users ignored the survey, and this data was also captured as \textit{NR} (no response). The results are shown in the table below:
+    \item A website invited visitors via a pop-up survey to indicate whether their experience of using the site's new layout was \textit{positive} or \textit{negative}. The website logged the device type (\textit{desktop} or \textit{mobile}) used by each visitor, as well as the outcome of the survey. Some users ignored the survey, and these data were also captured as \textit{NR} (no response). The results are shown in the table below:
     \begin{center}
         \begin{tabular}{ C{3cm} | C{1cm} C{1cm} C{1cm}} 
            & Positive & Negative & NR\\ 
@@ -18451,7 +18447,7 @@ Perform a non-parametric test at the 10\% level of significance to assess whethe
     \hline
 \end{tabularx}
 \end{center}
-    Perform a non-parametric hypothesis test to assess at the 10\% level of significance the evidence for an association between the order the milk is added in and whether her friend likes the tea.
+    Assume that the responses to the individual cups of tea are independent. Perform a non-parametric hypothesis test to assess at the 10\% level of significance the evidence for an association between the order the milk is added in and whether her friend likes the tea.
     \item Two bird feeders are placed in a garden, with a different type of bird food in each: \textit{sunflower hearts} and \textit{mealworms}. The garden's owner observes the number of each species of bird that visit each of the two feeders over the course of a week:
     \begin{center}
     \begin{tabular}{c | c  c c c}
@@ -18471,7 +18467,7 @@ Perform a non-parametric test at the 10\% level of significance to assess whethe
         Feed B & 13 & 18 & 5 
     \end{tabular}
     \end{center}
-    Computer output for a hypothesis test conducted on this data are shown below:\\[0.5em]
+    Computer output for a hypothesis test conducted on these data is shown below:\\[0.5em]
     \texttt{chi-squared test for association}\\
     \texttt{n = 71}\qquad \qquad \texttt{df = 2}\\
     \texttt{alternative hypothesis: there is an association between the variables}\\
@@ -18667,7 +18663,7 @@ Test statistic: $z=\dfrac{\overline{x}_\text{1}-\overline{x}_\text{2}}{\sqrt{\df
     \item The \textit{sampling distributions of the sample means} are \textbf{normal}.
     \item The \textit{population standard deviations}, $\sigma_\text{1}$ and $\sigma_\text{2}$, are \textbf{known}.
     \item The observations within each sample are \textit{independent},\newline usually justified through \textbf{random sampling}.
-    \item paThe two samples are \textbf{independent} of one another.
+    \item The two samples are \textbf{independent} of one another.
 \end{itemize}
 \end{tcolorbox}
 \end{centering}
@@ -18817,7 +18813,7 @@ The test statistic can be derived using the \emph{normal approximation} to the b
 \begin{itemize}[itemsep=0.1pt]
     \item Each of $n_\text{1} \hat{p}_\text{1},n_\text{1} \hat{q}_\text{1},n_\text{2} \hat{p}_\text{2}$ and $n_\text{2} \hat{q}_\text{2}$ must be \textbf{greater than 5}.
     \item The observations within each sample are \textit{independent},\newline usually justified through \textbf{random sampling}.
-    \item paThe two samples are \textbf{independent} of one another.
+    \item The two samples are \textbf{independent} of one another.
 \end{itemize}
 \end{tcolorbox}
 \end{centering}
@@ -19676,7 +19672,7 @@ Under $\text{H}_\text{0}$, the discrete distribution of $W_+$ and $W_-$ from a s
 
 \begin{center}
     \begin{tikzpicture}[scale=0.8]
-        \node at (18*0.3,-1.2) {Discrete distribution of $W$ for $n=\text{8}$};
+        \node at (18*0.3,-1.2) {Discrete distribution of $W_{\pm}$ for $n=\text{8}$};
         \draw (0,0) -- (0.3*36,0);
         \foreach \x in {0,6,...,36}{
         \draw (0.3*\x,-0.1) -- (0.3*\x,0) node[below] {\x};
@@ -19733,9 +19729,9 @@ Under $\text{H}_\text{0}$, the discrete distribution of $W_+$ and $W_-$ from a s
 \end{minipage}
 \end{figure}
 
-The presence of tied ranks for this sample means that the critical value used will only be \emph{approximate}, rather than exact. The Data Booklet (\textbf{page 15}) provides these, based on the \emph{smaller} of \(W_+\) and \(W_-\), and \(\text{H}_\text{0}\) is rejected when \(\min(W_+,W_-)\) is \textbf{less than or equal to} the critical value.
+The presence of tied ranks for this sample means that the critical value used will only be \emph{approximate}, rather than exact. The Data Booklet (\textbf{page 15}) provides these, based on the \emph{smaller} of \(W_+\) and \(W_-\), and \(\text{H}_\text{0}\) is rejected when \(\text{min}(W_+,W_-)\) is \textbf{less than or equal to} the critical value.
 
-Test statistic: \(W=\min(\text{12.5},\text{23.5})=\text{12.5}\)
+Test statistic: \(W=\text{min}(\text{12.5},\text{23.5})=\text{12.5}\)
 
 Critical value: \(W=\text{3}\) ; (\(\alpha=\text{0.05}\), \(n=\text{8}\) \text{ and two-tailed.})
 
@@ -19761,11 +19757,11 @@ The Wilcoxon Signed Rank test is often used for small samples for which the Cent
   \centering
 \begin{minipage}[c]{.42\textwidth}
 
-A suggested approach to obtaining $W_+$ and $W_-$ without a diagram is:
+A suggested approach to obtaining $W_+$ and $W_-$ without a diagram is:\\[0.3em]
 
 \begin{itemize}[itemsep=0pt,leftmargin=30pt]
     \item \textbf{Subtract} $\eta$ from each value.
-    \item Ignoring any \textbf{zeros}, assign ranks in ascending order by \textbf{absolute} value.
+    \item Ignoring any \textbf{zeros}, assign ranks in\newline ascending order by \textbf{absolute} value.
 \end{itemize}
 
 \end{minipage}%
@@ -19858,9 +19854,9 @@ Stating one assumption required, perform a Wilcoxon test to assess the claim (wi
 \end{tabular}
 \end{center}
 
-Test statistic: $W=\min(\text{15},\text{21})=\text{15}$\\[-0.5em]
+Test statistic: $W=\text{min}(\text{15},\text{21})=\text{15}$\\[-0.5em]
 
-Critical value: $W=\text{1}$ \; ($\alpha=\text{0.0}1$, $n=\text{8}$ \text{and one-tailed.})\\[-0.5em]
+Critical value: $W=\text{1}$ \; ($\alpha=\text{0.01}$, $n=\text{8}$ \text{and one-tailed.})\\[-0.5em]
 
 Since $\text{15}>\text{1}$, do not reject $\text{H}_\text{0}$ at the 1\% level of significance. 
 There is insufficient evidence to suggest that the median mass of crisps in the bags is less than the stated value of 150g.
@@ -19931,7 +19927,7 @@ Test whether there is sufficient evidence, at the 10\% level of significance, th
 \end{center}
 
 
-Test statistic: $W=\min(\text{39.5},\text{5.5})=\text{5.5}$ \\
+Test statistic: $W=\text{min}(\text{39.5},\text{5.5})=\text{5.5}$ \\
 
 Critical value: $W=\text{8}$ \; ($\alpha=\text{0.1}$, $n=\text{9}$ \text{and two-tailed.})\\
 
@@ -20062,7 +20058,7 @@ Stating an assumption required, perform a non-parametric test to assess whether 
 \end{tabular}
 \end{center}
 
-Test statistic: $W=\min(\text{55.5},\text{10.5})=\text{10.5}$\\
+Test statistic: $W=\text{min}(\text{55.5},\text{10.5})=\text{10.5}$\\
 
 Critical value: $W=\text{13}$ \; ($\alpha=\text{0.05}$, $n=\text{11}$ \text{and one-tailed.})\\
 
@@ -20109,7 +20105,7 @@ Use a non-parametric test to determine if there is evidence at the 5\% level tha
     Estimated value & 9 & 19 & 3 & 14 & 4 & 12 & 16 & 14 & 5 & 9 & 20 & 16 & 11 & 17 & 19
 \end{tabular}
 \end{center}
-Use a non-parametric test to investigate whether pupils can remember accurately the frequency with which they use a particular word in a verbal description.
+Use a non-parametric test to investigate whether pupils tend to overestimate or underestimate the frequency with which they use the word.
 \item Eight amateur runners are selected to study the effects of consuming energy gels before running on runners' performances at middle-distances. Each has their finish time recorded for a 5000m run without consuming energy gels beforehand, then a month later their time is recorded again for a 5000m run before which each consumed two energy gels. The data is shown in the table below, with times recorded to the nearest minute.
     \begin{center}
         \begin{tabular}{c|cccccccc}
@@ -20145,7 +20141,7 @@ Although large samples may allow data from \emph{not normally-distributed} popul
 \begin{minipage}[t]{.6\textwidth}
     \begin{center}
     \begin{tikzpicture}[scale=0.5]
-        \node at (22.5*0.3,-1.5) {Discrete distribution of $W$ for $n=\text{9}$};
+        \node at (22.5*0.3,-1.5) {Discrete distribution of $W_{\pm}$ for $n=\text{9}$};
         \draw (0,0) -- (0.3*45,0);
         \foreach \x in {0,5,...,45}{
         \draw (0.3*\x,-0.1) -- (0.3*\x,0) node[below] {\x};
@@ -20233,7 +20229,7 @@ The Data Booklet only provides Wilcoxon critical values for \(n\leqslant\text{20
 
 \[\text{E}(W)=\frac{\text{1}}{\text{4}}n(n+\text{1}) \quad \text{and} \quad \text{V}(W)=\frac{\text{1}}{\text{24}}n(n+\text{1})(\text{2}n+\text{1})\]
 
-Since here a \emph{discrete} distribution is being approximated by the \emph{continuous} normal distribution, a \textbf{continuity correction} is required. When using the smaller rank sum \(\min(W_+,W_-)\), a continuity correction of \(\text{0.5}\) should be applied.
+Since here a \emph{discrete} distribution is being approximated by the \emph{continuous} normal distribution, a \textbf{continuity correction} is required. When standardising using the smaller rank sum \(W=\text{min}(W_+,W_-)\), a continuity correction of \(\text{0.5}\) should be applied before subtracting the expected value.
 
 \begin{tcolorbox}[title=Example,colback=RoyalBlue!1!,colframe=RoyalBlue]
 \textbf{Problem:} It is claimed by a local resident that more than 50\% of all the vehicles on an urban road exceed the 30 mph speed limit.  The speed of each of a random sample of 24 vehicles is recorded with the following results:
@@ -20265,7 +20261,7 @@ Use a non-parametric test to investigate the resident’s claim.
 
 \vspace{0.3cm}
 
-$W=\min(\text{223},\text{30})=\text{30}$\\[-0.5em]
+$W=\text{min}(\text{223},\text{30})=\text{30}$\\[-0.5em]
 
 $$\text{E}(W)=\frac{\text{1}}{\text{4}}\times \text{22}\times\text{23}=\text{126.5} \quad \text{and} \quad \text{V}(W)=\frac{\text{1}}{\text{24}}\times \text{22}\times \text{23}\times \text{45}=\text{948.75}$$\\[-0.5em]
 
@@ -20349,7 +20345,7 @@ Use a Wilcoxon Signed Rank test, at the 5\% significance level, to test whether 
 \end{tabular}
 \end{center}
 
-The manufacturer claims that the average lifetime is at least 6 hours. Use a non-parametric test to assess whether the sample gives evidence to suggest the manufacturer's claim is not correct.
+The manufacturer claims that the median lifetime is at least 6 hours. Use a non-parametric test to assess whether the sample gives evidence to suggest the manufacturer's claim is not correct.
     \item A local politician stated that the median hourly wage paid to young people aged 16-17 in the area is £9.20. Believing that the true median hourly wage paid is lower than this, a newspaper randomly selected 28 young people currently doing paid work and recorded their hourly wage (in £):
 \begin{center}
 \begin{tabular}{cccccccccccccc}
@@ -21267,7 +21263,7 @@ There is evidence to suggest that the median length of an Atlantic herring diffe
 
 \section{Mann-Whitney from First Principles}\label{mann-whitney-from-first-principles}
 
-In Chapter 10, hypothesis tests were initially introduced using \(p\)-values, which can be compared directly to the chosen significance level to conclude a test. Exact \(p\)-values can also be calculated directly for Mann-Whitney tests using an approach introduced on the first page of this chapter. The conditions required for a Mann-Whitney test using the \textit{first principles} method are the same as when using critical values, but with the addition that the data must contain \textit{no tied values}, and hence no shared ranks.
+In Chapter 10, hypothesis tests were initially introduced using \(p\)-values, which can be compared directly to the chosen significance level to conclude a test. Exact \(p\)-values can also be calculated directly for Mann-Whitney tests using an approach introduced on the first page of this chapter. The conditions required for a Mann-Whitney test using this \textit{first principles} method are the same as when using critical values, but with the addition that the data must contain \textit{no tied values}, and hence no shared ranks.
 
 The standard steps involved in performing a one-tailed test in this manner are, for samples of size \(m\) and \(n\) (where \(m\leqslant n\)):
 
@@ -31106,11 +31102,41 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Exercise 14.1}}
 
 \begin{enumerate}
-    \item $3.436>2.706$, reject $\text{H}_0$
-    \item $0.807<3.841$, do not reject $\text{H}_0$
-    \item $4.121>2.706$, reject $\text{H}_0$
-    \item $0.0456<5.991$, do not reject $\text{H}_0$
-    \item $0.282<11.345$, do not reject $\text{H}_0$
+
+    \item Since $\text{3.436}>\text{2.706}$, reject
+    $\text{H}_{\text{0}}$ at the 10\% level of significance.
+    There is sufficient evidence to suggest that there
+    is an association between whether an ice hockey
+    game is played at the weekend or on a weekday
+    and whether the team wins or loses.
+
+    \item Since $\text{0.807}<\text{3.841}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    there is an association between the choice of
+    speeding penalty and whether a motorist commits
+    a further speeding offence.
+
+    \item Since $\text{4.121}>\text{2.706}$, reject
+    $\text{H}_{\text{0}}$ at the 10\% level of significance.
+    There is sufficient evidence to suggest that
+    there is an association between whether a darts
+    player consumes caffeine and whether they
+    successfully hit the bullseye.
+
+    \item Since $\text{0.0456}<\text{5.991}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    there is an association between the shutter mode
+    used and autofocus performance for the camera.
+
+    \item Since $\text{0.282}<\text{11.345}$, do not reject
+    $\text{H}_{\text{0}}$ at the 1\% level of significance.
+    There is insufficient evidence to suggest that
+    there is an association between employees'
+    modes of transport and whether they arrive
+    at work on time.
+
 \end{enumerate}
 
 \protect\phantomsection\label{ex142a}{}
@@ -31119,10 +31145,41 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Exercise 14.2}}
 
 \begin{enumerate}
-    \item $2.933<5.991$, do not reject $\text{H}_0$
-    \item $3.328<7.815$, do not reject $\text{H}_0$
-    \item $15.737>12.592$, reject $\text{H}_0$
-    \item $25.106>4.605$, reject $\text{H}_0$
+
+    \item Since $\text{2.933}<\text{5.991}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    there is an association between the type of
+    device used to access the website and the
+    response to the survey.
+
+    \item Combining the \textit{Didn't vote} and
+    \textit{Spoiled} categories:\newline
+    Since $\text{3.328}<\text{7.815}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    there is an association between voting habit
+    and town of residence.
+
+    \item Combining the \textit{2 tsp} and
+    \textit{3+ tsp} categories:\newline
+    Since $\text{15.737}>\text{12.592}$, reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is sufficient evidence to suggest that
+    there is an association between the part of
+    the United Kingdom in which someone lives
+    and the amount of sugar they typically add
+    to a cup of tea.
+
+    \item Combining blood types \textit{B} and
+    \textit{AB}:\newline
+    Since $\text{25.106}>\text{4.605}$, reject
+    $\text{H}_{\text{0}}$ at the 10\% level of significance.
+    There is sufficient evidence to suggest that
+    there is an association between a patient's
+    blood type and whether they test positive
+    for the medical condition.
+
 \end{enumerate}
 
 \protect\phantomsection\label{re14a}{}
@@ -31131,15 +31188,47 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Chapter 14 Review Exercise}}
 
 \begin{enumerate}
-    \item $6.254>2.706$, reject $\text{H}_0$
-    \item $23.478>7.378$, reject $\text{H}_0$
-    \item 
+
+    \item Since $\text{6.254}>\text{2.706}$, reject
+    $\text{H}_{\text{0}}$ at the 10\% level of significance.
+    There is sufficient evidence to suggest that
+    there is an association between the order in
+    which milk is added to a cup of tea and whether
+    the friend likes the tea.
+
+    \item Combining \textit{goldfinches} and
+    \textit{bullfinches}:\newline
+    Since $\text{23.478}>\text{7.378}$, reject
+    $\text{H}_{\text{0}}$ at the 2.5\% level of significance.
+    There is sufficient evidence to suggest that
+    there is an association between the species
+    of bird and the feeder it visits.
+
+    \item
     \begin{enumerate}
-        \item No, with justification
-        \item 10\%
-        \item There is no association between the type of feed used and the growth of a chick.
-        \item $0.2804>0.1$, do not reject $\text{H}_0$, with context
+
+        \item No rows or columns were combined.
+        The original contingency table has two rows
+        and three columns, giving
+        $\nu=(\text{2}-\text{1})(\text{3}-\text{1})=\text{2}$,
+        which agrees with the computer output.
+
+        \item 10\%.
+
+        \item There is no association between the
+        type of nutritional supplement given and
+        the growth category of a chick.
+
+        \item Since $\text{0.2804}>\text{0.1}$, do not
+        reject $\text{H}_{\text{0}}$ at the 10\% level
+        of significance. There is insufficient
+        evidence to suggest that there is an
+        association between the type of nutritional
+        supplement given and the growth category
+        of a chick.
+
     \end{enumerate}
+
 \end{enumerate}
 
 \subsubsection*{Chapter 15 - Two-Sample Parametric Tests}\label{chapter-15---two-sample-parametric-tests}
@@ -31317,13 +31406,65 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Exercise 16.1}}
 
 \begin{enumerate}
-    \item $9>3\implies\text{ do not reject }H_0$
-    \item $5.5<3\implies\text{ reject }H_0$
-    \item $8>5\implies\text{ do not reject }H_0$
-    \item $7.5>5\implies\text{ do not reject }H_0$
-    \item $10\leqslant 10\implies\text{ reject }H_0$
-    \item $9<10\implies\text{ reject }H_0$
-    \item $6.5>5\implies\text{ do not reject }H_0$
+
+    \item Since $\text{9}>\text{3}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    the population median mass of apples from the
+    tree differs from 150 grams.
+
+    \item Since $\text{5.5}>\text{3}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    the population median number of social media
+    posts made per week by UK teenagers differs
+    from 10.
+
+    \item Since $\text{8}>\text{5}$, do not reject
+    $\text{H}_{\text{0}}$ at the 10\% level of significance.
+    There is insufficient evidence to suggest that
+    the population median daily mass of metal waste
+    deposited at the recycling centre has changed
+    from 15 kilograms.
+
+    \item Since $\text{7.5}>\text{5}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    the population median lifetime of the candles
+    differs from 6 hours.
+
+    \item
+    \begin{enumerate}
+
+        \item Assume that the population distribution
+        of complaint response times is symmetrical.\newline
+        Assume that the observations are independent.
+
+        \item Since $\text{10}\leqslant\text{10}$,
+        reject $\text{H}_{\text{0}}$ at the 5\% level
+        of significance. There is sufficient evidence
+        to suggest that the population median time
+        taken to respond to customer complaints
+        exceeds 14 days, indicating that the
+        department's policy is being breached.
+
+    \end{enumerate}
+
+    \item Assume that the population distribution
+    of customer waiting times is symmetrical.\newline
+    Since $\text{9}<\text{10}$, reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is sufficient evidence to suggest that
+    the population median waiting time for customers
+    to be connected to an agent has decreased
+    from 34 minutes.
+
+    \item Since $\text{6.5}>\text{5}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    the population median duration of doctors'
+    appointments differs from 8 minutes.
+
 \end{enumerate}
 
 \protect\phantomsection\label{ex162a}{}
@@ -31332,11 +31473,46 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Exercise 16.2}}
 
 \begin{enumerate}
-    \item $8.5<13\implies\text{ reject }H_0$
-    \item $11>5\implies\text{ do not reject }H_0$
-    \item $46>21\implies\text{ do not reject }H_0$
-    \item $1.5<2\implies\text{ reject }H_0$
-    \item $4<8\implies\text{ reject }H_0$
+
+    \item Since $\text{8.5}<\text{13}$, reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is sufficient evidence to suggest that
+    the drug reduces the population median
+    asthmatic index compared with the placebo.
+
+    \item Assume that the population distribution
+    of differences in patient mass is symmetrical.\newline
+    Assume that the differences for individual
+    patients are independent.\newline
+    Since $\text{11}>\text{5}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    the diet increases the population median
+    mass of the patients.
+
+    \item Since $\text{46}>\text{21}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    there is a systematic difference between
+    the actual and estimated frequencies with
+    which pupils use the word ``like''.
+
+    \item Since $\text{1.5}<\text{2}$, reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is sufficient evidence to suggest that
+    consuming energy gels before running reduces
+    the population median time taken to complete
+    a 5000m run.
+
+    \item Assume that the population distribution
+    of differences in latency between the two
+    audio interfaces is symmetrical.\newline
+    Since $\text{4}<\text{8}$, reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is sufficient evidence to suggest that
+    the new audio interface has a lower population
+    median latency than the older interface.
+
 \end{enumerate}
 
 \protect\phantomsection\label{ex163a}{}
@@ -31345,15 +31521,63 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Exercise 16.3}}
 
 \begin{enumerate}
-    \item $-0.34>-1.96\implies\text{ do not reject }H_0$
-    \item $-1.67<-1.64\implies\text{ reject }H_0$
-    \item $-0.27>-1.64\implies\text{ do not reject }H_0$
+
+    \item Assume that the population distribution
+    of apple masses is symmetrical.\newline
+    Assume that the observations are independent.\newline
+    Since $-\text{0.34}>-\text{1.96}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    the population median mass of apples in the
+    crate differs from 150 grams.
+
+    \item Since $-\text{1.67}<-\text{1.64}$, reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is sufficient evidence to suggest that
+    the population median lifetime of the candles
+    is less than 6 hours, contradicting the
+    manufacturer's claim.
+
+    \item Since $-\text{0.95}>-\text{1.64}$, do not
+    reject $\text{H}_{\text{0}}$ at the 5\% level
+    of significance. There is insufficient evidence
+    to suggest that the population median hourly
+    wage of employed 16--17-year-olds in the area
+    is less than £9.20.
+
     \item
     \begin{enumerate}
-        \item $H_0: \eta =110, \quad H_1: \eta<110$
-        \item $-2.16>-1.64\implies\text{reject }H_0$
-        \item Assume that time taken to complete the hike is symmetrically distributed.
+
+        \item $H_0:\eta=\text{110}$ and
+        $H_1:\eta<\text{110}$.
+
+        \item
+        $\text{E}(W)=\dfrac{\text{1}}{\text{4}}
+        \times\text{32}\times\text{33}
+        =\text{264}$
+
+        $\text{V}(W)=\dfrac{\text{1}}{\text{24}}
+        \times\text{32}\times\text{33}
+        \times\text{65}=\text{2860}$
+
+        \[
+        z=\dfrac{\text{148.5}-\text{264}}
+        {\sqrt{\text{2860}}}=-\text{2.16}
+        \]
+
+        Since $-\text{2.16}<-\text{1.64}$, reject
+        $\text{H}_{\text{0}}$ at the 5\% level
+        of significance. There is sufficient
+        evidence to suggest that the population
+        median time taken to complete the hiking
+        route has decreased from 110 minutes.
+
+        \item Assume that the population distribution
+        of times taken to complete the hiking route
+        is symmetrical.
+
     \end{enumerate}
+
 \end{enumerate}
 
 \protect\phantomsection\label{re16a}{}
@@ -31362,10 +31586,44 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Chapter 16 Review Exercise}}
 
 \begin{enumerate}
-    \item $5\leqslant5\implies\text{ reject }H_0$
-    \item $14>8\implies\text{ do not reject }H_0$
-    \item $-2.40>-1.96\implies\text{ reject }H_0$
-    \item $3>2\implies\text{do not reject }H_0$
+
+    \item Since $\text{5}\leqslant\text{5}$, reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is sufficient evidence to suggest that
+    the population median number of times tables
+    questions a primary school pupil can answer
+    correctly in one minute is greater than 20.
+
+    \item Assume that the population distribution
+    of differences in driving speeds is symmetrical.\newline
+    Since $\text{14}>\text{8}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    displaying the speeds of cars on a digital sign
+    reduces the population median speed of vehicles
+    travelling up the school drive.
+
+    \item Since $-\text{2.36}<-\text{1.96}$, reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is sufficient evidence to suggest that
+    the population median amount of fuel purchased
+    by motorists at petrol stations differs
+    from 20 litres.
+
+    \item The total of the ranks is
+    $\dfrac{\text{1}}{\text{2}}\times\text{7}
+    \times\text{8}=\text{28}$.\newline
+    Therefore $W=\text{min}(\text{25},\text{28}-\text{25})
+    =\text{3}$.\newline
+    Assume that the population distribution
+    of bumper masses is symmetrical.\newline
+    Since $\text{3}>\text{2}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of significance.
+    There is insufficient evidence to suggest that
+    the population median mass of front bumpers
+    produced by the new machine differs
+    from 2.8 kilograms.
+
 \end{enumerate}
 
 \subsubsection*{Chapter 17 - Mann Whitney Rank Sum Test}\label{chapter-17---mann-whitney-rank-sum-test}
@@ -31377,23 +31635,87 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Exercise 17.1}}
 
 \begin{enumerate}
-    \item 
+
+    \item
     \begin{enumerate}
-        \item Rank sum of 20.5, or rank sum of 44.5 leading to smaller value of 20.5.
-        \item $20.5<21\implies\text{ reject }H_0$
+
+        \item The rank sum for First Year is
+        $\text{44.5}$.\newline
+        The reverse rank sum is
+        $\text{5}(\text{5}+\text{7}+\text{1})
+        -\text{44.5}=\text{20.5}$.\newline
+        Therefore $W=\text{20.5}$.
+
+        \item Since $\text{20.5}<\text{21}$, reject
+        $\text{H}_{\text{0}}$ at the 5\% level of
+        significance. There is sufficient evidence
+        to suggest that the population median
+        times tables score for First Year pupils
+        is greater than that for Third Year pupils.
+
     \end{enumerate}
-    \item $24>20\implies\text{ do not reject }H_0$
-    \item $73.5< 74\implies\text{ reject }H_0$
-    \item $25<31\implies\text{ reject }H_0$ at the 5\% level
-    \item $66.5>66\implies\text{ do not reject }H_0$ at the 5\% level
-    \item Assume distributions of learning times for each type of mouse have the same shape and variance.\\
-    $38.5>26\implies\text{ do not reject }H_0$
-    \item 
+
+    \item Since $\text{24}>\text{20}$, do not reject
+    $\text{H}_{\text{0}}$ at the 10\% level of
+    significance. There is insufficient evidence
+    to suggest that the population median mass
+    of medium-sized eggs differs between
+    WaitThistle and Largl.
+
+    \item Since $\text{73.5}<\text{74}$, reject
+    $\text{H}_{\text{0}}$ at the 2\% level of
+    significance. There is sufficient evidence
+    to suggest that the population median
+    effectiveness scores differ between
+    the two painkillers.
+
+    \item Since $\text{25}<\text{31}$, reject
+    $\text{H}_{\text{0}}$ at the 5\% level of
+    significance. There is sufficient evidence
+    to suggest that the population median mass
+    of coffee in Brewhemian Rhapsody bags
+    is greater than that in The Bean Supremacy bags.
+
+    \item Since $\text{66.5}>\text{66}$, do not
+    reject $\text{H}_{\text{0}}$ at the 5\% level
+    of significance. There is insufficient
+    evidence to suggest that the new compost
+    produces a greater population median
+    plant height than the old compost.
+
+    \item Assume that the population distributions
+    of learning times for the two types of mice
+    have the same shape and variance.\newline
+    Since $\text{38.5}>\text{26}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of
+    significance. There is insufficient evidence
+    to suggest that the population median time
+    taken to learn the maze differs between
+    field mice and house mice.
+
+    \item
     \begin{enumerate}
-        \item $\text{H}_0:\eta_\text{ohm}=\eta_\text{watts}$ and $\text{H}_1:\eta_\text{ohm}\ne\eta_\text{watts}$
-        \item $W=70$
-        \item Since $70>71$ reject $H_0$ at the 5\% level of significance. There is evidence to suggest that electric cars from Ohm-G Motors and Watts-Up Motors have a different mean driving range.
+
+        \item
+        $H_0:\eta_\text{Ohm-G}=\eta_\text{Watts-Up}$
+        and
+        $H_1:\eta_\text{Ohm-G}\ne\eta_\text{Watts-Up}$.
+
+        \item
+        $W=\min(\text{128},
+        \text{9}(\text{9}+\text{12}+\text{1})
+        -\text{128})=\text{70}$.
+
+        \item Since $\text{70}<\text{71}$, reject
+        $\text{H}_{\text{0}}$ at the 5\% level
+        of significance. There is sufficient
+        evidence to suggest that the population
+        median driving ranges differ between
+        electric cars from Ohm-G Motors
+        and Watts-Up Motors.
+
     \end{enumerate}
+
 \end{enumerate}
 
 \protect\phantomsection\label{ex172a}{}
@@ -31402,19 +31724,58 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Exercise 17.2}}
 
 \begin{enumerate}
-    \item 
+
+    \item Since $-\text{2.44}<-\text{1.64}$, reject
+    $\text{H}_{\text{0}}$ at the 5\% level of
+    significance. There is sufficient evidence
+    to suggest that the photographer takes
+    a greater population median number of
+    keepers on rainy days than on dry days.
+
+    \item Since $-\text{1.47}>-\text{2.58}$, do not
+    reject $\text{H}_{\text{0}}$ at the 1\% level
+    of significance. There is insufficient
+    evidence to suggest that the population
+    median soil pH levels differ between
+    fields in the North West and South East
+    of England.
+
+    \item Since $-\text{1.96}<-\text{1.64}$, reject
+    $\text{H}_{\text{0}}$ at the 5\% level of
+    significance. There is sufficient evidence
+    to suggest that the population median
+    cooling power of Brand A fans is greater
+    than that of Brand B fans.
+
+    \item
     \begin{enumerate}
-        \item $-3.45<-1.64\implies\text{ reject }H_0$
-        \item Assume that the population distributions of number of keepers for each weather condition have the same shape and variance.
+
+        \item The distributions of minor faults
+        do not appear to be normally distributed,
+        so a two-sample $t$-test may not be
+        appropriate. The distributions appear
+        reasonably similar in shape and spread,
+        supporting the use of a Mann-Whitney test.
+
+        \item Since $-\text{1.69}>-\text{3.09}$,
+        do not reject $\text{H}_{\text{0}}$
+        at the 0.1\% level of significance.
+        There is insufficient evidence to
+        suggest that the population median
+        number of minor faults is lower for
+        pupils from Brake My Day than for
+        pupils from Clutch Academy.
+
+        \item The sample includes only pupils
+        who passed their driving tests.
+        It therefore provides no information
+        about the proportions of pupils who
+        pass or fail from each school, which
+        would be particularly relevant to
+        someone choosing a driving school.
+
     \end{enumerate}
-    \item $-2.08>-2.58\implies\text{ do not reject }H_0$
-    \item $-2.78<-1.64\implies\text{ reject }H_0$ at the 5\% level
-    \item 
-    \begin{enumerate}
-        \item The distributions of number of minor faults for each school appear to have the same shape and variance, so a Mann-Whitney test is appropriate. The distributions do not appear to be normal, so a $t$-test would not be appropriate.
-        \item $-2.39>-3.09\implies\text{ do not reject }H_0$
-        \item This data only considers the number of minor faults for students who passed, and does not show the proportions of students who passed or failed from each school, which students are likely to want to know before choosing a driving school.
-    \end{enumerate}
+
 \end{enumerate}
 
 \protect\phantomsection\label{ex173a}{}
@@ -31423,34 +31784,101 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Exercise 17.3}}
 
 \begin{enumerate}
-    \item 
+
+    \item
     \begin{enumerate}
-        \item 56
-        \item $\{1,2,3\},\{1,2,4\},\{1,2,5\},\{1,3,4\}$
-        \item $\frac{4}{56}=\frac{1}{14}\text{ or }0.0714$
+
+        \item ${}^{\text{8}}\text{C}_\text{3}
+        =\text{56}$.
+
+        \item
+        $\{1,2,3\},\{1,2,4\},
+        \{1,2,5\},\{1,3,4\}$.
+
+        \item
+        $\dfrac{\text{4}}{\text{56}}
+        =\dfrac{\text{1}}{\text{14}}
+        =\text{0.0714}$.
+
     \end{enumerate}
+
+    \item
     \begin{enumerate}
-        \item 126
-        \item $\{1,2,3,4\},\{1,2,3,5\},\{1,2,3,6\},\{1,2,4,5\}$
-        \item $\frac{4}{126}=\frac{2}{63}\text{ or }0.0317$
+
+        \item ${}^{\text{9}}\text{C}_\text{4}
+        =\text{126}$.
+
+        \item
+        $\{1,2,3,4\},\{1,2,3,5\},
+        \{1,2,3,6\},\{1,2,4,5\}$.
+
+        \item
+        $\dfrac{\text{4}}{\text{126}}
+        =\dfrac{\text{2}}{\text{63}}
+        =\text{0.0317}$.
+
     \end{enumerate}
-    \item 
+
+    \item
     \begin{enumerate}
-        \item $1+2+4+8=15$
-        \item $\{1,2,3,4\},\{1,2,3,5\},\{1,2,3,6\},\{1,2,3,7\},\{1,2,3,8\}$\\
-        $\{1,2,3,9\},\{1,2,4,5\},\{1,2,4,6\},\{1,2,4,7\},\{1,2,4,8\}$\\
-        $\{1,2,5,6\},\{1,2,5,7\},\{1,3,4,5\},\{1,3,4,6\},\{1,3,4,7\}$\\
-        $\{1,3,5,6\},\{2,3,4,5\},\{2,3,4,6\}$
-        \item Assume that the population distributions of reactions times for each group have the same shape and variance.
-        \item $\frac{18}{330}=\frac{3}{55}\text{ or }0.0545$
-        \item $0.0545>0.05\implies\text{ do not reject }H_0$
+
+        \item $\text{1}+\text{2}+\text{4}
+        +\text{8}=\text{15}$.
+
+        \item
+        $\{1,2,3,4\},\{1,2,3,5\},
+        \{1,2,3,6\},\{1,2,3,7\},
+        \{1,2,3,8\},\{1,2,3,9\}$\\
+        $\{1,2,4,5\},\{1,2,4,6\},
+        \{1,2,4,7\},\{1,2,4,8\}$\\
+        $\{1,2,5,6\},\{1,2,5,7\},
+        \{1,3,4,5\},\{1,3,4,6\},
+        \{1,3,4,7\}$\\
+        $\{1,3,5,6\},\{2,3,4,5\},
+        \{2,3,4,6\}$.
+
+        \item Assume that the population
+        distributions of reaction times
+        for the two groups have the same
+        shape and variance.
+
+        \item
+        $\dfrac{\text{18}}{{}^{\text{11}}\text{C}_\text{4}}
+        =\dfrac{\text{18}}{\text{330}}
+        =\text{0.0545}$.
+
+        \item Since $\text{0.0545}>\text{0.05}$,
+        do not reject $\text{H}_{\text{0}}$
+        at the 5\% level of significance.
+        There is insufficient evidence
+        to suggest that consuming caffeine
+        reduces the population median
+        reaction time of the students.
+
     \end{enumerate}
-    \item 
+
+    \item
     \begin{enumerate}
-        \item $\frac{7}{495}=0.0141$
-        \item $0.0141<0.1\implies\text{ reject }H_0$
-        \item Assume that the samples of hockey and rugby players are random.
+
+        \item
+        $\dfrac{\text{7}}{{}^{\text{12}}\text{C}_\text{4}}
+        =\dfrac{\text{7}}{\text{495}}
+        =\text{0.0141}$.
+
+        \item Since $\text{0.0141}<\text{0.1}$,
+        reject $\text{H}_{\text{0}}$ at the
+        10\% level of significance.
+        There is sufficient evidence to
+        suggest that hockey players have
+        a lower population median time
+        over 800m than rugby players.
+
+        \item Assume that the samples of
+        hockey and rugby players are
+        random and independent.
+
     \end{enumerate}
+
 \end{enumerate}
 
 \protect\phantomsection\label{re17a}{}
@@ -31459,20 +31887,69 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Chapter 17 Review Exercise}}
 
 \begin{enumerate}
-    \item $34>29\implies\text{ do not reject }H_0$
-    \item 
+
+    \item Since $\text{34}>\text{29}$, do not reject
+    $\text{H}_{\text{0}}$ at the 5\% level of
+    significance. There is insufficient evidence
+    to suggest that the population median number
+    of daily wildlife sightings differs between
+    the woods and the pond.
+
+    \item
     \begin{enumerate}
-        \item The stem-and-leaf diagram shows that red wines seem to contain more alcohol on average than white wines.
-        \item $-3.04<-1.64\implies\text{ reject }H_0$
-        \item Since the stem-and-leaf diagram seems to suggest that the distributions of alcohol content for the two groups have the same shape and variance, a Mann-Whitney test would be appropriate. Since the distributions both appear to be normal-like, a $t$-test would also be appropriate.
-    \item 
+
+        \item The stem-and-leaf diagram suggests
+        that red wines generally have a higher
+        alcohol content than white wines.
+
+        \item Since $-\text{3.04}<-\text{1.64}$,
+        reject $\text{H}_{\text{0}}$ at the
+        10\% level of significance.
+        There is sufficient evidence to
+        suggest that the population median
+        alcohol content differs between
+        red and white wines.
+
+        \item The distributions appear reasonably
+        similar in shape and spread, supporting
+        the use of a Mann-Whitney test.
+        They also appear approximately normal,
+        suggesting that a two-sample $t$-test
+        may be appropriate.
+
+    \end{enumerate}
+
+    \item
     \begin{enumerate}
-        \item $H_0:\;\eta_A = \eta_B$ and $H_0:\;\eta_A \ne \eta_B$
-        \item CV$=13$. Since $12<13$ reject $H_0$ at the 2\% significance level, so there is evidence to suggest that the two populations do not have the same median.
-        \item Assuming that the samples are random, and assume that the populations have the same shape and variance.
-        \item The data for samples A and B will have been combined and ordered, with ranks assigned to each value. The rank sum for sample A will have been found, $W_A$, and then the value $4\times (4+9+1)-W_A$ will have also been calculated. \texttt{W=12} will have been the smaller of those two values.
+
+        \item $H_0:\eta_\text{A}=\eta_\text{B}$
+        and $H_1:\eta_\text{A}\ne\eta_\text{B}$.
+
+        \item Since $\text{12}<\text{13}$,
+        reject $\text{H}_{\text{0}}$ at the
+        2\% level of significance.
+        There is sufficient evidence to
+        suggest that the population medians
+        of A and B are different.
+
+        \item Assume that the two population
+        distributions have the same shape
+        and variance.\newline
+        Assume that the samples are random
+        and independent.
+
+        \item The observations from both
+        samples are combined, ordered and
+        ranked. The rank sum for the smaller
+        sample A is calculated as $W_\text{A}$.
+        The reverse rank sum is then calculated
+        as $\text{4}(\text{4}+\text{9}+\text{1})
+        -W_\text{A}$.\newline
+        The test statistic of $W=\text{12}$
+        is the smaller of these two rank sums.
+
     \end{enumerate}
-    \end{enumerate}
+
 \end{enumerate}
 
 \subsubsection*{Chapter 18 - Further Linear Regression}\label{chapter-18---further-linear-regression}

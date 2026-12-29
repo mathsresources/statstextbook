@@ -834,7 +834,7 @@ There is evidence to suggest that the median length of an Atlantic herring diffe
 
 ## Mann-Whitney from First Principles
 
-In Chapter 10, hypothesis tests were initially introduced using $p$-values, which can be compared directly to the chosen significance level to conclude a test. Exact $p$-values can also be calculated directly for Mann-Whitney tests using an approach introduced on the first page of this chapter. The conditions required for a Mann-Whitney test using the \textit{first principles} method are the same as when using critical values, but with the addition that the data must contain \textit{no tied values}, and hence no shared ranks. 
+In Chapter 10, hypothesis tests were initially introduced using $p$-values, which can be compared directly to the chosen significance level to conclude a test. Exact $p$-values can also be calculated directly for Mann-Whitney tests using an approach introduced on the first page of this chapter. The conditions required for a Mann-Whitney test using this \textit{first principles} method are the same as when using critical values, but with the addition that the data must contain \textit{no tied values}, and hence no shared ranks. 
 
 The standard steps involved in performing a one-tailed test in this manner are, for samples of size $m$ and $n$ (where $m\leqslant n$):
 

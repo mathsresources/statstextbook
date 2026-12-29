@@ -164,7 +164,7 @@ Under $\text{H}_\text{0}$, the discrete distribution of $W_+$ and $W_-$ from a s
 
 \begin{center}
     \begin{tikzpicture}[scale=0.8]
-        \node at (18*0.3,-1.2) {Discrete distribution of $W$ for $n=\text{8}$};
+        \node at (18*0.3,-1.2) {Discrete distribution of $W_{\pm}$ for $n=\text{8}$};
         \draw (0,0) -- (0.3*36,0);
         \foreach \x in {0,6,...,36}{
         \draw (0.3*\x,-0.1) -- (0.3*\x,0) node[below] {\x};
@@ -221,9 +221,9 @@ Under $\text{H}_\text{0}$, the discrete distribution of $W_+$ and $W_-$ from a s
 \end{minipage}
 \end{figure}
 
-The presence of tied ranks for this sample means that the critical value used will only be *approximate*, rather than exact. The Data Booklet (**page 15**) provides these, based on the *smaller* of $W_+$ and $W_-$, and $\text{H}_\text{0}$ is rejected when $\min(W_+,W_-)$ is **less than or equal to** the critical value.
+The presence of tied ranks for this sample means that the critical value used will only be *approximate*, rather than exact. The Data Booklet (**page 15**) provides these, based on the *smaller* of $W_+$ and $W_-$, and $\text{H}_\text{0}$ is rejected when $\text{min}(W_+,W_-)$ is **less than or equal to** the critical value.
 
-Test statistic: $W=\min(\text{12.5},\text{23.5})=\text{12.5}$
+Test statistic: $W=\text{min}(\text{12.5},\text{23.5})=\text{12.5}$
 
 Critical value: $W=\text{3}$ \; ($\alpha=\text{0.05}$, $n=\text{8}$ \text{ and two-tailed.})
 
@@ -249,11 +249,11 @@ The Wilcoxon Signed Rank test is often used for small samples for which the Cent
   \centering
 \begin{minipage}[c]{.42\textwidth}
 
-A suggested approach to obtaining $W_+$ and $W_-$ without a diagram is:
+A suggested approach to obtaining $W_+$ and $W_-$ without a diagram is:\\[0.3em]
 
 \begin{itemize}[itemsep=0pt,leftmargin=30pt]
     \item \textbf{Subtract} $\eta$ from each value.
-    \item Ignoring any \textbf{zeros}, assign ranks in ascending order by \textbf{absolute} value.
+    \item Ignoring any \textbf{zeros}, assign ranks in\newline ascending order by \textbf{absolute} value.
 \end{itemize}
 
 \end{minipage}%
@@ -346,9 +346,9 @@ Stating one assumption required, perform a Wilcoxon test to assess the claim (wi
 \end{tabular}
 \end{center}
 
-Test statistic: $W=\min(\text{15},\text{21})=\text{15}$\\[-0.5em]
+Test statistic: $W=\text{min}(\text{15},\text{21})=\text{15}$\\[-0.5em]
 
-Critical value: $W=\text{1}$ \; ($\alpha=\text{0.0}1$, $n=\text{8}$ \text{and one-tailed.})\\[-0.5em]
+Critical value: $W=\text{1}$ \; ($\alpha=\text{0.01}$, $n=\text{8}$ \text{and one-tailed.})\\[-0.5em]
 
 Since $\text{15}>\text{1}$, do not reject $\text{H}_\text{0}$ at the 1\% level of significance. 
 There is insufficient evidence to suggest that the median mass of crisps in the bags is less than the stated value of 150g.
@@ -419,7 +419,7 @@ Test whether there is sufficient evidence, at the 10\% level of significance, th
 \end{center}
 
 
-Test statistic: $W=\min(\text{39.5},\text{5.5})=\text{5.5}$ \\
+Test statistic: $W=\text{min}(\text{39.5},\text{5.5})=\text{5.5}$ \\
 
 Critical value: $W=\text{8}$ \; ($\alpha=\text{0.1}$, $n=\text{9}$ \text{and two-tailed.})\\
 
@@ -549,7 +549,7 @@ Stating an assumption required, perform a non-parametric test to assess whether 
 \end{tabular}
 \end{center}
 
-Test statistic: $W=\min(\text{55.5},\text{10.5})=\text{10.5}$\\
+Test statistic: $W=\text{min}(\text{55.5},\text{10.5})=\text{10.5}$\\
 
 Critical value: $W=\text{13}$ \; ($\alpha=\text{0.05}$, $n=\text{11}$ \text{and one-tailed.})\\
 
@@ -595,7 +595,7 @@ Use a non-parametric test to determine if there is evidence at the 5\% level tha
     Estimated value & 9 & 19 & 3 & 14 & 4 & 12 & 16 & 14 & 5 & 9 & 20 & 16 & 11 & 17 & 19
 \end{tabular}
 \end{center}
-Use a non-parametric test to investigate whether pupils can remember accurately the frequency with which they use a particular word in a verbal description.
+Use a non-parametric test to investigate whether pupils tend to overestimate or underestimate the frequency with which they use the word.
 \item Eight amateur runners are selected to study the effects of consuming energy gels before running on runners' performances at middle-distances. Each has their finish time recorded for a 5000m run without consuming energy gels beforehand, then a month later their time is recorded again for a 5000m run before which each consumed two energy gels. The data is shown in the table below, with times recorded to the nearest minute.
     \begin{center}
         \begin{tabular}{c|cccccccc}
@@ -631,7 +631,7 @@ Although large samples may allow data from *not normally-distributed* population
 \begin{minipage}[t]{.6\textwidth}
     \begin{center}
     \begin{tikzpicture}[scale=0.5]
-        \node at (22.5*0.3,-1.5) {Discrete distribution of $W$ for $n=\text{9}$};
+        \node at (22.5*0.3,-1.5) {Discrete distribution of $W_{\pm}$ for $n=\text{9}$};
         \draw (0,0) -- (0.3*45,0);
         \foreach \x in {0,5,...,45}{
         \draw (0.3*\x,-0.1) -- (0.3*\x,0) node[below] {\x};
@@ -719,7 +719,7 @@ The Data Booklet only provides Wilcoxon critical values for $n\leqslant\text{20}
 
 $$\text{E}(W)=\frac{\text{1}}{\text{4}}n(n+\text{1}) \quad \text{and} \quad \text{V}(W)=\frac{\text{1}}{\text{24}}n(n+\text{1})(\text{2}n+\text{1})$$
 
-Since here a *discrete* distribution is being approximated by the *continuous* normal distribution, a **continuity correction** is required. When using the smaller rank sum $\min(W_+,W_-)$, a continuity correction of $\text{0.5}$ should be applied.
+Since here a *discrete* distribution is being approximated by the *continuous* normal distribution, a **continuity correction** is required. When standardising using the smaller rank sum $W=\text{min}(W_+,W_-)$, a continuity correction of $\text{0.5}$ should be applied before subtracting the expected value.
 
 
 \begin{tcolorbox}[title=Example,colback=RoyalBlue!1!,colframe=RoyalBlue]
@@ -752,7 +752,7 @@ Use a non-parametric test to investigate the resident’s claim.
 
 \vspace{0.3cm}
 
-$W=\min(\text{223},\text{30})=\text{30}$\\[-0.5em]
+$W=\text{min}(\text{223},\text{30})=\text{30}$\\[-0.5em]
 
 $$\text{E}(W)=\frac{\text{1}}{\text{4}}\times \text{22}\times\text{23}=\text{126.5} \quad \text{and} \quad \text{V}(W)=\frac{\text{1}}{\text{24}}\times \text{22}\times \text{23}\times \text{45}=\text{948.75}$$\\[-0.5em]
 
@@ -835,7 +835,7 @@ Use a Wilcoxon Signed Rank test, at the 5\% significance level, to test whether 
 \end{tabular}
 \end{center}
 
-The manufacturer claims that the average lifetime is at least 6 hours. Use a non-parametric test to assess whether the sample gives evidence to suggest the manufacturer's claim is not correct.
+The manufacturer claims that the median lifetime is at least 6 hours. Use a non-parametric test to assess whether the sample gives evidence to suggest the manufacturer's claim is not correct.
     \item A local politician stated that the median hourly wage paid to young people aged 16-17 in the area is £9.20. Believing that the true median hourly wage paid is lower than this, a newspaper randomly selected 28 young people currently doing paid work and recorded their hourly wage (in £):
 \begin{center}
 \begin{tabular}{cccccccccccccc}
