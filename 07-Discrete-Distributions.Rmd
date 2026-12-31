@@ -237,7 +237,7 @@ A simple example is tossing a coin three times and counting the number of *heads
     \begin{tikzpicture}
         \def\r{0.5cm}
         \foreach \y in {0,1.2,2.4}{
-        \draw[shift={(\y,0)},thick, rounded corners=2pt] 
+        \draw[shift={(\y,0)},rounded corners=2pt] 
         (0:\r) \foreach \x in {51.43, 102.86, ..., 359} {
         -- (\x:\r)
         } -- cycle;

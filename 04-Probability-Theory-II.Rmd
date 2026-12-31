@@ -522,7 +522,7 @@ $\text{P}(\text{garage }|\text{ garden}) = \dfrac{\text{P}(\text{garden }|\text{
     \begin{itemize}[leftmargin=30pt]
         \item $\text{P}(X)=\text{0.7}$
         \item $\text{P}(Y)=\text{0.6}$
-        \item $\text{P}(Y\mid )=\text{0.5}$\\[0.5em]
+        \item $\text{P}(Y\mid X)=\text{0.5}$\\[0.5em]
     \end{itemize}
     Calculate $\text{P}(X\mid Y)$.
     \item For events $V$ and $W$:\\[0.5em]
@@ -551,7 +551,7 @@ $\text{P}(\text{garage }|\text{ garden}) = \dfrac{\text{P}(\text{garden }|\text{
     \item A region has access to a local radio station, \textit{Pacific 525}, as well as a number of national stations. When a resident of the region directs their car radio to automatically find a station, the probability that it will connect to \textit{Pacific 525} is 0.64, otherwise it will instead connect to a national station. 72\% of the time, when their car automatically connects there will be music playing.\\[1em] When their car radio connects to \textit{Pacific 525} the probability music will be playing is 0.84. If the car radio connects to a station and music is playing, determine the probability that the station is \textit{Pacific 525}.
     \item Events $E$ and $F$ are such that:
     \begin{itemize}[leftmargin=30pt]
-        \item $\text{P}(\overline{F}\mid E)=\text{0.23}$.
+        \item $\text{P}(\overline{F}\mid E)=\text{0.08}$.
         \item $\text{P}(F)=\text{0.87}$.
         \item $\text{P}(\overline{E})=\text{0.09}$.
     \end{itemize}

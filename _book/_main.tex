@@ -1363,7 +1363,7 @@ Statistical inference is the process of using sample data to draw conclusions ab
 \vspace{0pt}
     \raggedleft
 \begin{center}
-\begin{tikzpicture}[scale=0.8]
+\begin{tikzpicture}[scale=0.7]
 \draw[semithick,fill=black!10] (-0.3,2) rectangle (2.7,4);
 \draw[semithick,fill=black!10] (7.8,3) circle (1.1cm);
 \node[text width=2cm,align=center] at (1.2,3) {Population};
@@ -1625,15 +1625,13 @@ Since in practice a population is rarely available, it is common instead to calc
 
 \[\bar{x}=\frac{\sum x_i}{n}\]
 
-The sample mean is an \emph{unbiased estimator} of the population mean, meaning that if many samples were taken then the average of the many sample means obtained would tend towards the true value of the population mean.
+The sample mean is an \emph{unbiased} estimator of the population mean, meaning that the expected value of the sample mean, across repeated random samples, is equal to the population mean.
 
 Similarly, if data for an entire \emph{population} of values \(x_\text{1}, x_\text{2}, \dots, x_N\) were available, then the \textbf{population variance} (\(\sigma^\text{2}\)) could be obtained. More useful for its mathematical properties than as a value to \emph{interpret}, it is the \emph{mean of the squared differences} between each value \(x_i\) and the population mean, \(\mu\). Its units are the \emph{square} of the units of the original data, and so for data measured in grams, units of variance are (somewhat unintuitively) \(\text{grams}^\text{2}\). It can be calculated, again using an abbreviated form of summation, as:
 
 \[\sigma^\text{2}=\frac{\sum \left(x_i - \mu\right)^\text{2}}{N}\]
 
-Simply replacing \(\mu\) with \(\bar{x}\) and dividing by \(n\) tends to underestimate the population variance. The sample mean is calculated from the same observations and is the value that minimises the sum of squared deviations. As a result, the deviations from \(\bar{x}\) tend to be smaller than the deviations from the unknown population mean.
-
-Bessel's correction addresses this bias by dividing by \(n-1\) rather than \(n\). The \textbf{sample variance} is therefore
+Simply replacing \(\mu\) with \(\bar{x}\) and dividing by \(n\) tends to underestimate the population variance. The sample mean is calculated from the same observations and is the value that minimises the sum of squared deviations. As a result, the deviations from \(\bar{x}\) tend to be smaller than the deviations from the unknown population mean. \emph{Bessel's correction} addresses this bias by dividing by \(n-1\) rather than \(n\). The resulting \textbf{sample variance} is an \emph{unbiased estimator} of the population variance:
 
 \[s^\text{2}=\frac{\sum \left(x_i - \bar{x}\right)^\text{2}}{n-\text{1}} \quad \text{or} \quad s^\text{2}=\frac{\sum x_i^\text{2} - \frac{\left(\sum x_i\right)^\text{2}}{n}}{n-\text{1}}\]
 
@@ -1945,7 +1943,7 @@ Summary statistics alone are not sufficient to describe the full complexity of t
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{uniformly distributed} ($n=\text{103}$)};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symmetrical)}};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symmetrical)}};
 \draw (-0.5,0) -- (6.5,0);
 \draw[fill=black!25] (0,0) rectangle (0.25,1.8);
 \draw[fill=black!25] (0.25,0) rectangle (0.5,1.7);
@@ -1986,7 +1984,7 @@ Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symme
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{normally distributed} ($n=\text{215}$)};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symmetrical)}};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symmetrical)}};
 \draw (-0.5,0) -- (6.5,0);    
 \draw[fill=black!25] (0,0) rectangle (0.25,0);
 \draw[fill=black!25] (0.25,0) rectangle (0.5,0);
@@ -2029,7 +2027,7 @@ Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symme
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{bimodal} ($n=\text{87}$)};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(and also symmetrical)}};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{(and also symmetrical)}};
 \draw (-0.5,0) -- (6.5,0);
 \draw[fill=black!25] (0,0) rectangle (0.25,0);
 \draw[fill=black!25] (0.25,0) rectangle (0.5,0);
@@ -2070,7 +2068,7 @@ Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(and also symmetrical
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{positively skewed} ($n=\text{134}$)};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore not symmetrical)}};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore not symmetrical)}};
 \draw (-0.5,0) -- (6.5,0);
 \draw[fill=black!25] (0,0) rectangle (0.25,0);
 \draw[fill=black!25] (0.25,0) rectangle (0.5,0);
@@ -2115,7 +2113,7 @@ Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore not symmet
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{difficult to infer distributions}};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{from small samples} ($n=\text{19}$)};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{from small samples} ($n=\text{19}$)};
 \draw (-0.5,0) -- (6.5,0);
 \draw[fill=black!25] (0,0) rectangle (0.25,0);
 \draw[fill=black!25] (0.25,0) rectangle (0.5,1);
@@ -2156,7 +2154,7 @@ Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{from small samples} (
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{negatively skewed} ($n=\text{97}$)};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore not symmetrical)}};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore not symmetrical)}};
 \draw (-0.5,0) -- (6.5,0);
 \draw[fill=black!25] (-0.5,0) rectangle (-0.25,0.1);
 \draw[fill=black!25] (-0.25,0) rectangle (0,0.1);
@@ -2839,11 +2837,59 @@ People commonly talk about \emph{chance} in everyday language. For example, some
 \subsubsection*{Key definitions}\label{key-definitions}
 \addcontentsline{toc}{subsubsection}{Key definitions}
 
-In probability theory, A \emph{random experiment} is a repeatable process whose possible \emph{outcomes} can be specified, but whose outcome on any particular \emph{trial} is uncertain in advance.. The set of all possible outcomes is called the \emph{sample space} of the random experiment. Probability is assigned to \emph{events}, which can be any specified subset of the sample space and may contain one outcome, several outcomes or all possible outcomes. Events (subsets of the sample space). Probability can be interpreted as the \textbf{long-run relative frequency} of an outcome or event occurring, and values range from 0 (\emph{impossible}) to 1 (\emph{certain}).
+In probability theory, a \emph{random experiment} is a repeatable process whose possible \emph{outcomes} can be specified, but whose outcome on any particular \emph{trial} is uncertain in advance. The set of all possible outcomes is called the \emph{sample space} of the random experiment. Probability is assigned to \emph{events}, which are subsets of the sample space and may contain one outcome, several outcomes or all possible outcomes. Probability can be interpreted as the long-run relative frequency of an event occurring when a random experiment is repeated under the same conditions. Probabilities range from 0 (\emph{impossible}) to 1 (\emph{certain}).
 
 \begin{wrapfigure}{r}{0.15\textwidth}
-\centering
-\includegraphics[width=0.15\textwidth]{dice}
+\newcommand{\thingnumjj}[1]{%
+\pgfmathparse{#1==2 || #1==4 || #1==5 || #1==6}\ifnum\pgfmathresult>0\relax%
+\fill[black] (0.5,0.5) circle[radius=1/6];    % top left
+\fill[black] (-0.5,-0.5) circle[radius=1/6];\fi % bottom right
+\pgfmathparse{#1==3 || #1==4 || #1==5 || #1==6}\ifnum\pgfmathresult>0\relax%
+\fill[black] (-0.5,0.5) circle[radius=1/6];    % top right
+\fill[black] (0.5,-0.5) circle[radius=1/6];\fi % bottom left
+\pgfmathparse{#1==1 || #1==3 || #1==5}\ifnum\pgfmathresult>0\relax%
+\fill[black] (0,0) circle[radius=1/6]; \fi % center
+\ifnum#1=6\relax%
+\fill[black] (0.5,0) circle[radius=1/6];     % middle left
+\fill[black] (-0.5,0) circle[radius=1/6];\fi % middle right
+}
+\newcounter{currnumj}
+\setcounter{currnumj}{1}
+\begin{tikzpicture}
+\newcommand{\dice}[5]{
+\tdplotsetmaincoords{#3}{#4}
+\begin{scope}[shift={(#1,#2)}, tdplot_main_coords, rounded corners=#5, fill=white]
+\begin{scope}[canvas is xy plane at z=-1]
+\filldraw (-1,-1) rectangle (1,1);
+\end{scope}
+\begin{scope}[canvas is xz plane at y=-1]
+\filldraw (-1,-1) rectangle (1,1);
+\end{scope}
+\begin{scope}[canvas is yz plane at x=-1]
+\filldraw (-1,-1) rectangle (1,1);
+\end{scope}
+\begin{scope}[canvas is xy plane at z=1]
+\filldraw (-1,-1) rectangle (1,1);
+\thingnumjj{\value{currnumj}}
+\stepcounter{currnumj}
+\ifnum\value{currnumj}>6\relax\setcounter{currnumj}{1}\fi
+\end{scope}
+\begin{scope}[canvas is xz plane at y=1]
+\filldraw (-1,-1) rectangle (1,1);
+\thingnumjj{\value{currnumj}}
+\stepcounter{currnumj}
+\ifnum\value{currnumj}>6\relax\setcounter{currnumj}{1}\fi
+\end{scope}
+\begin{scope}[canvas is yz plane at x=1]
+\filldraw (-1,-1) rectangle (1,1);
+\thingnumjj{\value{currnumj}}
+\stepcounter{currnumj}
+\ifnum\value{currnumj}>6\relax\setcounter{currnumj}{1}\fi
+\end{scope}
+\end{scope}
+}
+\dice{0}{0}{70}{110}{0.3cm};
+\end{tikzpicture}
 \end{wrapfigure}
 
 For example, in the context of rolling a fair six-sided die:
@@ -2876,7 +2922,7 @@ The probability that a fair cubical die lands on 5 is \emph{one-in-six}, or \(\f
 \subsubsection*{Experimental Probability}\label{experimental-probability}
 \addcontentsline{toc}{subsubsection}{Experimental Probability}
 
-The probability of an event can be estimated by carrying out repeated trials and calculating the relative frequency with which the event occurs. This estimate is often called the \emph{experimental probability} of the event. For example, if a football fan attends 200 games of football and observes that 114 of them end with the home team winning, they may \emph{estimate} the probability of a home win by calculating a proportion:
+The probability of an event can be estimated by carrying out repeated trials and calculating the relative frequency with which the event occurs. This estimate is often called the \emph{experimental probability} of the event. For example, if a football fan records the results of 200 randomly selected football matches and observes that 114 end with the home team winning, they may \emph{estimate} the probability of a home win by calculating a proportion:
 
 \vspace{-0.4cm}
 
@@ -2941,12 +2987,12 @@ In this textbook, probabilities will be given as fractions, or decimals to 4 dec
 \addcontentsline{toc}{subsubsection}{{Exercise 2.1}}
 
 \begin{enumerate}
-    \item A letter of the English alphabet is chosen at random. State the probability that the letter chosen is:
+    \item One of the 26 letters of the English alphabet is chosen at random, with each letter equally likely to be selected. State the probability that the letter chosen is:
     \begin{multicols}{3}
     \begin{enumerate}
         \item A vowel.
         \item A consonant.
-        \item In the word \textit{`statistics'}.
+        \item Contained in the word \textit{`statistics'}.
     \end{enumerate}
     \end{multicols}
     \item A bag contains four blue, five green and six red counters. Find the probability that a randomly chosen counter is:
@@ -2965,7 +3011,7 @@ In this textbook, probabilities will be given as fractions, or decimals to 4 dec
         \item \text{P}(not caramel).
     \end{enumerate}
     \end{multicols}
-    \item The UK contains 76 cities, of which 55 are in England, 8 in Scotland, 7 in Wales and 6 in Northern Ireland. If a city in the UK is selected at random, find the probability that the chosen city is:
+    \item At the time of publication, the UK contains 76 officially designated cities, of which 55 are in England, 8 in Scotland, 7 in Wales and 6 in Northern Ireland. If a city in the UK is selected at random, find the probability that the chosen city is:
     \begin{multicols}{3}
     \begin{enumerate}
         \item In Scotland.
@@ -3149,10 +3195,19 @@ For most of the following questions, it is recommended to write out a full list 
             \item Neither porridge nor tea.
         \end{enumerate}
     \item A coin is tossed three times. Find the probability that it shows:
-    \begin{tikzpicture}[remember picture,overlay]
-        \node[xshift=1cm,yshift=0.5cm,anchor=north west] {%
-        \includegraphics[width=0.3\textwidth]{threecoins.png}};
-        \end{tikzpicture}
+    \hspace{2cm}
+    \begin{tikzpicture}[remember picture, overlay]
+        \def\r{0.5cm}
+        \foreach \y in {0,1.2,2.4}{
+        \draw[shift={(\y,0)}, rounded corners=2pt] 
+        (0:\r) \foreach \x in {51.43, 102.86, ..., 359} {
+        -- (\x:\r)
+        } -- cycle;
+        }
+        \node at (0,0) {H};
+        \node at (1.2,0) {T};
+        \node at (2.4,0) {H};
+    \end{tikzpicture}
     \begin{enumerate}
         \item Heads on at least two consecutive tosses.
         \item Heads at least twice.
@@ -3161,13 +3216,44 @@ For most of the following questions, it is recommended to write out a full list 
     \item Two six-sided dice are rolled. Find the probability that the product of the numbers obtained is less than 5.
     \item A tetrahedral (four-sided) die numbered 1 to 4 and a cubical die numbered 1 to 6 are rolled. Assuming that both dice are fair, find the probability that at least one of the numbers obtained is 2 or less.
     \item Five coins are placed in a bag, with values of 1p, 2p, 5p, 10p and 20p. Two coins are chosen at random, one after another, with the second chosen without replacement. Calculate:
-    \begin{tikzpicture}[remember picture,overlay]
-    \node[xshift=0cm,yshift=0cm,anchor=north west] {%
-    \includegraphics[width=0.25\textwidth]{coins.png}};
-    \end{tikzpicture}
     \begin{enumerate}
         \item $\text{P}(\text{the 20p is selected first})$
-        \item $\text{P}(\text{the 20p is selected as one of the two coins})$
+        \item $\text{P}(\text{the 20p is selected as one of the two coins})$\hspace{2cm}\begin{tikzpicture}[remember picture,overlay,line join=round]
+    
+    \node at (0,1) {\phantom{mouse}};
+    
+    % 1p coin
+    \draw (0,0) circle (0.497cm);
+    \node at (0,0) {\small{1p}};
+
+    % 2p coin
+    \draw (1.5,0.25) circle (0.635cm);
+    \node at (1.5,0.25) {\small{2p}};
+
+    % 5p coin
+    \draw (2.8,-0.1) circle (0.441cm);
+    \node at (2.8,-0.1) {\small{5p}};
+
+    % 10p coin
+    \draw (4.1,0.2) circle (0.6cm);
+    \node at (4.1,0.2) {\small{10p}};
+
+% 20p coin: seven-sided
+\begin{scope}[shift={(5.5,0)}]
+    \draw[rounded corners=2pt]
+        (0:0.524)
+        -- (51.43:0.524)
+        -- (102.86:0.524)
+        -- (154.29:0.524)
+        -- (205.71:0.524)
+        -- (257.14:0.524)
+        -- (308.57:0.524)
+        -- cycle;
+    \node at (0,0) {\small{20p}};
+\end{scope}
+
+
+\end{tikzpicture}
         \item $\text{P}(\text{total of the two coins}\geqslant\text{15p})$
         \item $\text{P}(\text{total of the two coins}<\text{12p})$
     \end{enumerate}
@@ -3189,13 +3275,13 @@ For most of the following questions, it is recommended to write out a full list 
 
 Tree diagrams can be created to map out the possible outcomes of a random experiment, and they are especially useful when considering two or more events. For example, consider a game involving rolling a cubical die and picking a playing card at random from a standard deck of 52 cards, with an interest in the chance of the die landing on a \emph{six} and the card picked being a \emph{diamond}:
 
-\vspace{-0.2cm}
+\vspace{-0.3cm}
 
 \begin{figure}[H]
 \centering
 \begin{tikzpicture}[grow=right,scale=1.1]
-\tikzstyle{level 1}=[level distance=3.5cm, sibling distance=3.5cm]
-\tikzstyle{level 2}=[level distance=3.5cm, sibling distance=1.75cm]
+\tikzstyle{level 1}=[level distance=3.5cm, sibling distance=3.4cm]
+\tikzstyle{level 2}=[level distance=3.5cm, sibling distance=1.7cm]
 \tikzstyle{bag} = [text width=4em, text centered]
 \tikzstyle{end} = [circle, minimum width=3pt,fill, inner sep=0pt]
 \node[bag] {}
@@ -3242,13 +3328,13 @@ Tree diagrams can be created to map out the possible outcomes of a random experi
 \end{tikzpicture}
 \end{figure}
 
-\vspace{-0.1cm}
+\vspace{-0.2cm}
 
 Tree diagrams should be completed with each \emph{branch} labelled with a probability, and each \emph{node} labelled with an event or outcome, as above. Since each split into \emph{sibling branches} should show all the possible things that can happen next, the probabilities on sibling branches should add to 1.
 
 \[\text{i.e.}\;\frac{\text{1}}{\text{6}}+\frac{\text{5}}{\text{6}}=\text{1}\;\text{ and }\;\frac{\text{3}}{\text{4}}+\frac{\text{1}}{\text{4}}=\text{1}\]
 
-Multiplying the probabilities along a path of branches gives the probability of all those events occurring together.
+The probability shown on a branch represents the probability of that outcome occurring, given the outcomes already followed along the path. Multiplying the probabilities along a path of branches gives the probability of all those events occurring together.
 
 Note that in the tree diagram above the probability of the card being a diamond does not change depending on whether the roll of the die gives a six or not; this is because the roll of the die and the drawing of the card are \textbf{independent}. In the following example the probabilities on the second stage of the tree diagram do change depending on the result of the first stage, since the first and second draws from the bag are \textbf{not independent}.
 
@@ -3258,7 +3344,7 @@ Note that in the tree diagram above the probability of the card being a diamond 
 \tcblower
 \textbf{Solution: }
 
-\vspace{-0.3cm}
+\vspace{-0.4cm}
 
 \begin{tikzpicture}[grow=right]
 \tikzstyle{level 1}=[level distance=3.5cm, sibling distance=3.5cm]
@@ -3717,9 +3803,9 @@ It should be noted that there are generally numerous different ways to approach 
 \addcontentsline{toc}{section}{{Review Exercise}}
 
 \begin{enumerate}
-    \item A box contains five red balls numbered from 1 to 5, and four yellow balls numbered from 1 to 4. A ball is selected at random from the box. Let \textit{yellow} be the event "the ball selected is yellow".
+    \item A box contains five red balls numbered from 1 to 5, and four yellow balls numbered from 1 to 4. A ball is selected at random from the box. Let $Y$ be the event "the ball selected is yellow".
     \begin{enumerate}
-        \item State \text{P}($\overline{\text{yellow}}$ $\cup$ 1).
+        \item State \text{P}($\overline{Y}$ $\cup$ 1).
     \end{enumerate}
     The ball previously selected is returned to the box. Two balls are then randomly taken from the box, without replacement.
     \begin{enumerate}[resume]
@@ -3758,7 +3844,7 @@ It should be noted that there are generally numerous different ways to approach 
     \item A board game begins with a \textit{defending} player rolling a tetrahedral die with sides numbered from 1 to 4, and a \textit{attacking} player rolling a cubical die with sides numbered from 1 to 6. The player who obtains the highest number earns a point, with a tie leading to the dice being rolled again. Both dice are fair.
     \begin{enumerate}
         \item Find the probability that the first point is earned, by either player, without the dice having to be rolled again following a tie.
-        \item Find the probability that the attacking player earns the first point.
+        \item Find the probability that the attacking player earns the first point, without the dice having to be rolled again following a tie.
     \end{enumerate}
     If the attacking player wins three points in a row, they are then awarded a \textit{bonus roll} in which they roll \textit{both} dice and gain a bonus point if the product of the numbers obtained is greater than 16.
     \begin{enumerate}[resume]
@@ -6056,7 +6142,7 @@ A common aim when working with data is to investigate possible relationships bet
 \end{tabular}
 \end{center}
 
-The sports scientist constructs a \textbf{scatterplot} to visualise the relationship between them, looking for any apparent patterns or problems. In this example, \(\text{VO}_{\text{2}}\) max is treated as the \textbf{predictor} variable (plotted on the \(x\)-axis) and 5km running time is treated as the \textbf{response} variable (plotted along the \(y\)-axis).
+The sports scientist constructs a \textbf{scatterplot} to visualise the relationship between the two variables, looking for any apparent patterns or problems. In this example, \(\text{VO}_{\text{2}}\) max is treated as the \textbf{predictor} variable (plotted on the \(x\)-axis) and 5km running time is treated as the \textbf{response} variable (plotted along the \(y\)-axis).
 
 \begin{multicols}{2}
 
@@ -6616,7 +6702,7 @@ n&=\text{22}
 \end{center} 
 \begin{enumerate}
     \item Using the scatterplot, describe the relationship between song length and tempo.
-    \item Explain why this study may not support a conclusion that longer rock songs tend to have a higher tempo than slower rock songs.
+    \item Explain why this study may not support a conclusion that longer rock songs tend to have a higher tempo than shorter rock songs.
     \item Use the summary statistics to calculate the mean song length and the mean tempo for the sample.
 \end{enumerate}
 \end{enumerate}
@@ -6627,7 +6713,7 @@ n&=\text{22}
 
 \section{Pearson's Product Moment Correlation Coefficient}\label{pearsons-product-moment-correlation-coefficient}
 
-Instead of relying on vague terms such as `strong', `moderate' and `weak', the strength of the \emph{linear relationship} between two variables can be measured and better communicated using a \textbf{correlation coefficient}. Whilst there are a number of different correlation coefficients used in statistics, the only one used in this course is \emph{Pearson's product moment correlation coefficient (PMCC)}, which can now simply be referred to as the \emph{correlation coefficient}. Given a sample of bivariate data, the \emph{sample correlation coefficient}, \(r\), can be calculated as:
+Instead of relying on imprecise terms such as `strong', `moderate' and `weak', the strength of the \emph{linear relationship} between two variables can be measured and better communicated using a \textbf{correlation coefficient}. Whilst there are a number of different correlation coefficients used in statistics, the only one used in this course is \emph{Pearson's product moment correlation coefficient (PMCC)}, which can now simply be referred to as the \emph{correlation coefficient}. Given a sample of bivariate data, the \emph{sample correlation coefficient}, \(r\), can be calculated using the formula given on \textbf{page 5} of the Data Booklet:
 
 \begin{center}
 \tcbset{width=8cm}
@@ -6677,7 +6763,7 @@ S_{xy}&=\Sigma(x-\bar{x})(y-\bar{y})=\Sigma xy-\frac{\Sigma x\Sigma y}{n}
 \end{minipage}
 \end{figure}
 
-For all sets of data, \(-\text{1}\leqslant r\leqslant \text{1}\). A correlation coefficient of \textbf{zero} suggests there is \textbf{no linear relationship} between the two variables. The sign of \(r\) indicates the direction of the observed linear association, while the magnitude of \(r\) indicates its strength in the sample. The figures below show scatterplots of sample data along with their sample correlation coefficients \(r\) and an interpretation.
+For all sets of data, \(-\text{1}\leqslant r\leqslant \text{1}\). A correlation coefficient of \textbf{zero} indicates there is \textbf{no linear relationship} in the sample between the two variables. The sign of \(r\) indicates the direction of the observed linear association, while the magnitude of \(r\) indicates its strength in the sample. The figures below show scatterplots of sample data along with their sample correlation coefficients \(r\) and an interpretation.
 
 \begin{multicols}{5}
 
@@ -7379,7 +7465,7 @@ Since the goal is to produce the \textit{best estimates} for $y$, vertical dista
 \end{minipage}
 \end{figure}
 
-Since regression lines are generally calculated from a random \emph{sample} of bivariate data points, the values for the population parameters \(\alpha\) and \(\beta\) have to be estimated, with the sample statistics \(a\) and \(b\) respectively calculated as \emph{estimators}:
+Since regression lines are generally calculated from a random \emph{sample} of bivariate data points, the population parameters \(\alpha\) and \(\beta\) must be estimated using the sample estimates \(a\) and \(b\), respectively.
 
 \begin{multicols}{2}
 
@@ -7524,7 +7610,7 @@ a&=\bar{y}-b \bar{x}=\dfrac{\text{111}}{\text{9}}-\text{0.894}\times \dfrac{\tex
 \hat{y}&=\text{2.499}+\text{0.894}x
 \end{flalign*}
     \item[(b)] $\hat{y}=\text{2.499} + \text{0.894}\times \text{7}=\text{8.757}$
-    \item[(c)] This is an example of interpolation as the value of $x=7$ is within the range of values of the other students, and consequently it may give reliable prediction.\\[0.5em] This is further supported by the the strong linear relationship suggested by the scatterplot; however, the sample size is very small.  
+    \item[(c)] This is an example of interpolation as the value of $x=7$ is within the range of values of the other students, and consequently it may give a reliable prediction.\\[0.5em] This is further supported by the strong linear relationship suggested by the scatterplot; however, the sample size is very small.  
 \end{enumerate}
 
 \end{tcolorbox}
@@ -7760,7 +7846,10 @@ The website wishes to allow users the ability to input the number of miles in th
 \draw[fill=black] (4*2.25,2.5) ellipse (0.12 and 0.06);
 \draw[fill=black] (4*2.5,2.8) ellipse (0.12 and 0.06);
 \draw[fill=black] (4*3.25,3.1) ellipse (0.12 and 0.06);
-\draw[thick] (4*0.05*120-4*6,0.019113*120+3.6639-4) -- (3.75*0.05*200-3.75*6,0.019113*195+3.6639-4);
+\draw[thick]
+(0,{0.1*(7.2366+0.3593276*120)-4})
+--
+(14,{0.1*(7.2366+0.3593276*190)-4});
 \end{tikzpicture}
 \end{center}  
 
@@ -9395,7 +9484,7 @@ A simple example is tossing a coin three times and counting the number of \emph{
     \begin{tikzpicture}
         \def\r{0.5cm}
         \foreach \y in {0,1.2,2.4}{
-        \draw[shift={(\y,0)},thick, rounded corners=2pt] 
+        \draw[shift={(\y,0)},rounded corners=2pt] 
         (0:\r) \foreach \x in {51.43, 102.86, ..., 359} {
         -- (\x:\r)
         } -- cycle;
@@ -27846,7 +27935,7 @@ So a 95\% prediction interval for the observed length of a 3kg salmon is $(\text
     \item[4.] 
     \begin{enumerate}
         \item Upper fence $=26.5$. Since both circled points shown on the box plot (28 and 47) are greater than 26.5, they are outliers.\\[0.7em]
-        \item If the lengths of their stays were found to be incorrectly recorded in the hospital's records (a data entry error), it would be valid to correct them if possible, or remove them from the dataset before. \textit{Other valid reasons are possible.}
+        \item If the lengths of their stays were found to be incorrectly recorded in the hospital's records (a data entry error), it would be valid to correct them if possible, or remove them from the dataset. \textit{Other valid reasons are possible.}
     \end{enumerate}
 \end{enumerate}
 \end{minipage}
@@ -27885,7 +27974,7 @@ So a 95\% prediction interval for the observed length of a 3kg salmon is $(\text
     \item 
     \begin{enumerate}
         \item The daily 2pm temperature appears to be more varied in January than in June, as shown by the slightly larger interquartile range. The median 2pm temperature in June was higher.
-        \item The box plots should be draw on the same horizontal scale, to make the location and spread of each more easily comparable.
+        \item The box plots should be drawn on the same horizontal scale, to make the location and spread of each more easily comparable.
     \end{enumerate}
     \item 
     \begin{enumerate}
@@ -28734,7 +28823,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \begin{enumerate}
         \item 
         \begin{enumerate}
-            \item $\text{P}(\overline{\text{yellow}}\cup 1)=\tfrac{2}{3}$
+            \item $\text{P}(\overline{Y}\cup 1)=\tfrac{2}{3}$
             \item $\text{P}(\text{neither yellow})=\tfrac{5}{18}$
         \end{enumerate}
         \item 
@@ -28744,7 +28833,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \end{enumerate}
         \item $\text{P}(\text{}F)=0.9$
         \item $\text{P}(\text{takes payment})=0.8926$
-        \item $\text{P}(\text{}N \cup \bar{A})=\tfrac{7}{25}$
+        \item $\text{P}(\text{}B \cup \bar{A})=\tfrac{7}{25}$
         \item 
         \begin{enumerate}
             \item $\text{P}(\text{not a tie})=\tfrac{5}{6}$
@@ -29199,7 +29288,6 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item 
     \begin{enumerate}
         \item The scatterplot suggests a strong positive linear relationship between back squat weight and vertical jump height.
-        \item $r=0.829$, suggesting a strong positive linear correlation between back squat weight and vertical jump height.
         \item 
         \begin{enumerate}
             \item $\hat{y}=7.237+0.3593x$
@@ -29226,7 +29314,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item[(b)] $\hat y = 212.33-0.961x$
         \item[(c)] 172\text{ bpm}
     \end{enumerate} 
-    \item $\hat y = 155.29 + 1.9018x$ 
+    \item $\hat y = 155.3 + 1.902x$ 
     \item 
     \begin{enumerate} 
         \item[(a)] The scatterplot shows a \textbf{strong positive linear relationship} between rainfall and crop yield.
@@ -32260,6 +32348,23 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item This data has only been taken from the Ochil Hills, and any results from this data may not be relevant for routes in the Lomond Hills.
     \end{enumerate}
 \end{enumerate}
+
+\chapter*{Data Sources}\label{data-sources}
+\addcontentsline{toc}{chapter}{Data Sources}
+
+\markboth{Data Sources}{DATA SOURCES}
+
+This textbook uses a combination of original, simulated and publicly available datasets. Some datasets have been adapted or simplified for educational purposes.
+
+Where data have been obtained from external sources, these are acknowledged below. Any modifications to the original datasets have been made for the purposes of teaching and assessment.
+
+\subsubsection*{Chapter 1}\label{chapter-1}
+\addcontentsline{toc}{subsubsection}{Chapter 1}
+
+\begin{itemize}
+    \item \textbf{Review Exercise, Question 4:} Data adapted from the Iris dataset, licensed under CC BY 4.0.\newline
+    Fisher, R. A. (1936). \textit{Iris} [Dataset]. UCI Machine Learning Repository. \url{https://doi.org/10.24432/C56C76}
+\end{itemize}
 
 \bibliography{book.bib,packages.bib}
 

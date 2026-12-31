@@ -312,7 +312,7 @@
     \item[4.] 
     \begin{enumerate}
         \item Upper fence $=26.5$. Since both circled points shown on the box plot (28 and 47) are greater than 26.5, they are outliers.\\[0.7em]
-        \item If the lengths of their stays were found to be incorrectly recorded in the hospital's records (a data entry error), it would be valid to correct them if possible, or remove them from the dataset before. \textit{Other valid reasons are possible.}
+        \item If the lengths of their stays were found to be incorrectly recorded in the hospital's records (a data entry error), it would be valid to correct them if possible, or remove them from the dataset. \textit{Other valid reasons are possible.}
     \end{enumerate}
 \end{enumerate}
 \end{minipage}
@@ -349,7 +349,7 @@
     \item 
     \begin{enumerate}
         \item The daily 2pm temperature appears to be more varied in January than in June, as shown by the slightly larger interquartile range. The median 2pm temperature in June was higher.
-        \item The box plots should be draw on the same horizontal scale, to make the location and spread of each more easily comparable.
+        \item The box plots should be drawn on the same horizontal scale, to make the location and spread of each more easily comparable.
     \end{enumerate}
     \item 
     \begin{enumerate}
@@ -1198,7 +1198,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \begin{enumerate}
         \item 
         \begin{enumerate}
-            \item $\text{P}(\overline{\text{yellow}}\cup 1)=\tfrac{2}{3}$
+            \item $\text{P}(\overline{Y}\cup 1)=\tfrac{2}{3}$
             \item $\text{P}(\text{neither yellow})=\tfrac{5}{18}$
         \end{enumerate}
         \item 
@@ -1208,7 +1208,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \end{enumerate}
         \item $\text{P}(\text{}F)=0.9$
         \item $\text{P}(\text{takes payment})=0.8926$
-        \item $\text{P}(\text{}N \cup \bar{A})=\tfrac{7}{25}$
+        \item $\text{P}(\text{}B \cup \bar{A})=\tfrac{7}{25}$
         \item 
         \begin{enumerate}
             \item $\text{P}(\text{not a tie})=\tfrac{5}{6}$
@@ -1243,7 +1243,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \begin{enumerate}
         \item There may be so many flowers that it is too time-consuming and impractical to make a sampling frame made up of individual flowers.
         \item A better choice of sampling unit may be areas of the field, such as one-square-metre quadrats, forming a numbered grid from which quadrats may be randomly selected.
-        \item A random number generator will help minimise a source of possible bias in the selection of quadrats to include in the sample, by ensuring it is random and not influenced by the botanist. It should help produce a sample that is may be more representative of the population of wildflowers.
+        \item A random number generator will help minimise a source of possible bias in the selection of quadrats to include in the sample, by ensuring it is random and not influenced by the botanist. It should help produce a sample that may be more representative of the population of wildflowers.
     \end{enumerate}
 \end{enumerate}
 
@@ -1305,7 +1305,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item
         \begin{enumerate}
             \item Simple random sampling.
-            \item With the 150 employees in an ordered list, selecting 30 employees requires every fifth employee ($\frac{\text{150}}{\text{30}}$) to be selected. A random cell selection tool could be used to select the first employee to be included in the sample at random from the first 5. From there, every 5th employee on the list could be selected until the sample of size 30 has been obtained.
+            \item With the 150 employees in an ordered list, selecting 30 employees requires every fifth employee ($\frac{\text{150}}{\text{30}}$) to be selected. A random number from 1 to 5 should be generated to select the starting position. Every fifth employee should then be selected until 30 employees have been chosen.
         \end{enumerate}
         \item
         \begin{enumerate}
@@ -1647,7 +1647,6 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item 
     \begin{enumerate}
         \item The scatterplot suggests a strong positive linear relationship between back squat weight and vertical jump height.
-        \item $r=0.829$, suggesting a strong positive linear correlation between back squat weight and vertical jump height.
         \item 
         \begin{enumerate}
             \item $\hat{y}=7.237+0.3593x$
@@ -1673,7 +1672,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item[(b)] $\hat y = 212.33-0.961x$
         \item[(c)] 172\text{ bpm}
     \end{enumerate} 
-    \item $\hat y = 155.29 + 1.9018x$ 
+    \item $\hat y = 155.3 + 1.902x$ 
     \item 
     \begin{enumerate} 
         \item[(a)] The scatterplot shows a \textbf{strong positive linear relationship} between rainfall and crop yield.

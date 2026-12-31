@@ -908,7 +908,7 @@ Statistical inference is the process of using sample data to draw conclusions ab
 \vspace{0pt}
     \raggedleft
 \begin{center}
-\begin{tikzpicture}[scale=0.8]
+\begin{tikzpicture}[scale=0.7]
 \draw[semithick,fill=black!10] (-0.3,2) rectangle (2.7,4);
 \draw[semithick,fill=black!10] (7.8,3) circle (1.1cm);
 \node[text width=2cm,align=center] at (1.2,3) {Population};
@@ -1167,15 +1167,13 @@ Since in practice a population is rarely available, it is common instead to calc
 
 \[\bar{x}=\frac{\sum x_i}{n}\]
 
-The sample mean is an *unbiased estimator* of the population mean, meaning that if many samples were taken then the average of the many sample means obtained would tend towards the true value of the population mean.
+The sample mean is an *unbiased* estimator of the population mean, meaning that the expected value of the sample mean, across repeated random samples, is equal to the population mean.
 
 Similarly, if data for an entire *population* of values $x_\text{1}, x_\text{2}, \dots, x_N$ were available, then the **population variance** ($\sigma^\text{2}$) could be obtained. More useful for its mathematical properties than as a value to *interpret*, it is the *mean of the squared differences* between each value $x_i$ and the population mean, $\mu$. Its units are the *square* of the units of the original data, and so for data measured in grams, units of variance are (somewhat unintuitively) $\text{grams}^\text{2}$. It can be calculated, again using an abbreviated form of summation, as:
 
 \[\sigma^\text{2}=\frac{\sum \left(x_i - \mu\right)^\text{2}}{N}\]
 
-Simply replacing $\mu$ with $\bar{x}$ and dividing by $n$ tends to underestimate the population variance. The sample mean is calculated from the same observations and is the value that minimises the sum of squared deviations. As a result, the deviations from $\bar{x}$ tend to be smaller than the deviations from the unknown population mean.
-
-Bessel’s correction addresses this bias by dividing by $n-1$ rather than $n$. The **sample variance** is therefore
+Simply replacing $\mu$ with $\bar{x}$ and dividing by $n$ tends to underestimate the population variance. The sample mean is calculated from the same observations and is the value that minimises the sum of squared deviations. As a result, the deviations from $\bar{x}$ tend to be smaller than the deviations from the unknown population mean. *Bessel’s correction* addresses this bias by dividing by $n-1$ rather than $n$. The resulting **sample variance** is an *unbiased estimator* of the population variance:
 
 \[s^\text{2}=\frac{\sum \left(x_i - \bar{x}\right)^\text{2}}{n-\text{1}} \quad \text{or} \quad s^\text{2}=\frac{\sum x_i^\text{2} - \frac{\left(\sum x_i\right)^\text{2}}{n}}{n-\text{1}}\]
 
@@ -1486,7 +1484,7 @@ Summary statistics alone are not sufficient to describe the full complexity of t
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{uniformly distributed} ($n=\text{103}$)};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symmetrical)}};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symmetrical)}};
 \draw (-0.5,0) -- (6.5,0);
 \draw[fill=black!25] (0,0) rectangle (0.25,1.8);
 \draw[fill=black!25] (0.25,0) rectangle (0.5,1.7);
@@ -1527,7 +1525,7 @@ Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symme
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{normally distributed} ($n=\text{215}$)};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symmetrical)}};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symmetrical)}};
 \draw (-0.5,0) -- (6.5,0);    
 \draw[fill=black!25] (0,0) rectangle (0.25,0);
 \draw[fill=black!25] (0.25,0) rectangle (0.5,0);
@@ -1570,7 +1568,7 @@ Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore also symme
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{bimodal} ($n=\text{87}$)};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(and also symmetrical)}};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{(and also symmetrical)}};
 \draw (-0.5,0) -- (6.5,0);
 \draw[fill=black!25] (0,0) rectangle (0.25,0);
 \draw[fill=black!25] (0.25,0) rectangle (0.5,0);
@@ -1611,7 +1609,7 @@ Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(and also symmetrical
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{positively skewed} ($n=\text{134}$)};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore not symmetrical)}};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore not symmetrical)}};
 \draw (-0.5,0) -- (6.5,0);
 \draw[fill=black!25] (0,0) rectangle (0.25,0);
 \draw[fill=black!25] (0.25,0) rectangle (0.5,0);
@@ -1656,7 +1654,7 @@ Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore not symmet
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{difficult to infer distributions}};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{from small samples} ($n=\text{19}$)};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{from small samples} ($n=\text{19}$)};
 \draw (-0.5,0) -- (6.5,0);
 \draw[fill=black!25] (0,0) rectangle (0.25,0);
 \draw[fill=black!25] (0.25,0) rectangle (0.5,1);
@@ -1697,7 +1695,7 @@ Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{from small samples} (
 \begin{tikzpicture}
 \draw[white] (-1,-1) rectangle (7,4.7);
 \node[text width = 6cm,align=center] at (3,4) {\textit{negatively skewed} ($n=\text{97}$)};
-Q1\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore not symmetrical)}};
+\node[text width = 6cm,align=center] at (3,3.4) {\textit{(therefore not symmetrical)}};
 \draw (-0.5,0) -- (6.5,0);
 \draw[fill=black!25] (-0.5,0) rectangle (-0.25,0.1);
 \draw[fill=black!25] (-0.25,0) rectangle (0,0.1);

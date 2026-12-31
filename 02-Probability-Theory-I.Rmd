@@ -6,12 +6,62 @@ People commonly talk about *chance* in everyday language. For example, someone m
 
 #### Key definitions {-}
 
-In probability theory, A *random experiment* is a repeatable process whose possible *outcomes* can be specified, but whose outcome on any particular *trial* is uncertain in advance.. The set of all possible outcomes is called the *sample space* of the random experiment. Probability is assigned to  *events*, which can be any specified subset of the sample space and may contain one outcome, several outcomes or all possible outcomes. Events (subsets of the sample space). Probability can be interpreted as the **long-run relative frequency** of an outcome or event occurring, and values range from 0 (*impossible*) to 1 (*certain*).
+In probability theory, a *random experiment* is a repeatable process whose possible *outcomes* can be specified, but whose outcome on any particular *trial* is uncertain in advance. The set of all possible outcomes is called the *sample space* of the random experiment. Probability is assigned to *events*, which are subsets of the sample space and may contain one outcome, several outcomes or all possible outcomes. Probability can be interpreted as the long-run relative frequency of an event occurring when a random experiment is repeated under the same conditions. Probabilities range from 0 (*impossible*) to 1 (*certain*).
 
 \begin{wrapfigure}{r}{0.15\textwidth}
-\centering
-\includegraphics[width=0.15\textwidth]{dice}
+\newcommand{\thingnumjj}[1]{%
+\pgfmathparse{#1==2 || #1==4 || #1==5 || #1==6}\ifnum\pgfmathresult>0\relax%
+\fill[black] (0.5,0.5) circle[radius=1/6];    % top left
+\fill[black] (-0.5,-0.5) circle[radius=1/6];\fi % bottom right
+\pgfmathparse{#1==3 || #1==4 || #1==5 || #1==6}\ifnum\pgfmathresult>0\relax%
+\fill[black] (-0.5,0.5) circle[radius=1/6];    % top right
+\fill[black] (0.5,-0.5) circle[radius=1/6];\fi % bottom left
+\pgfmathparse{#1==1 || #1==3 || #1==5}\ifnum\pgfmathresult>0\relax%
+\fill[black] (0,0) circle[radius=1/6]; \fi % center
+\ifnum#1=6\relax%
+\fill[black] (0.5,0) circle[radius=1/6];     % middle left
+\fill[black] (-0.5,0) circle[radius=1/6];\fi % middle right
+}
+\newcounter{currnumj}
+\setcounter{currnumj}{1}
+\begin{tikzpicture}
+\newcommand{\dice}[5]{
+\tdplotsetmaincoords{#3}{#4}
+\begin{scope}[shift={(#1,#2)}, tdplot_main_coords, rounded corners=#5, fill=white]
+\begin{scope}[canvas is xy plane at z=-1]
+\filldraw (-1,-1) rectangle (1,1);
+\end{scope}
+\begin{scope}[canvas is xz plane at y=-1]
+\filldraw (-1,-1) rectangle (1,1);
+\end{scope}
+\begin{scope}[canvas is yz plane at x=-1]
+\filldraw (-1,-1) rectangle (1,1);
+\end{scope}
+\begin{scope}[canvas is xy plane at z=1]
+\filldraw (-1,-1) rectangle (1,1);
+\thingnumjj{\value{currnumj}}
+\stepcounter{currnumj}
+\ifnum\value{currnumj}>6\relax\setcounter{currnumj}{1}\fi
+\end{scope}
+\begin{scope}[canvas is xz plane at y=1]
+\filldraw (-1,-1) rectangle (1,1);
+\thingnumjj{\value{currnumj}}
+\stepcounter{currnumj}
+\ifnum\value{currnumj}>6\relax\setcounter{currnumj}{1}\fi
+\end{scope}
+\begin{scope}[canvas is yz plane at x=1]
+\filldraw (-1,-1) rectangle (1,1);
+\thingnumjj{\value{currnumj}}
+\stepcounter{currnumj}
+\ifnum\value{currnumj}>6\relax\setcounter{currnumj}{1}\fi
+\end{scope}
+\end{scope}
+}
+\dice{0}{0}{70}{110}{0.3cm};
+\end{tikzpicture}
 \end{wrapfigure}
+
+
 
 For example, in the context of rolling a fair six-sided die:
 
@@ -41,7 +91,7 @@ $$\text{P}(\text{rolling a }\text{5})=\dfrac{\text{1}}{\text{6}}$$
 
 #### Experimental Probability {-}
 
-The probability of an event can be estimated by carrying out repeated trials and calculating the relative frequency with which the event occurs. This estimate is often called the *experimental probability* of the event. For example, if a football fan attends 200 games of football and observes that 114 of them end with the home team winning, they may *estimate* the probability of a home win by calculating a proportion:
+The probability of an event can be estimated by carrying out repeated trials and calculating the relative frequency with which the event occurs. This estimate is often called the *experimental probability* of the event. For example, if a football fan records the results of 200 randomly selected football matches and observes that 114 end with the home team winning, they may *estimate* the probability of a home win by calculating a proportion:
 
 \vspace{-0.4cm}
 
@@ -105,12 +155,12 @@ In this textbook, probabilities will be given as fractions, or decimals to 4 dec
 #### [Exercise 2.1](#ex21a) {-}
 
 \begin{enumerate}
-    \item A letter of the English alphabet is chosen at random. State the probability that the letter chosen is:
+    \item One of the 26 letters of the English alphabet is chosen at random, with each letter equally likely to be selected. State the probability that the letter chosen is:
     \begin{multicols}{3}
     \begin{enumerate}
         \item A vowel.
         \item A consonant.
-        \item In the word \textit{`statistics'}.
+        \item Contained in the word \textit{`statistics'}.
     \end{enumerate}
     \end{multicols}
     \item A bag contains four blue, five green and six red counters. Find the probability that a randomly chosen counter is:
@@ -129,7 +179,7 @@ In this textbook, probabilities will be given as fractions, or decimals to 4 dec
         \item \text{P}(not caramel).
     \end{enumerate}
     \end{multicols}
-    \item The UK contains 76 cities, of which 55 are in England, 8 in Scotland, 7 in Wales and 6 in Northern Ireland. If a city in the UK is selected at random, find the probability that the chosen city is:
+    \item At the time of publication, the UK contains 76 officially designated cities, of which 55 are in England, 8 in Scotland, 7 in Wales and 6 in Northern Ireland. If a city in the UK is selected at random, find the probability that the chosen city is:
     \begin{multicols}{3}
     \begin{enumerate}
         \item In Scotland.
@@ -312,10 +362,19 @@ For most of the following questions, it is recommended to write out a full list 
             \item Neither porridge nor tea.
         \end{enumerate}
     \item A coin is tossed three times. Find the probability that it shows:
-    \begin{tikzpicture}[remember picture,overlay]
-        \node[xshift=1cm,yshift=0.5cm,anchor=north west] {%
-        \includegraphics[width=0.3\textwidth]{threecoins.png}};
-        \end{tikzpicture}
+    \hspace{2cm}
+    \begin{tikzpicture}[remember picture, overlay]
+        \def\r{0.5cm}
+        \foreach \y in {0,1.2,2.4}{
+        \draw[shift={(\y,0)}, rounded corners=2pt] 
+        (0:\r) \foreach \x in {51.43, 102.86, ..., 359} {
+        -- (\x:\r)
+        } -- cycle;
+        }
+        \node at (0,0) {H};
+        \node at (1.2,0) {T};
+        \node at (2.4,0) {H};
+    \end{tikzpicture}
     \begin{enumerate}
         \item Heads on at least two consecutive tosses.
         \item Heads at least twice.
@@ -324,13 +383,44 @@ For most of the following questions, it is recommended to write out a full list 
     \item Two six-sided dice are rolled. Find the probability that the product of the numbers obtained is less than 5.
     \item A tetrahedral (four-sided) die numbered 1 to 4 and a cubical die numbered 1 to 6 are rolled. Assuming that both dice are fair, find the probability that at least one of the numbers obtained is 2 or less.
     \item Five coins are placed in a bag, with values of 1p, 2p, 5p, 10p and 20p. Two coins are chosen at random, one after another, with the second chosen without replacement. Calculate:
-    \begin{tikzpicture}[remember picture,overlay]
-    \node[xshift=0cm,yshift=0cm,anchor=north west] {%
-    \includegraphics[width=0.25\textwidth]{coins.png}};
-    \end{tikzpicture}
     \begin{enumerate}
         \item $\text{P}(\text{the 20p is selected first})$
-        \item $\text{P}(\text{the 20p is selected as one of the two coins})$
+        \item $\text{P}(\text{the 20p is selected as one of the two coins})$\hspace{2cm}\begin{tikzpicture}[remember picture,overlay,line join=round]
+    
+    \node at (0,1) {\phantom{mouse}};
+    
+    % 1p coin
+    \draw (0,0) circle (0.497cm);
+    \node at (0,0) {\small{1p}};
+
+    % 2p coin
+    \draw (1.5,0.25) circle (0.635cm);
+    \node at (1.5,0.25) {\small{2p}};
+
+    % 5p coin
+    \draw (2.8,-0.1) circle (0.441cm);
+    \node at (2.8,-0.1) {\small{5p}};
+
+    % 10p coin
+    \draw (4.1,0.2) circle (0.6cm);
+    \node at (4.1,0.2) {\small{10p}};
+
+% 20p coin: seven-sided
+\begin{scope}[shift={(5.5,0)}]
+    \draw[rounded corners=2pt]
+        (0:0.524)
+        -- (51.43:0.524)
+        -- (102.86:0.524)
+        -- (154.29:0.524)
+        -- (205.71:0.524)
+        -- (257.14:0.524)
+        -- (308.57:0.524)
+        -- cycle;
+    \node at (0,0) {\small{20p}};
+\end{scope}
+
+
+\end{tikzpicture}
         \item $\text{P}(\text{total of the two coins}\geqslant\text{15p})$
         \item $\text{P}(\text{total of the two coins}<\text{12p})$
     \end{enumerate}
@@ -352,13 +442,13 @@ For most of the following questions, it is recommended to write out a full list 
 
 Tree diagrams can be created to map out the possible outcomes of a random experiment, and they are especially useful when considering two or more events. For example, consider a game involving rolling a cubical die and picking a playing card at random from a standard deck of 52 cards, with an interest in the chance of the die landing on a *six* and the card picked being a *diamond*:
 
-\vspace{-0.2cm}
+\vspace{-0.3cm}
 
 \begin{figure}[H]
 \centering
 \begin{tikzpicture}[grow=right,scale=1.1]
-\tikzstyle{level 1}=[level distance=3.5cm, sibling distance=3.5cm]
-\tikzstyle{level 2}=[level distance=3.5cm, sibling distance=1.75cm]
+\tikzstyle{level 1}=[level distance=3.5cm, sibling distance=3.4cm]
+\tikzstyle{level 2}=[level distance=3.5cm, sibling distance=1.7cm]
 \tikzstyle{bag} = [text width=4em, text centered]
 \tikzstyle{end} = [circle, minimum width=3pt,fill, inner sep=0pt]
 \node[bag] {}
@@ -405,13 +495,13 @@ Tree diagrams can be created to map out the possible outcomes of a random experi
 \end{tikzpicture}
 \end{figure}
 
-\vspace{-0.1cm}
+\vspace{-0.2cm}
 
 Tree diagrams should be completed with each *branch* labelled with a probability, and each *node* labelled with an event or outcome, as above. Since each split into *sibling branches* should show all the possible things that can happen next, the probabilities on sibling branches should add to 1.
 
 \[\text{i.e.}\;\frac{\text{1}}{\text{6}}+\frac{\text{5}}{\text{6}}=\text{1}\;\text{ and }\;\frac{\text{3}}{\text{4}}+\frac{\text{1}}{\text{4}}=\text{1}\]
 
-Multiplying the probabilities along a path of branches gives the probability of all those events occurring together.
+The probability shown on a branch represents the probability of that outcome occurring, given the outcomes already followed along the path. Multiplying the probabilities along a path of branches gives the probability of all those events occurring together.
 
 Note that in the tree diagram above the probability of the card being a diamond does not change depending on whether the roll of the die gives a six or not; this is because the roll of the die and the drawing of the card are **independent**. In the following example the probabilities on the second stage of the tree diagram do change depending on the result of the first stage, since the first and second draws from the bag are **not independent**.
 
@@ -421,7 +511,7 @@ Note that in the tree diagram above the probability of the card being a diamond 
 \tcblower
 \textbf{Solution: }
 
-\vspace{-0.3cm}
+\vspace{-0.4cm}
 
 \begin{tikzpicture}[grow=right]
 \tikzstyle{level 1}=[level distance=3.5cm, sibling distance=3.5cm]
@@ -875,9 +965,9 @@ It should be noted that there are generally numerous different ways to approach 
 ## [Review Exercise](#re2a) {-}
 
 \begin{enumerate}
-    \item A box contains five red balls numbered from 1 to 5, and four yellow balls numbered from 1 to 4. A ball is selected at random from the box. Let \textit{yellow} be the event "the ball selected is yellow".
+    \item A box contains five red balls numbered from 1 to 5, and four yellow balls numbered from 1 to 4. A ball is selected at random from the box. Let $Y$ be the event "the ball selected is yellow".
     \begin{enumerate}
-        \item State \text{P}($\overline{\text{yellow}}$ $\cup$ 1).
+        \item State \text{P}($\overline{Y}$ $\cup$ 1).
     \end{enumerate}
     The ball previously selected is returned to the box. Two balls are then randomly taken from the box, without replacement.
     \begin{enumerate}[resume]
@@ -916,7 +1006,7 @@ It should be noted that there are generally numerous different ways to approach 
     \item A board game begins with a \textit{defending} player rolling a tetrahedral die with sides numbered from 1 to 4, and a \textit{attacking} player rolling a cubical die with sides numbered from 1 to 6. The player who obtains the highest number earns a point, with a tie leading to the dice being rolled again. Both dice are fair.
     \begin{enumerate}
         \item Find the probability that the first point is earned, by either player, without the dice having to be rolled again following a tie.
-        \item Find the probability that the attacking player earns the first point.
+        \item Find the probability that the attacking player earns the first point, without the dice having to be rolled again following a tie.
     \end{enumerate}
     If the attacking player wins three points in a row, they are then awarded a \textit{bonus roll} in which they roll \textit{both} dice and gain a bonus point if the product of the numbers obtained is greater than 16.
     \begin{enumerate}[resume]

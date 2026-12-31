@@ -341,7 +341,7 @@ In this course, knowledge is required of *four random sampling methods* and *two
 
 ### Simple Random Sampling (Random) {-}
 
-With *simple random sampling* each unit of the sampling frame is *equally likely* to be selected, such as by drawing names out of a hat. In general, a simple random sample of size $n$ can be selected from a population of size $N$ by numbering the units in the sampling frame from 1 to $N$, then selecting $n$ unique random numbers using a random number generator. Those units in the sampling frame corresponding to those numbers generated are then selected to form the sample.
+With *simple random sampling*, every possible sample of a given size has an *equal probability* of being selected from the sampling frame, such as by drawing names out of a hat. In general, a simple random sample of size $n$ can be selected from a population of size $N$ by numbering the units in the sampling frame from 1 to $N$, then selecting $n$ unique random numbers using a random number generator. Those units in the sampling frame corresponding to those numbers generated are then selected to form the sample.
 
 For example, a simple random sample of 15 pupils from a year group of 120 can be made by numbering a list of pupils from the year group from 1 to 120, then selecting 15 random numbers using a random number generator. The 15 pupils allocated these numbers then form the sample.
 
@@ -993,7 +993,7 @@ For example, a hospital wishing to survey its staff about the food in the staff 
 
 \pagebreak
 
-The following sampling methods are *non-random*. Random sampling methods are generally preferred as they reduce bias and improve representativeness, whereas non-random methods should be used with caution.
+Random sampling methods are generally preferred because they reduce the risk of selection bias and support more reliable statistical inference. The following *non-random* sampling methods are described so that it can be recognised when they have been used.
 
 ### Convenience Sampling (Non-random) {-}
 

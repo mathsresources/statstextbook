@@ -14,7 +14,7 @@ A common aim when working with data is to investigate possible relationships bet
 \end{tabular}
 \end{center}
 
-The sports scientist constructs a **scatterplot** to visualise the relationship between them, looking for any apparent patterns or problems. In this example, $\text{VO}_{\text{2}}$ max is treated as the **predictor** variable (plotted on the $x$-axis) and 5km running time is treated as the **response** variable (plotted along the $y$-axis). 
+The sports scientist constructs a **scatterplot** to visualise the relationship between the two variables, looking for any apparent patterns or problems. In this example, $\text{VO}_{\text{2}}$ max is treated as the **predictor** variable (plotted on the $x$-axis) and 5km running time is treated as the **response** variable (plotted along the $y$-axis). 
  
 \begin{multicols}{2}
 
@@ -573,7 +573,7 @@ n&=\text{22}
 \end{center} 
 \begin{enumerate}
     \item Using the scatterplot, describe the relationship between song length and tempo.
-    \item Explain why this study may not support a conclusion that longer rock songs tend to have a higher tempo than slower rock songs.
+    \item Explain why this study may not support a conclusion that longer rock songs tend to have a higher tempo than shorter rock songs.
     \item Use the summary statistics to calculate the mean song length and the mean tempo for the sample.
 \end{enumerate}
 \end{enumerate}
@@ -584,7 +584,7 @@ n&=\text{22}
 
 ## Pearson's Product Moment Correlation Coefficient
 
-Instead of relying on vague terms such as 'strong', 'moderate' and 'weak', the strength of the *linear relationship* between two variables can be measured and better communicated using a **correlation coefficient**. Whilst there are a number of different correlation coefficients used in statistics, the only one used in this course is *Pearson's product moment correlation coefficient (PMCC)*, which can now simply be referred to as the *correlation coefficient*. Given a sample of bivariate data, the *sample correlation coefficient*, $r$, can be calculated as:
+Instead of relying on imprecise terms such as 'strong', 'moderate' and 'weak', the strength of the *linear relationship* between two variables can be measured and better communicated using a **correlation coefficient**. Whilst there are a number of different correlation coefficients used in statistics, the only one used in this course is *Pearson's product moment correlation coefficient (PMCC)*, which can now simply be referred to as the *correlation coefficient*. Given a sample of bivariate data, the *sample correlation coefficient*, $r$, can be calculated using the formula given on **page 5** of the Data Booklet:
 
 \begin{center}
 \tcbset{width=8cm}
@@ -634,7 +634,7 @@ S_{xy}&=\Sigma(x-\bar{x})(y-\bar{y})=\Sigma xy-\frac{\Sigma x\Sigma y}{n}
 \end{minipage}
 \end{figure}
 
-For all sets of data, $-\text{1}\leqslant r\leqslant \text{1}$. A correlation coefficient of **zero** suggests there is **no linear relationship** between the two variables. The sign of $r$ indicates the direction of the observed linear association, while the magnitude of $r$ indicates its strength in the sample. The figures below show scatterplots of sample data along with their sample correlation coefficients $r$ and an interpretation. 
+For all sets of data, $-\text{1}\leqslant r\leqslant \text{1}$. A correlation coefficient of **zero** indicates there is **no linear relationship** in the sample between the two variables. The sign of $r$ indicates the direction of the observed linear association, while the magnitude of $r$ indicates its strength in the sample. The figures below show scatterplots of sample data along with their sample correlation coefficients $r$ and an interpretation. 
 
 \begin{multicols}{5}
 
@@ -1337,7 +1337,7 @@ Since the goal is to produce the \textit{best estimates} for $y$, vertical dista
 \end{minipage}
 \end{figure}
 
-Since regression lines are generally calculated from a random *sample* of bivariate data points, the values for the population parameters $\alpha$ and $\beta$ have to be estimated, with the sample statistics $a$ and $b$ respectively calculated as *estimators*:   
+Since regression lines are generally calculated from a random *sample* of bivariate data points, the population parameters $\alpha$ and $\beta$ must be estimated using the sample estimates $a$ and $b$, respectively.
 
 \begin{multicols}{2}
 
@@ -1484,7 +1484,7 @@ a&=\bar{y}-b \bar{x}=\dfrac{\text{111}}{\text{9}}-\text{0.894}\times \dfrac{\tex
 \hat{y}&=\text{2.499}+\text{0.894}x
 \end{flalign*}
     \item[(b)] $\hat{y}=\text{2.499} + \text{0.894}\times \text{7}=\text{8.757}$
-    \item[(c)] This is an example of interpolation as the value of $x=7$ is within the range of values of the other students, and consequently it may give reliable prediction.\\[0.5em] This is further supported by the the strong linear relationship suggested by the scatterplot; however, the sample size is very small.  
+    \item[(c)] This is an example of interpolation as the value of $x=7$ is within the range of values of the other students, and consequently it may give a reliable prediction.\\[0.5em] This is further supported by the strong linear relationship suggested by the scatterplot; however, the sample size is very small.  
 \end{enumerate}
 
 \end{tcolorbox}
@@ -1719,7 +1719,10 @@ The website wishes to allow users the ability to input the number of miles in th
 \draw[fill=black] (4*2.25,2.5) ellipse (0.12 and 0.06);
 \draw[fill=black] (4*2.5,2.8) ellipse (0.12 and 0.06);
 \draw[fill=black] (4*3.25,3.1) ellipse (0.12 and 0.06);
-\draw[thick] (4*0.05*120-4*6,0.019113*120+3.6639-4) -- (3.75*0.05*200-3.75*6,0.019113*195+3.6639-4);
+\draw[thick]
+(0,{0.1*(7.2366+0.3593276*120)-4})
+--
+(14,{0.1*(7.2366+0.3593276*190)-4});
 \end{tikzpicture}
 \end{center}  
 
