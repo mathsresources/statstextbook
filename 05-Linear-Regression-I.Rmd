@@ -1639,7 +1639,7 @@ The website wishes to allow users the ability to input the number of miles in th
     \vfill\null
     \columnbreak
     \begin{center}
-        \begin{tikzpicture}[scale=0.8]
+        \begin{tikzpicture}[scale=0.9]
         \draw (0,-0.5) rectangle (5.5,4.3);
         \foreach \x in {0,5,...,20}{
         \draw (0.25*\x,-0.1-0.5) -- (0.25*\x,0-0.5) node[below] {\x};
@@ -1672,84 +1672,112 @@ The website wishes to allow users the ability to input the number of miles in th
         \end{tikzpicture}
     \end{center}
     \end{multicols}
-\item A strength and conditioning coach wants to increase the vertical jump height performance in their trainees and considers whether back squat weight has an impact on vertical jump height performance. The summary statistics below are taken from the back squat weight ($x$ in kg) and vertical jump height ($y$ in cm) achieved by a random sample of 29 of the coach’s trainees.
+\item A sports scientist wishes to increase athletes' aerobic fitness and is exploring whether sleeping longer may have an impact on it. The summary statistics below are taken from the average nightly sleep duration ($x$, in hours) and distance covered in a 12-minute running test ($y$, in metres) for a
+    random sample of 25 athletes.
 
 \begin{multicols}{2}
 
 \begin{center}
-\begin{tikzpicture}[scale=0.8,xscale=0.5]
-\draw (0,-0.1) -- (3.75*4,-0.1);
-\draw (0,0) -- (0,5);
-\node[rotate=90] at (-3,2.5) {Vertical jump height (cm)};
-\node at (4*2,-1.2) {Back squat weight (kg)};
-\foreach \y in {40,50,...,90}
-\node[anchor=east] at (-0.2,0.1*\y-4) {\y};
-\foreach \y in {40,45,...,90}
-\draw[semithick] (0,0.1*\y-4) -- (-0.1,0.1*\y-4);
-\foreach \x in {120,130,...,190}
-\node at (4*0.05*\x-4*6,-0.6) {\x};
-\foreach \x in {120,125,...,195}
-\draw[semithick] (4*0.05*\x-4*6,-0.2) -- (4*0.05*\x-4*6,-0.1);
-\draw[fill=black] (4*0,0.600000000000001) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*0.350000000000001,2.2) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*0.5,1.8) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1.5,2.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*3,3) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.6,2.4) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.4,2) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1.9,2.2) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2,2.1) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.75,4.4) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.5,3.7) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*0.75,1.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2,2.2) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1,1.5) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.9,3.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.1,2.5) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.25,2.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.9,3.2) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1.25,1.8) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1.1,1.5) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*3.5,3.4) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.4,2.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*3,3.1) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.25,2.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*3.5,3.7) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1.25,1.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.25,2.5) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.5,2.8) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*3.25,3.1) ellipse (0.12 and 0.06);
+\begin{tikzpicture}[yscale=0.7,xscale=1.4]
+
+% Axes
+\draw (5,-0.1) -- (10,-0.1);
+\draw (5,0) -- (5,5.2);
+
+% Axis labels
+\node[rotate=90] at (3.8,2.5) {Distance (metres)};
+\node at (7.5,-1.5) {Sleep duration (hours)};
+
+% Vertical axis: 1700 to 2700 metres
+\foreach \y in {1700,1900,...,2700}{
+    \node[anchor=east] at (4.9,0.005*\y-8.5) {\y};
+    \draw[semithick]
+    (5,0.005*\y-8.5) -- (4.9,0.005*\y-8.5);
+}
+
+% Horizontal axis: 5 to 10 hours
+\foreach \x in {5,6,...,10}{
+    \node at (\x,-0.5) {\x};
+    \draw[semithick] (\x,-0.2) -- (\x,-0.1);
+}
+
+% Simulated observations
+\foreach \x/\y in {
+5.2/1935,
+5.4/1865,
+5.7/2014,
+5.9/1952,
+6.1/1968,
+6.3/1799,
+6.4/1986,
+6.6/2103,
+6.8/2058,
+6.9/1970,
+7.1/2147,
+7.2/2087,
+7.4/2053,
+7.5/2175,
+7.7/2230,
+7.8/2101,
+8.0/2163,
+8.1/2150,
+8.3/2363,
+8.5/2177,
+8.6/2466,
+8.8/2424,
+9.0/2416,
+9.2/2445,
+9.5/2561
+}{
+    \draw[fill=black]
+    (\x,0.005*\y-8.5) ellipse (0.04 and 0.08);
+}
+
+% Sample least squares regression line
 \draw[thick]
-(0,{0.1*(7.2366+0.3593276*120)-4})
+(5.2,{0.005*(1045.82158+149.25250*5.2)-8.5})
 --
-(14,{0.1*(7.2366+0.3593276*190)-4});
+(9.5,{0.005*(1045.82158+149.25250*9.5)-8.5});
+
 \end{tikzpicture}
-\end{center}  
+\end{center}
 
 \begin{center}
 \begin{tabular}{c}
   \phantom{-}\\[0.2em]
-  $\Sigma x=\text{4673}$\\[0.6em]
-  $\Sigma x^\text{2}=\text{763101}$\\[0.6em]
-  $\Sigma xy=\text{308020}$\\[0.6em]
-  $\Sigma y=\text{1889}$\\[0.6em]
-  $\Sigma y^\text{2}=\text{124945}$\\[0.6em]
-  $n=\text{29}$
+  $\Sigma x=\text{184}$\\[0.6em]
+  $\Sigma x^\text{2}=\text{1390.2}$\\[0.6em]
+  $\Sigma xy=\text{399922}$\\[0.6em]
+  $\Sigma y=\text{53608}$\\[0.6em]
+  $\Sigma y^\text{2}=\text{115934058}$\\[0.6em]
+  $n=\text{25}$
 \end{tabular}
 \end{center}
 
 \end{multicols}
 
-\vspace{-0.8cm}
+\vspace{-0.5cm}
 
     \begin{enumerate}
-        \item[(a)] Use the scatterplot to comment on the relationship between vertical jump height and back squat weight.
-        \item[(b)] The coach wishes to use the data to predict vertical jump height.
+        \item[(a)] Use the scatterplot to comment on the relationship
+        between average nightly sleep duration and distance
+        covered in the 12-minute running test.
+
+        \item[(b)] The sports scientist wishes to use the data
+        to predict performance in the running test.
         \begin{enumerate}
-            \item Find the equation of the least squares regression line of vertical jump height on back squat weight.
-            \item Estimate the vertical jump height of a trainee who back squats 165kg and comment on the reliability of this estimate.
+            \item Find the equation of the least squares regression
+            line of distance on sleep duration.
+
+            \item Estimate the distance covered in the running
+            test by an athlete who sleeps for an average of
+            7.6 hours per night, and comment on the reliability
+            of this estimate.
         \end{enumerate}
-        \item[(c) ] Based on the correlation coefficient the coach advises that increasing their back squat weight will increase their vertical jump height. Give a reason why this advice is not necessarily correct.
+
+        \item[(c)] Based on the correlation, the sports scientist
+        advises that increasing nightly sleep duration will improve performance in the running test. Give a reason why this is not necessarily
+        correct.
     \end{enumerate}
     \item A sample of bivariate data collected by a researcher is shown in the table below.
     \begin{center}

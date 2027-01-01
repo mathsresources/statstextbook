@@ -432,7 +432,7 @@ Problems may require a probability distribution to first be tabulated, such as b
 $$\text{E}(X)=\text{0}\times \frac{\text{2}}{\text{15}}+\text{1}\times \frac{\text{8}}{\text{15}}+\text{2}\times \frac{\text{1}}{\text{3}}=\frac{\text{6}}{\text{5}}=\text{1.2}$$
 \end{tcolorbox}
 
-This is reasonable, since two cubes are drawn and 60\% of the cubes are red, giving an expected number of red cubes of $\text{2}\times \text{0.6}=\text{1.22}\times\text{0.6}=\text{1.22}\times\text{0.6}=\text{1.2}$.
+This is reasonable, since two cubes are drawn and 60\% of the cubes are red, giving an expected number of red cubes of $\text{2}\times \text{0.6}=\text{1.2}$.
 
 \pagebreak
 
@@ -853,7 +853,7 @@ Proof:
 
 \end{tcolorbox}
 
-Note that any laws relating to the *standard deviation* of a linear transformation ($\text{SD}(aX\pm b)$) cannot be expressed as concisely, so such problems must be tackled by *first finding the variance* ($\text{V}(aX\pm b)$).
+The *standard deviation* of a linear transformation can be found by first calculating the variance and then taking its *square root*.
 
 \begin{tcolorbox}[title=Example,colback=RoyalBlue!1!,colframe=RoyalBlue]
 \textbf{Problem:} Random variable $Y$ has mean 1.5 and standard deviation 0.8.\\ Determine the standard deviation of $\text{10}Y+\text{25}$.
@@ -961,7 +961,7 @@ Note that any laws relating to the *standard deviation* of a linear transformati
 
 ## Combining Random Variables
 
-As well as linear transformations of a single random variable, new variables can be created by adding (or subtracting) random variables. Given random variables $X$ and $Y$, for example, $W = X + Y$ is a new random variable formed from them. When studying the long-run behaviour of combined random variables, by considering their expectation and variance, it is important to consider whether the variables are *independent*. The laws relating to **variance** below *only* apply when the variables are **independent**.
+As well as linear transformations of a single random variable, new variables can be created by adding (or subtracting) random variables. Given random variables $X$ and $Y$, for example, $W = X + Y$ is a new random variable formed from them. When studying the long-run behaviour of combined random variables, by considering their expectation and variance, it is important to consider whether the variables are *independent*. The laws relating to **variance** below apply when the variables are **independent**.
 
 \begin{centering}
 \begin{tcolorbox}[adjusted title=For random variables $X$ and $Y$:, halign title = center,colback=red!5,colframe=red!70!black, halign = center]

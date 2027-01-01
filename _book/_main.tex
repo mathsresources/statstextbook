@@ -4204,7 +4204,7 @@ In this course, knowledge is required of \emph{four random sampling methods} and
 \subsection*{Simple Random Sampling (Random)}\label{simple-random-sampling-random}
 \addcontentsline{toc}{subsection}{Simple Random Sampling (Random)}
 
-With \emph{simple random sampling} each unit of the sampling frame is \emph{equally likely} to be selected, such as by drawing names out of a hat. In general, a simple random sample of size \(n\) can be selected from a population of size \(N\) by numbering the units in the sampling frame from 1 to \(N\), then selecting \(n\) unique random numbers using a random number generator. Those units in the sampling frame corresponding to those numbers generated are then selected to form the sample.
+With \emph{simple random sampling}, every possible sample of a given size has an \emph{equal probability} of being selected from the sampling frame, such as by drawing names out of a hat. In general, a simple random sample of size \(n\) can be selected from a population of size \(N\) by numbering the units in the sampling frame from 1 to \(N\), then selecting \(n\) unique random numbers using a random number generator. Those units in the sampling frame corresponding to those numbers generated are then selected to form the sample.
 
 For example, a simple random sample of 15 pupils from a year group of 120 can be made by numbering a list of pupils from the year group from 1 to 120, then selecting 15 random numbers using a random number generator. The 15 pupils allocated these numbers then form the sample.
 
@@ -4859,7 +4859,7 @@ For example, a hospital wishing to survey its staff about the food in the staff 
 
 \pagebreak
 
-The following sampling methods are \emph{non-random}. Random sampling methods are generally preferred as they reduce bias and improve representativeness, whereas non-random methods should be used with caution.
+Random sampling methods are generally preferred because they reduce the risk of selection bias and support more reliable statistical inference. The following \emph{non-random} sampling methods are described so that it can be recognised when they have been used.
 
 \subsection*{Convenience Sampling (Non-random)}\label{convenience-sampling-non-random}
 \addcontentsline{toc}{subsection}{Convenience Sampling (Non-random)}
@@ -5733,7 +5733,7 @@ $\text{P}(\text{garage }|\text{ garden}) = \dfrac{\text{P}(\text{garden }|\text{
     \begin{itemize}[leftmargin=30pt]
         \item $\text{P}(X)=\text{0.7}$
         \item $\text{P}(Y)=\text{0.6}$
-        \item $\text{P}(Y\mid )=\text{0.5}$\\[0.5em]
+        \item $\text{P}(Y\mid X)=\text{0.5}$\\[0.5em]
     \end{itemize}
     Calculate $\text{P}(X\mid Y)$.
     \item For events $V$ and $W$:\\[0.5em]
@@ -5762,7 +5762,7 @@ $\text{P}(\text{garage }|\text{ garden}) = \dfrac{\text{P}(\text{garden }|\text{
     \item A region has access to a local radio station, \textit{Pacific 525}, as well as a number of national stations. When a resident of the region directs their car radio to automatically find a station, the probability that it will connect to \textit{Pacific 525} is 0.64, otherwise it will instead connect to a national station. 72\% of the time, when their car automatically connects there will be music playing.\\[1em] When their car radio connects to \textit{Pacific 525} the probability music will be playing is 0.84. If the car radio connects to a station and music is playing, determine the probability that the station is \textit{Pacific 525}.
     \item Events $E$ and $F$ are such that:
     \begin{itemize}[leftmargin=30pt]
-        \item $\text{P}(\overline{F}\mid E)=\text{0.23}$.
+        \item $\text{P}(\overline{F}\mid E)=\text{0.08}$.
         \item $\text{P}(F)=\text{0.87}$.
         \item $\text{P}(\overline{E})=\text{0.09}$.
     \end{itemize}
@@ -5936,7 +5936,7 @@ The advantage of tree diagrams, for questions where they are suitable, is that t
         \item When she doesn't know it, the probability she will like it is 0.3.
     \end{itemize}
     Determine the proportion of songs Betty hears on the radio that she likes.
-    \item An obstacle course consists of three parts, with each part needed to be completed successfully for a competitor to be allowed to move on to the next. 30\% of competitors fail to complete the first part, and of those who make it onto the second part only 40\% manage to make it onto the third part. Of those that do make it on to the third part, however, 65\% successfully complete it. Calculate the probability that a competitor does not successfully finish the obstacle course.
+    \item An obstacle course consists of three parts, with each part needed to be completed successfully for a competitor to be allowed to move on to the next. 30\% of competitors fail to complete the first part, and of those who make it onto the second part only 40\% manage to make it onto the third part. Of those that do make it onto the third part, however, 65\% successfully complete it. Calculate the probability that a competitor does not successfully finish the obstacle course.
     \item As part of a study examining the survival rates of hedgehogs over winter hibernation periods, a number of hedgehogs are captured, have their mass recorded,  are tagged and then are released. Depending on their recorded mass they are classed as having a "good weight", an "average weight" or being "underweight", with 18\%, 76\% and 6\% observed respectively in each category. From the study it is found that the probability of survival for each category is 91\%, 72\% and 35\% respectively. Assuming that the distribution of hedgehog masses and probabilities of survival can be taken as representative of hedgehog populations in general, find the proportion of hedgehogs that do not survive winter hibernation. 
     \item The probability of being dealt a pair (such as two fives) in an opening hand in a game of poker is 0.06. If this happens, a particular player knows that based on their game history they have a probability of 0.83 of winning the hand, whilst otherwise they have a probability of 0.36. Calculate the probability that they win a hand.
 \end{enumerate}
@@ -6042,7 +6042,7 @@ It may be surprising that such a high proportion of positives are false positive
         \item Of those sent by express delivery, 98\% arrive undamaged.
         \item 91\% of the orders sent by regular deliveries arrive undamaged.
     \end{itemize}
-   Customers are requested to submit a form online to confirm whether their order arrived damaged or undamaged.
+   Customers submit a form online for every order to confirm whether it arrived damaged or undamaged.
    \begin{enumerate}
        \item Determine the probability that a form received by the company states that an order arrived damaged.
        \item Given that an order arrived damaged, calculate the probability that the order was sent by express delivery.
@@ -6053,7 +6053,7 @@ It may be surprising that such a high proportion of positives are false positive
         \item Given that an attachment is flagged, calculate the probability that it is malicious.
     \end{enumerate}
     \item A pupil sitting a multiple choice test is able to answer $\frac{\text{3}}{\text{4}}$ of the questions and guesses the rest. They know from trying practice tests that the probability that they are correct in the questions they are able to answer is 0.9, whilst they have a one-in-five chance of getting a correct answer by guessing. Determine the probability that a question which they get wrong was one that they guessed.
-    \item A marketing campaign for a new product is estimated to have been seen by three times as many people through its social media advert as by its promotional email. The probability that seeing the social media advert leads to a person visiting their website is 0.037, whilst for the promotional email that figure drops to 0.021. 
+    \item A marketing campaign for a new product is estimated to have been seen by three times as many people through its social media advert as by its promotional email. The probability that seeing the social media advert leads to a person visiting their website is 0.037, whilst for the promotional email that figure drops to 0.021. Assume that each person sees the campaign through only one of these two methods.
     \begin{enumerate}
         \item Determine the probability that someone who sees the marketing campaign in either form visits the website.
         \item Determine the probability that a visit to the website due to the marketing campaign came from that person seeing the social media advert.
@@ -6110,7 +6110,7 @@ It may be surprising that such a high proportion of positives are false positive
         \item Calculate the probability that a randomly selected laptop comes with its original power supply.
         \item Determine the probability that a randomly selected laptop is a Mac laptop, given that it does not come with its original power supply.
     \end{enumerate}
-    \item At the start of each round of a board game played by four players, a random process determines who gets to go 1st, who goes 2nd who goes 3rd and who goes 4th. Sam knows that when she plays against her three friends, she wins the round two-thirds of the time when she goes 1st, half of the time when she goes 2nd and only a fifth of the time when she goes either 3rd or 4th.
+    \item At the start of each round of a board game played by four players, a random process determines who gets to go 1st, who goes 2nd, who goes 3rd, and who goes 4th. Sam knows that when she plays against her three friends, she wins the round two-thirds of the time when she goes 1st, half of the time when she goes 2nd and only a fifth of the time when she goes either 3rd or 4th.
     \begin{enumerate}
         \item Assuming that each round is independent of the result of previous rounds, calculate the proportion of rounds that Sam wins.
         \item Given that Sam lost the last round, calculate the probability that she went 1st.
@@ -7766,7 +7766,7 @@ The website wishes to allow users the ability to input the number of miles in th
     \vfill\null
     \columnbreak
     \begin{center}
-        \begin{tikzpicture}[scale=0.8]
+        \begin{tikzpicture}[scale=0.9]
         \draw (0,-0.5) rectangle (5.5,4.3);
         \foreach \x in {0,5,...,20}{
         \draw (0.25*\x,-0.1-0.5) -- (0.25*\x,0-0.5) node[below] {\x};
@@ -7799,84 +7799,112 @@ The website wishes to allow users the ability to input the number of miles in th
         \end{tikzpicture}
     \end{center}
     \end{multicols}
-\item A strength and conditioning coach wants to increase the vertical jump height performance in their trainees and considers whether back squat weight has an impact on vertical jump height performance. The summary statistics below are taken from the back squat weight ($x$ in kg) and vertical jump height ($y$ in cm) achieved by a random sample of 29 of the coach’s trainees.
+\item A sports scientist wishes to increase athletes' aerobic fitness and is exploring whether sleeping longer may have an impact on it. The summary statistics below are taken from the average nightly sleep duration ($x$, in hours) and distance covered in a 12-minute running test ($y$, in metres) for a
+    random sample of 25 athletes.
 
 \begin{multicols}{2}
 
 \begin{center}
-\begin{tikzpicture}[scale=0.8,xscale=0.5]
-\draw (0,-0.1) -- (3.75*4,-0.1);
-\draw (0,0) -- (0,5);
-\node[rotate=90] at (-3,2.5) {Vertical jump height (cm)};
-\node at (4*2,-1.2) {Back squat weight (kg)};
-\foreach \y in {40,50,...,90}
-\node[anchor=east] at (-0.2,0.1*\y-4) {\y};
-\foreach \y in {40,45,...,90}
-\draw[semithick] (0,0.1*\y-4) -- (-0.1,0.1*\y-4);
-\foreach \x in {120,130,...,190}
-\node at (4*0.05*\x-4*6,-0.6) {\x};
-\foreach \x in {120,125,...,195}
-\draw[semithick] (4*0.05*\x-4*6,-0.2) -- (4*0.05*\x-4*6,-0.1);
-\draw[fill=black] (4*0,0.600000000000001) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*0.350000000000001,2.2) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*0.5,1.8) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1.5,2.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*3,3) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.6,2.4) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.4,2) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1.9,2.2) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2,2.1) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.75,4.4) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.5,3.7) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*0.75,1.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2,2.2) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1,1.5) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.9,3.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.1,2.5) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.25,2.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.9,3.2) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1.25,1.8) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1.1,1.5) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*3.5,3.4) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.4,2.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*3,3.1) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.25,2.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*3.5,3.7) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*1.25,1.6) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.25,2.5) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*2.5,2.8) ellipse (0.12 and 0.06);
-\draw[fill=black] (4*3.25,3.1) ellipse (0.12 and 0.06);
+\begin{tikzpicture}[yscale=0.7,xscale=1.4]
+
+% Axes
+\draw (5,-0.1) -- (10,-0.1);
+\draw (5,0) -- (5,5.2);
+
+% Axis labels
+\node[rotate=90] at (3.8,2.5) {Distance (metres)};
+\node at (7.5,-1.5) {Sleep duration (hours)};
+
+% Vertical axis: 1700 to 2700 metres
+\foreach \y in {1700,1900,...,2700}{
+    \node[anchor=east] at (4.9,0.005*\y-8.5) {\y};
+    \draw[semithick]
+    (5,0.005*\y-8.5) -- (4.9,0.005*\y-8.5);
+}
+
+% Horizontal axis: 5 to 10 hours
+\foreach \x in {5,6,...,10}{
+    \node at (\x,-0.5) {\x};
+    \draw[semithick] (\x,-0.2) -- (\x,-0.1);
+}
+
+% Simulated observations
+\foreach \x/\y in {
+5.2/1935,
+5.4/1865,
+5.7/2014,
+5.9/1952,
+6.1/1968,
+6.3/1799,
+6.4/1986,
+6.6/2103,
+6.8/2058,
+6.9/1970,
+7.1/2147,
+7.2/2087,
+7.4/2053,
+7.5/2175,
+7.7/2230,
+7.8/2101,
+8.0/2163,
+8.1/2150,
+8.3/2363,
+8.5/2177,
+8.6/2466,
+8.8/2424,
+9.0/2416,
+9.2/2445,
+9.5/2561
+}{
+    \draw[fill=black]
+    (\x,0.005*\y-8.5) ellipse (0.04 and 0.08);
+}
+
+% Sample least squares regression line
 \draw[thick]
-(0,{0.1*(7.2366+0.3593276*120)-4})
+(5.2,{0.005*(1045.82158+149.25250*5.2)-8.5})
 --
-(14,{0.1*(7.2366+0.3593276*190)-4});
+(9.5,{0.005*(1045.82158+149.25250*9.5)-8.5});
+
 \end{tikzpicture}
-\end{center}  
+\end{center}
 
 \begin{center}
 \begin{tabular}{c}
   \phantom{-}\\[0.2em]
-  $\Sigma x=\text{4673}$\\[0.6em]
-  $\Sigma x^\text{2}=\text{763101}$\\[0.6em]
-  $\Sigma xy=\text{308020}$\\[0.6em]
-  $\Sigma y=\text{1889}$\\[0.6em]
-  $\Sigma y^\text{2}=\text{124945}$\\[0.6em]
-  $n=\text{29}$
+  $\Sigma x=\text{184}$\\[0.6em]
+  $\Sigma x^\text{2}=\text{1390.2}$\\[0.6em]
+  $\Sigma xy=\text{399922}$\\[0.6em]
+  $\Sigma y=\text{53608}$\\[0.6em]
+  $\Sigma y^\text{2}=\text{115934058}$\\[0.6em]
+  $n=\text{25}$
 \end{tabular}
 \end{center}
 
 \end{multicols}
 
-\vspace{-0.8cm}
+\vspace{-0.5cm}
 
     \begin{enumerate}
-        \item[(a)] Use the scatterplot to comment on the relationship between vertical jump height and back squat weight.
-        \item[(b)] The coach wishes to use the data to predict vertical jump height.
+        \item[(a)] Use the scatterplot to comment on the relationship
+        between average nightly sleep duration and distance
+        covered in the 12-minute running test.
+
+        \item[(b)] The sports scientist wishes to use the data
+        to predict performance in the running test.
         \begin{enumerate}
-            \item Find the equation of the least squares regression line of vertical jump height on back squat weight.
-            \item Estimate the vertical jump height of a trainee who back squats 165kg and comment on the reliability of this estimate.
+            \item Find the equation of the least squares regression
+            line of distance on sleep duration.
+
+            \item Estimate the distance covered in the running
+            test by an athlete who sleeps for an average of
+            7.6 hours per night, and comment on the reliability
+            of this estimate.
         \end{enumerate}
-        \item[(c) ] Based on the correlation coefficient the coach advises that increasing their back squat weight will increase their vertical jump height. Give a reason why this advice is not necessarily correct.
+
+        \item[(c)] Based on the correlation, the sports scientist
+        advises that increasing nightly sleep duration will improve performance in the running test. Give a reason why this is not necessarily
+        correct.
     \end{enumerate}
     \item A sample of bivariate data collected by a researcher is shown in the table below.
     \begin{center}
@@ -8525,7 +8553,7 @@ Problems may require a probability distribution to first be tabulated, such as b
 $$\text{E}(X)=\text{0}\times \frac{\text{2}}{\text{15}}+\text{1}\times \frac{\text{8}}{\text{15}}+\text{2}\times \frac{\text{1}}{\text{3}}=\frac{\text{6}}{\text{5}}=\text{1.2}$$
 \end{tcolorbox}
 
-This is reasonable, since two cubes are drawn and 60\% of the cubes are red, giving an expected number of red cubes of \(\text{2}\times \text{0.6}=\text{1.22}\times\text{0.6}=\text{1.22}\times\text{0.6}=\text{1.2}\).
+This is reasonable, since two cubes are drawn and 60\% of the cubes are red, giving an expected number of red cubes of \(\text{2}\times \text{0.6}=\text{1.2}\).
 
 \pagebreak
 
@@ -8949,7 +8977,7 @@ Proof:
 
 \end{tcolorbox}
 
-Note that any laws relating to the \emph{standard deviation} of a linear transformation (\(\text{SD}(aX\pm b)\)) cannot be expressed as concisely, so such problems must be tackled by \emph{first finding the variance} (\(\text{V}(aX\pm b)\)).
+The \emph{standard deviation} of a linear transformation can be found by first calculating the variance and then taking its \emph{square root}.
 
 \begin{tcolorbox}[title=Example,colback=RoyalBlue!1!,colframe=RoyalBlue]
 \textbf{Problem:} Random variable $Y$ has mean 1.5 and standard deviation 0.8.\\ Determine the standard deviation of $\text{10}Y+\text{25}$.
@@ -9058,7 +9086,7 @@ Note that any laws relating to the \emph{standard deviation} of a linear transfo
 
 \section{Combining Random Variables}\label{combining-random-variables}
 
-As well as linear transformations of a single random variable, new variables can be created by adding (or subtracting) random variables. Given random variables \(X\) and \(Y\), for example, \(W = X + Y\) is a new random variable formed from them. When studying the long-run behaviour of combined random variables, by considering their expectation and variance, it is important to consider whether the variables are \emph{independent}. The laws relating to \textbf{variance} below \emph{only} apply when the variables are \textbf{independent}.
+As well as linear transformations of a single random variable, new variables can be created by adding (or subtracting) random variables. Given random variables \(X\) and \(Y\), for example, \(W = X + Y\) is a new random variable formed from them. When studying the long-run behaviour of combined random variables, by considering their expectation and variance, it is important to consider whether the variables are \emph{independent}. The laws relating to \textbf{variance} below apply when the variables are \textbf{independent}.
 
 \begin{centering}
 \begin{tcolorbox}[adjusted title=For random variables $X$ and $Y$:, halign title = center,colback=red!5,colframe=red!70!black, halign = center]
@@ -9246,7 +9274,7 @@ Hence the mean total thickness of the three books is 9.3cm, and the standard dev
 \chapter{Discrete Distributions}\label{discrete-distributions}
 
 \begin{center}
-\say{\textit{All models are wrong, but some models are useful.}}
+\say{\textit{All models are wrong, but some are useful.}}
 \end{center}
 
 \subsection*{Models, Conditions and Assumptions}\label{models-conditions-and-assumptions}
@@ -28870,7 +28898,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \begin{enumerate}
         \item There may be so many flowers that it is too time-consuming and impractical to make a sampling frame made up of individual flowers.
         \item A better choice of sampling unit may be areas of the field, such as one-square-metre quadrats, forming a numbered grid from which quadrats may be randomly selected.
-        \item A random number generator will help minimise a source of possible bias in the selection of quadrats to include in the sample, by ensuring it is random and not influenced by the botanist. It should help produce a sample that is may be more representative of the population of wildflowers.
+        \item A random number generator will help minimise a source of possible bias in the selection of quadrats to include in the sample, by ensuring it is random and not influenced by the botanist. It should help produce a sample that may be more representative of the population of wildflowers.
     \end{enumerate}
 \end{enumerate}
 
@@ -28934,7 +28962,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item
         \begin{enumerate}
             \item Simple random sampling.
-            \item With the 150 employees in an ordered list, selecting 30 employees requires every fifth employee ($\frac{\text{150}}{\text{30}}$) to be selected. A random cell selection tool could be used to select the first employee to be included in the sample at random from the first 5. From there, every 5th employee on the list could be selected until the sample of size 30 has been obtained.
+            \item With the 150 employees in an ordered list, selecting 30 employees requires every fifth employee ($\frac{\text{150}}{\text{30}}$) to be selected. A random number from 1 to 5 should be generated to select the starting position. Every fifth employee should then be selected until 30 employees have been chosen.
         \end{enumerate}
         \item
         \begin{enumerate}
@@ -29120,7 +29148,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
     \item $\text{P}(\text{pass }|\text{ car})=0.8446$
     \item $\text{P}(\text{Pacific 525 }|\text{ music})=0.7467$
-    \item $\text{P}(\overline{E}|F)=0.1946$
+    \item $\text{P}(\overline{E}|F)=0.0370$
 \end{enumerate}
 \end{multicols}
 
@@ -29287,14 +29315,24 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
     \item 
     \begin{enumerate}
-        \item The scatterplot suggests a strong positive linear relationship between back squat weight and vertical jump height.
-        \item 
-        \begin{enumerate}
-            \item $\hat{y}=7.237+0.3593x$
-            \item $\hat{y}=66.5$cm. This estimate may be considered reasonably reliable since it is interpolation and the correlation is strong.
-        \end{enumerate}
-        \item This advice may not be correct since correlation does not imply causation; a correlation between squat weight and jump height does not necessarily mean increasing squat weight will lead to an increase in jump height. There may be other factors influencing both variables.
+    \item The scatterplot suggests a strong positive linear
+    relationship between average nightly sleep duration
+    and distance covered in the 12-minute running test.
+
+    \item
+    \begin{enumerate}
+        \item $\hat{y}=1045.822+149.253x$
+
+        \item $\hat{y}=2180.1$ metres. This estimate may be
+        considered reasonably reliable since it is interpolation
+        and the linear relationship is strong.
     \end{enumerate}
+
+    \item Correlation does not imply causation. Although athletes
+    who sleep longer tend to cover greater distances in the
+    running test, this does not necessarily mean that increasing
+    sleep duration will cause an improvement. Other factors may influence both variables.
+\end{enumerate}
     \item
     \begin{enumerate}
         \item $\hat{y}=36.63-0.0392x$
@@ -29336,9 +29374,100 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \begin{multicols}{2}
 
-\begin{enumerate} \item \begin{enumerate} \item[(a)] Probabilities sum to $1.1>1$. \item[(b)] Probabilities sum to $\frac45\neq1$. \item[(c)] Outcomes are not numerical values,\newline so $C$ is not a random variable. \item[(d)] Contains a negative probability. \end{enumerate} \item \begin{enumerate} \item[(a)] $k=0.4$ \item[(b)] $k=0.2$ \item[(c)] $k=0.2$ \item[(d)] $k=0.05$ \end{enumerate} \item \begin{enumerate} \item[(a)] $c=0.3$ \item[(b)] $0.05$ \item[(c)] $0.45$ \item[(d)] $0.50$ \item[(e)] $0.50$ \item[(f)] $0.55$ \item[(g)] $0.10$ \item[(h)] $0.65$ \end{enumerate}
-\columnbreak
-\item \( \begin{array}{c|ccc} e & 0 & 1 & 2\\ \hline P(E=e) & \frac{5}{18} & \frac{5}{9} & \frac16 \end{array} \) \item \begin{enumerate} \item[(a)] \( \begin{array}{c|cccc} x & 0 & 1 & 2 & 3\\ \hline P(X=x) & \frac1{10} & \frac15 & \frac3{10} & \frac25 \end{array} \) \item[(b)] $\displaystyle \frac{7}{10}$ \end{enumerate} \item \begin{enumerate} \item[(a)] \( \begin{array}{c|cccc} x & 1 & 2 & 3 & 4\\ \hline P(X=x) & \frac1{30} & \frac2{15} & \frac3{10} & \frac8{15} \end{array} \) \item[(b)] $\displaystyle \frac7{15}$ \end{enumerate} \item \begin{enumerate} \item[(a)] \( \begin{array}{c|ccc} f & 0 & 1 & 2\\ \hline P(F=f) & \frac{25}{36} & \frac{10}{36} & \frac1{36} \end{array} \) \item[(b)] \( \begin{array}{c|cccc} t & 0 & 1 & 2 & 3\\ \hline P(T=t) & \frac18 & \frac38 & \frac38 & \frac18 \end{array} \)  \end{enumerate} \end{enumerate}
+\begin{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] Probabilities sum to $1.1>1$.
+        \item[(b)] Probabilities sum to $\frac45\neq1$.
+        \item[(c)] Outcomes are not numerical values,
+        so $C$ is not a random variable.
+        \item[(d)] Contains a negative probability.
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] $k=0.4$
+        \item[(b)] $k=0.2$
+        \item[(c)] $k=0.2$
+        \item[(d)] $k=0.05$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] $c=0.3$
+        \item[(b)] $0.05$
+        \item[(c)] $0.45$
+        \item[(d)] $0.50$
+        \item[(e)] $0.50$
+        \item[(f)] $0.55$
+        \item[(g)] $0.10$
+        \item[(h)] $0.65$
+    \end{enumerate}
+
+    \columnbreak
+
+    \item
+    \(
+    \begin{array}{c|ccc}
+        e & 0 & 1 & 2\\
+        \hline
+        P(E=e) & \frac{5}{18} & \frac{5}{9} & \frac16
+    \end{array}
+    \)
+
+    \item
+    \begin{enumerate}
+        \item[(a)]
+        \(
+        \begin{array}{c|cccc}
+            x & 0 & 1 & 2 & 3\\
+            \hline
+            P(X=x) & \frac1{10} & \frac15 & \frac3{10} & \frac25
+        \end{array}
+        \)
+
+        \item[(b)] $\displaystyle\frac7{10}$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)]
+        \(
+        \begin{array}{c|cccc}
+            x & 1 & 2 & 3 & 4\\
+            \hline
+            P(X=x) & \frac1{30} & \frac2{15} & \frac3{10} & \frac8{15}
+        \end{array}
+        \)
+
+        \item[(b)] $\displaystyle\frac7{15}$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)]
+        \(
+        \begin{array}{c|ccc}
+            f & 0 & 1 & 2\\
+            \hline
+            P(F=f) & \frac{25}{36} & \frac{10}{36} & \frac1{36}
+        \end{array}
+        \)
+
+        \item[(b)]
+        \(
+        \begin{array}{c|cccc}
+            t & 0 & 1 & 2 & 3\\
+            \hline
+            P(T=t) & \frac18 & \frac38 & \frac38 & \frac18
+        \end{array}
+        \)
+    \end{enumerate}
+
+\end{enumerate}
+
+
 
 \end{multicols}
 
@@ -29351,7 +29480,90 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \begin{multicols}{2}
 
-\begin{enumerate} \item \begin{enumerate} \item[(a)] \( E(X)=4.5 \) \item[(b)] \( k=\frac{2}{5} \) \( E(Y)=3.1 \) \end{enumerate} \item \begin{enumerate} \item[(a)] \( \begin{array}{c|cccccccc} x & 1&2&3&4&5&6&7&8\\ \hline P(X=x) &\frac18&\frac18&\frac18&\frac18 &\frac18&\frac18&\frac18&\frac18 \end{array} \) \item[(b)] \( P(4\le X\le 6)=\frac38 \) \item[(c)] \( E(X)=4.5 \) \end{enumerate} \item \( \begin{array}{c|cc} x & 10 & 20\\ \hline P(X=x) & 0.4 & 0.6 \end{array} \) \item \( E(X)=\frac54=1.25 \)  \item \( E(Y)=\frac54=1.25 \) \columnbreak \item \begin{enumerate} \item[(a)] \( \begin{array}{c|ccc} y & -2 & 3 & 8\\ \hline P(Y=y) & \frac{16}{25} & \frac{8}{25} & \frac1{25} \end{array} \) \item[(b)] \( E(Y)=-1 \) \end{enumerate} \item \begin{enumerate} \item[(a)] \( \begin{array}{c|ccc} m & 2 & 3 & 4\\ \hline P(M=m) & \frac{3}{10} & \frac{6}{10} & \frac{1}{10} \end{array} \) \item[(b)] \( \mu=2.8 \) \end{enumerate} \item \begin{enumerate} \item[(a)] \( \begin{array}{c|cccc} w & -4 & -2 & 1 & 4\\ \hline P(W=w) & \frac18 & \frac38 & \frac38 & \frac18 \end{array} \) \item[(b)] \( E(W)=0 \) \end{enumerate} \item \(a=0,\qquad b=0.4 \) \end{enumerate}
+\begin{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] \( E(X)=4.5 \)
+        \item[(b)] \( k=\frac25,\quad E(Y)=3.05 \)
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)]
+        \(
+        \begin{array}{c|cccccccc}
+            x & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8\\
+            \hline
+            P(X=x) & \frac18 & \frac18 & \frac18 & \frac18
+                   & \frac18 & \frac18 & \frac18 & \frac18
+        \end{array}
+        \)
+
+        \item[(b)] \( P(4\le X\le 6)=\frac38 \)
+        \item[(c)] \( E(X)=4.5 \)
+    \end{enumerate}
+
+    \item
+    \(
+    \begin{array}{c|cc}
+        x & 10 & 20\\
+        \hline
+        P(X=x) & 0.4 & 0.6
+    \end{array}
+    \)
+
+    \item \( E(X)=\frac54=1.25 \)
+
+    \item \( E(Y)=\frac54=1.25 \)
+
+    \columnbreak
+
+    \item
+    \begin{enumerate}
+        \item[(a)]
+        \(
+        \begin{array}{c|ccc}
+            y & -2 & 3 & 8\\
+            \hline
+            P(Y=y) & \frac{16}{25} & \frac8{25} & \frac1{25}
+        \end{array}
+        \)
+
+        \item[(b)] \( E(Y)=0 \)
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)]
+        \(
+        \begin{array}{c|ccc}
+            m & 2 & 3 & 4\\
+            \hline
+            P(M=m) & \frac3{10} & \frac6{10} & \frac1{10}
+        \end{array}
+        \)
+
+        \item[(b)] \( \mu=2.8 \)
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)]
+        \(
+        \begin{array}{c|cccc}
+            w & -4 & -2 & 1 & 4\\
+            \hline
+            P(W=w) & \frac18 & \frac38 & \frac38 & \frac18
+        \end{array}
+        \)
+
+        \item[(b)] \( E(W)=-\frac38=-0.375 \)
+    \end{enumerate}
+
+    \item \( a=0.1,\qquad b=0.3 \)
+
+\end{enumerate}
 
 \end{multicols}
 
@@ -29362,7 +29574,62 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \begin{multicols}{2}
 
-\begin{enumerate} \item \begin{enumerate} \item[(a)] $7$ \item[(b)] $-2.6$ \item[(c)] $-3$ \end{enumerate} \item \begin{enumerate} \item[(a)] $7.5$ \item[(b)] $-4$ \item[(c)] $\frac{2}{3}$ \end{enumerate} \item \begin{enumerate} \item[(a)] $-11$ \item[(b)] $-2$ \item[(c)] $1$ \end{enumerate} \item \begin{enumerate} \item[(a)] $3$ \item[(b)] $1.6$ \item[(c)] $-9$ \end{enumerate} \columnbreak \item \begin{enumerate} \item[(a)] \( k=0.15 \) \item[(b)] \( P(4<X\le 6)=0.65 \) \item[(c)] \( E(X)=4.95 \) \item[(d)] \( E(4X+1)=20.8 \) \end{enumerate} \item \( \mu=7.5 \) \item \( E(Y)=5.5 \) \item \begin{enumerate} \item[(a)] \( E(X)=4.5 \) \item[(b)] \( Y=2X-10 \) \item[(c)] \( E(Y)=-1 \) \item[(d)] On average, a player loses £1 per game, so repeated play will tend to result in an overall loss. \end{enumerate} \item \( E(X)=2.5 \) \end{enumerate}
+\begin{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] $7$
+        \item[(b)] $-2.6$
+        \item[(c)] $-3$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] $7.5$
+        \item[(b)] $-4$
+        \item[(c)] $\frac23$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] $-11$
+        \item[(b)] $2$
+        \item[(c)] $1$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] $3$
+        \item[(b)] $1.6$
+        \item[(c)] $-9$
+    \end{enumerate}
+
+    \columnbreak
+
+    \item
+    \begin{enumerate}
+        \item[(a)] \( k=0.15 \)
+        \item[(b)] \( P(4<X\le 6)=0.65 \)
+        \item[(c)] \( E(X)=4.95 \)
+        \item[(d)] \( E(4X+1)=20.8 \)
+    \end{enumerate}
+
+    \item \( \mu=7.5 \)
+
+    \item \( E(Y)=5.5 \)
+
+    \item
+    \begin{enumerate}
+        \item[(a)] \( E(X)=4.5 \)
+        \item[(b)] \( Y=2X-10 \)
+        \item[(c)] \( E(Y)=-1 \)
+        \item[(d)] On average, a player loses £1 per game,
+        so repeated play will tend to result in an overall loss.
+    \end{enumerate}
+
+    \item \( E(X)=2.5 \)
+
+\end{enumerate}
 
 \end{multicols}
 
@@ -29373,7 +29640,105 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \begin{multicols}{2}
 
-\begin{enumerate} \item \begin{enumerate} \item[(a)] \( E(X)=2.9\)\\[0.2em]\(V(X)=7.89 \) \item[(b)] \( k=\frac{1}{20} \)\\[0.2em] \( E(Y)=2.45\) \\[0.2em] \(V(Y)=1.4475 \) \end{enumerate} \item \begin{enumerate} \item[(a)] \( \begin{array}{c|cccc} x&1&2&3&4\\[0.2em] \hline P(X=x)&\frac14&\frac14&\frac14&\frac14 \end{array} \) \item[(b)] \( E(X)=2.5 \) \item[(c)] \( V(X)=1.25 \) \end{enumerate} \item \( \begin{array}{c|ccc} x&0&1&2\\[0.2em] \hline P(X=x)&\frac{2}{15}&\frac{8}{15}&\frac13 \end{array} \) \\[0.2em]\( E(X)=1.2\) \\[0.2em] \(V(X)=0.426\overline{6} =\frac{32}{75} \) \item \( \begin{array}{c|ccc} y&0&1&2\\[0.2em] \hline P(Y=y)&\frac1{16}&\frac6{16}&\frac9{16} \end{array} \)\\[0.2em] \( E(Y)=1.5, \qquad V(Y)=0.375 =\frac38 \) \columnbreak \item \( \begin{array}{c|cc} x&4&12\\[0.2em] \hline P(X=x)&\frac14&\frac34 \end{array} \)\\[0.2em] \( V(X)=12 \) \item \( E(X)=0.25 \), \( V(X)=4.6875 =\frac{75}{16} \) \item Profit distribution: \( \begin{array}{c|ccc} x&-10&0&40\\[0.2em] \hline P(X=x)&\frac{25}{36}&\frac{10}{36}&\frac1{36} \end{array} \) \( E(X)=-\frac{25}{9} \)\\[0.2em] \( V(X)=120.987654\ldots =\frac{9800}{81} \) \item \begin{enumerate} \item[(a)] \( \begin{array}{c|cccc} x&0&1&2&3\\[0.2em] \hline P(X=x)&\frac18&\frac38&\frac38&\frac18 \end{array} \) \item[(b)] \( E(X)=1.5 \) \( V(X)=0.75 \) \end{enumerate} \item \begin{enumerate} \item[(a)] \( E(X)=8 \) \item[(b)] \( p=0.2 \) \end{enumerate} \item \( k=1 \) \end{enumerate}
+\begin{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] \( E(X)=2.9 \)\\[0.2em]
+        \( V(X)=8.19 \)
+
+        \item[(b)] \( k=\frac1{20} \)\\[0.2em]
+        \( E(Y)=2.45 \)\\[0.2em]
+        \( V(Y)=2.0475 \)
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)]
+        \(
+        \begin{array}{c|cccc}
+            x & 1 & 2 & 3 & 4\\
+            \hline
+            P(X=x) & \frac14 & \frac14 & \frac14 & \frac14
+        \end{array}
+        \)
+
+        \item[(b)] \( E(X)=2.5 \)
+        \item[(c)] \( V(X)=1.25 \)
+    \end{enumerate}
+
+    \item
+    \(
+    \begin{array}{c|ccc}
+        x & 0 & 1 & 2\\
+        \hline
+        P(X=x) & \frac2{15} & \frac8{15} & \frac13
+    \end{array}
+    \)\\[0.2em]
+    \( E(X)=1.2 \)\\[0.2em]
+    \( V(X)=\frac{32}{75}=0.426\overline{6} \)
+
+    \item
+    \(
+    \begin{array}{c|ccc}
+        y & 0 & 1 & 2\\
+        \hline
+        P(Y=y) & \frac1{16} & \frac6{16} & \frac9{16}
+    \end{array}
+    \)\\[0.2em]
+    \( E(Y)=1.5,\qquad V(Y)=0.375=\frac38 \)
+
+    \columnbreak
+
+    \item
+    \(
+    \begin{array}{c|cc}
+        x & 4 & 12\\
+        \hline
+        P(X=x) & \frac14 & \frac34
+    \end{array}
+    \)\\[0.2em]
+    \( V(X)=12 \)
+
+    \item
+    \( E(X)=0.25 \)\\[0.2em]
+    \( V(X)=4.6875=\frac{75}{16} \)
+
+    \item
+    Profit distribution:
+    \(
+    \begin{array}{c|ccc}
+        x & -10 & 0 & 40\\
+        \hline
+        P(X=x) & \frac{25}{36} & \frac{10}{36} & \frac1{36}
+    \end{array}
+    \)\\[0.2em]
+    \( E(X)=-\frac{35}{6} \)\\[0.2em]
+    \( V(X)=\frac{2875}{36}\approx79.8611 \)
+
+    \item
+    \begin{enumerate}
+        \item[(a)]
+        \(
+        \begin{array}{c|cccc}
+            x & 0 & 1 & 2 & 3\\
+            \hline
+            P(X=x) & \frac18 & \frac38 & \frac38 & \frac18
+        \end{array}
+        \)
+
+        \item[(b)] \( E(X)=1.5,\qquad V(X)=0.75 \)
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] \( E(X)=8 \)
+        \item[(b)] \( p=0.2 \)
+    \end{enumerate}
+
+    \item \( k=1 \)
+
+\end{enumerate}
 
 \end{multicols}
 
@@ -29386,7 +29751,79 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \begin{multicols}{2}
 
-\begin{enumerate} \item \begin{enumerate} \item $12$ \item $32$ \item $4\sqrt{2}$ \end{enumerate} \item \begin{enumerate} \item $3$ \item $3$ \item $\sqrt{3}$ \end{enumerate} \item \begin{enumerate} \item $1.75$ \item $3.6864$ \item $1.92$ \end{enumerate} \item \begin{enumerate} \item $60$ \item $4$ \item $2$ \end{enumerate} \item \begin{enumerate} \item $E(X)=3.1,\;V(X)=3.69$ \item $7.2$ \item $14.76$ \end{enumerate} \columnbreak \item \begin{enumerate} \item $13$ \item $27$ \item $3\sqrt{3}$ \end{enumerate} \item \begin{enumerate} \item $-23$ \item $64$ \item $8$ \end{enumerate} \item \begin{enumerate} \item $E(X)=6$ \item $V(X)=5$ \end{enumerate} \item \begin{enumerate} \item Mean $=-4$ \item Standard deviation $=3$ \end{enumerate} \item \begin{enumerate} \item $1$ \item $a$ \item $V(X)=b^2,\;SD(X)=b$ \end{enumerate} \end{enumerate}
+\begin{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item $12$
+        \item $32$
+        \item $4\sqrt{2}$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item $3$
+        \item $3$
+        \item $\sqrt{3}$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item $1.75$
+        \item $3.6864$
+        \item $1.92$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item $60$
+        \item $4$
+        \item $2$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item $E(X)=3.1,\quad V(X)=3.69$
+        \item $7.2$
+        \item $14.76$
+    \end{enumerate}
+
+    \columnbreak
+
+    \item
+    \begin{enumerate}
+        \item $13$
+        \item $27$
+        \item $3\sqrt{3}$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item $-23$
+        \item $64$
+        \item $8$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item $E(X)=6$
+        \item $V(X)=5$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item Mean $=-4$
+        \item Standard deviation $=3$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item $1$
+        \item $a$
+        \item $V(X)=b^2,\quad SD(X)=|b|$
+    \end{enumerate}
+
+\end{enumerate}
 
 \end{multicols}
 
@@ -29397,7 +29834,83 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \begin{multicols}{2}
 
-\begin{enumerate} \item \begin{enumerate} \item[(a)] Independence of $J$ and $K$. \item[(b)] \begin{enumerate} \item[(i)] $1$ \item[(ii)] $5$ \item[(iii)] $-13$ \end{enumerate} \item[(c)] \begin{enumerate} \item[(i)] $9$ \item[(ii)] $9$ \item[(iii)] $61$ \end{enumerate} \end{enumerate} \item \begin{enumerate} \item[(a)] $28$ \item[(b)] $312$ \item[(c)] $35$ \item[(d)] $496$ \item[(e)] $-8.5$ \item[(f)] $26$ \end{enumerate} \item \begin{enumerate} \item[(a)] \( E(2F+G)=8 \) \item[(b)] It must be known whether $F$ and $G$ are independent. \end{enumerate} \item \( E(A-B)=0.3 \)\\[0.3em] \( V(A-B)=1.64 \)\columnbreak \item \( E(X_1+X_2+X_3+X_4)=40 \)\\[0.3em] \( V(X_1+X_2+X_3+X_4)=12 \) \item \( E(T)=60 \) \\[0.3em]\( SD(T)=\sqrt{7.2}\approx2.683 \) \item Assuming the six cup volumes are independent, \\[0.3em]\( E(T)=1500\text{ ml} \)\\[0.3em] \( SD(T)=10\sqrt6\approx24.5\text{ ml} \) \item \begin{enumerate} \item[(a)] \( E(X)=3.5, \qquad E(Y)=2.5 \) \item[(b)] \( V(X)=\frac{35}{12}, \qquad V(Y)=1.25 \) \item[(c)] \( E(X+Y)=6 \), \( V(X+Y)=\frac{25}{6} \) \end{enumerate} \item Assuming: \begin{itemize} \item car lengths are independent, \item gap lengths are independent and independent of car lengths. \end{itemize} \( E(T)=8(4.5)+7(0.4)=38.8\text{ m} \)\\[0.3em] \( V(T)=8(0.3)^2+7(0.1)^2=0.79 \)\\[0.3em] \( SD(T)=\sqrt{0.79}\approx0.889\text{ m} \) \end{enumerate}
+\begin{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)]
+        \begin{enumerate}
+            \item[(i)] $1$
+            \item[(ii)] $5$
+            \item[(iii)] $-13$
+        \end{enumerate}
+
+        \item[(b)] Independence of $J$ and $K$.
+
+        \item[(c)]
+        \begin{enumerate}
+            \item[(i)] $9$
+            \item[(ii)] $9$
+            \item[(iii)] $56$
+        \end{enumerate}
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] $28$
+        \item[(b)] $312$
+        \item[(c)] $35$
+        \item[(d)] $296$
+        \item[(e)] $-8.5$
+        \item[(f)] $26$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item[(a)] \( E(2F+G)=8 \)
+        \item[(b)] It must be known whether $F$ and $G$ are independent.
+    \end{enumerate}
+
+    \item
+    \( E(A-B)=0.3 \)\\[0.3em]
+    \( V(A-B)=1.64 \)
+
+    \columnbreak
+
+    \item
+    \( E(X_1+X_2+X_3+X_4)=40 \)\\[0.3em]
+    \( V(X_1+X_2+X_3+X_4)=12 \)
+
+    \item
+    \( E(T)=60 \)\\[0.3em]
+    \( SD(T)=\sqrt{7.2}\approx2.683 \)
+
+    \item
+    Assuming the six cup volumes are independent:\\[0.3em]
+    \( E(T)=1500\text{ ml} \)\\[0.3em]
+    \( SD(T)=10\sqrt6\approx24.5\text{ ml} \)
+
+    \item
+    \begin{enumerate}
+        \item[(a)] \( E(X)=3.5,\qquad E(Y)=2.5 \)
+        \item[(b)] \( V(X)=\frac{35}{12},\qquad V(Y)=1.25 \)
+        \item[(c)] \( E(X+Y)=6,\qquad V(X+Y)=\frac{25}{6} \)
+    \end{enumerate}
+
+    \item
+    Assuming:
+    \begin{itemize}
+        \item the car lengths are independent,
+        \item the gap lengths are independent of one another
+        and of the car lengths.
+    \end{itemize}
+
+    \( E(T)=8(4.5)+7(0.4)=38.8\text{ m} \)\\[0.3em]
+    \( V(T)=8(0.3)^2+7(0.1)^2=0.79 \)\\[0.3em]
+    \( SD(T)=\sqrt{0.79}\approx0.889\text{ m} \)
+
+\end{enumerate}
+
 
 \end{multicols}
 
@@ -29408,7 +29921,76 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \begin{multicols}{2}
 
-\begin{enumerate} \item \begin{enumerate} \item  \begin{tabular}{c|c c c} $x$ & 0 & 1 & 2\\ \hline $\mathrm{P}(X=x)$ & $\frac14$ & $\frac12$ & $\frac14$ \end{tabular}  \item \begin{enumerate} \item $\mathrm{E}(X)=1$ \item $\mathrm{V}(X)=0.5$ \item $\mathrm{SD}(X)=\sqrt{0.5}=\dfrac{1}{\sqrt2}$ \end{enumerate} \end{enumerate} \item \begin{enumerate} \item Mean $=12$, Variance $=64$ \item Mean $=25$, Variance $=85$ \end{enumerate} \item \begin{enumerate} \item \begin{center} \begin{tabular}{c|c c c c} $x$ & 0 & 1 & 2 & 3\\ \hline $\mathrm{P}(X=x)$ & $\frac{1}{21}$ & $\frac{5}{14}$ & $\frac{10}{21}$ & $\frac{5}{42}$ \end{tabular} \end{center} \item \( \mathrm{E}(X)=\frac53, \qquad \mathrm{V}(X)=\frac59. \) \end{enumerate} \columnbreak \item \begin{enumerate} \item $\mathrm{E}(X)=5$ \item $\mathrm{V}(X)=3$ \end{enumerate} \item \begin{enumerate} \item Mean $=111$,\\[0.2em] Standard deviation $=25$ \item Mean $=43$,\\[0.2em] Standard deviation $=\sqrt{369}\approx 19.21$ \end{enumerate} \item \begin{enumerate} \item Mean $=102.6\text{ kg}$,\\[0.2em] Standard deviation $=\sqrt{29}\approx 5.39\text{ kg}$ \item Mean $=1776\text{ kg}$,\\[0.2em] Standard deviation $=\sqrt{1730}\approx 41.59\text{ kg}$ \end{enumerate} \end{enumerate}
+\begin{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item
+        \begin{tabular}{c|ccc}
+            $x$ & 0 & 1 & 2\\
+            \hline
+            $\mathrm{P}(X=x)$ & $\frac14$ & $\frac12$ & $\frac14$
+        \end{tabular}
+
+        \item
+        \begin{enumerate}
+            \item $\mathrm{E}(X)=1$
+            \item $\mathrm{V}(X)=0.5$
+            \item $\mathrm{SD}(X)=\sqrt{0.5}=\dfrac{1}{\sqrt2}$
+        \end{enumerate}
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item Mean $=12$, Variance $=64$
+        \item Mean $=25$, Variance $=85$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item
+        \begin{center}
+        \begin{tabular}{c|cccc}
+            $x$ & 0 & 1 & 2 & 3\\
+            \hline
+            $\mathrm{P}(X=x)$ &
+            $\frac{1}{21}$ & $\frac{5}{14}$ &
+            $\frac{10}{21}$ & $\frac{5}{42}$
+        \end{tabular}
+        \end{center}
+
+        \item
+        \( \mathrm{E}(X)=\frac53,\qquad \mathrm{V}(X)=\frac59 \)
+    \end{enumerate}
+
+    \columnbreak
+
+    \item
+    \begin{enumerate}
+        \item $\mathrm{E}(X)=5$
+        \item $\mathrm{V}(X)=3$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item Mean $=111$\\[0.2em]
+        Standard deviation $=25$
+
+        \item Mean $=43$\\[0.2em]
+        Standard deviation $=\sqrt{369}\approx19.21$
+    \end{enumerate}
+
+    \item
+    \begin{enumerate}
+        \item Mean $=102.6\text{ kg}$\\[0.2em]
+        Standard deviation $=\sqrt{29}\approx5.39\text{ kg}$
+
+        \item Mean $=1776\text{ kg}$\\[0.2em]
+        Standard deviation $=\sqrt{1730}\approx41.59\text{ kg}$
+    \end{enumerate}
+
+\end{enumerate}
+
 
 \end{multicols}
 
@@ -29622,7 +30204,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \begin{enumerate}
         \item $0.2231$
         \item $0.0611$
-        \item $0.7759$
+        \item $0.7760$
         \item $0.1912$
     \end{enumerate}
     \item
@@ -29644,7 +30226,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item 
     \begin{enumerate}
         \item $0.1736$
-        \item $0.1396$
+        \item $0.1395$
         \item The numbers of fouls committed in the two halves are assumed to be independent.
     \end{enumerate}
     \item $0.2661$
@@ -29780,7 +30362,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
     \item
     \begin{enumerate}
-        \item $Y\sim U(16,22)$
+        \item $X\sim U(16,22)$
         \item $0.4082$
     \end{enumerate}
 \end{enumerate}
@@ -29796,7 +30378,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item
     \begin{enumerate}
         \item $52,60,68$ marked
-        \item $5.4,8,10.6$ markedd
+        \item $5.4,8,10.6$ marked
         \item $237,243,249$ marked
         \item $12.6,15,17.4$ marked
     \end{enumerate}
@@ -29852,16 +30434,16 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \begin{enumerate}
     \item
     \begin{enumerate}
-        \item $0.7475$
+        \item $0.7486$
         \item $0.1587$
-        \item $0.6306$
-        \item $0.4719$
+        \item $0.6293$
+        \item $0.4706$
     \end{enumerate}
     \item
     \begin{enumerate}
-        \item $0.2192$
-        \item $0.4305$
-        \item $0.9660$
+        \item $0.2177$
+        \item $0.4325$
+        \item $0.9656$
         \item $0.3891$
     \end{enumerate}
     \item
@@ -29869,9 +30451,9 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item $X\sim N(67.4,6^2)$
         \item
         \begin{enumerate}
-            \item $0.6676$
+            \item $0.6664$
             \item $0.6554$
-            \item $0.2647$
+            \item $0.2667$
         \end{enumerate}
     \end{enumerate}
     \item
@@ -29884,8 +30466,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item
         \begin{enumerate}
             \item $143$
-            \item $595$
-            \item $536$
+            \item $597$
+            \item $534$
         \end{enumerate}
     \end{enumerate}
 \end{enumerate}
@@ -29944,22 +30526,24 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \addcontentsline{toc}{subsubsection}{{Exercise 8.6}}
 
 \begin{enumerate}
-    \item $0.2819$
+    \item $0.2810$
     \item 
     \begin{enumerate}
         \item $0.5$
         \item The masses of the selected books are independent. This is reasonable if the books are selected randomly from a large collection.
     \end{enumerate}
-    \item $0.7181$
-    \item Assume the masses of the five birds are independent. $1.0000$.
+    \item $0.7190$
+    \item Assume the masses of the five birds are independent. $\approx1.0000$.
     \item The distances run in different quarters may not be independent. For example, fatigue or a player's overall time on court may affect the distances run in later quarters.
     \item
     \begin{enumerate}
-        \item $N(34,13.09)$
+        \item Assume that the times taken for the three processes are independent.\newline
+        Assume that the time taken to mash and season the potatoes is normally distributed.\newline
+        $N(34,13.09)$
         \item $0.6103$
     \end{enumerate}
     \item $0.1867$
-    \item $0.1371$
+    \item $0.1379$
     \item $0.0192$
 \end{enumerate}
 
@@ -30023,7 +30607,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item $X\approx \text{N}\left(60,60\right)$
     \begin{enumerate}
         \item $0.6736$
-        \item $0.2157$
+        \item $0.2171$
         \item $0.1357$
     \end{enumerate}
     \end{enumerate}
@@ -30037,7 +30621,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item $0.8907$
     \item
     \begin{enumerate}
-        \item $0.7384$
+        \item $0.7383$
         \item $3.8$
     \end{enumerate}
     \item
@@ -30052,7 +30636,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item $0.2389$
         \item $0.4641$
     \end{enumerate}
-    \item $0.8529$
+    \item $0.8530$
 \end{enumerate}
 \end{multicols}
 
@@ -30071,8 +30655,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
     \item
     \begin{enumerate}
-        \item $0.7977$
-        \item $0.3413$
+        \item $0.9793$
+        \item $0.4929$
     \end{enumerate}
     \item
     \begin{enumerate}
@@ -30095,6 +30679,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item
     \begin{enumerate}
         \item $0.0951$
+        \item The times taken to complete the two laps must be independent. This is unlikely to be entirely reasonable, since an athlete's pace on the second lap may depend on their pace on the first lap, particularly through fatigue and pacing strategy.
     \end{enumerate}
 \end{enumerate}
 \end{multicols}
@@ -32362,8 +32947,39 @@ Where data have been obtained from external sources, these are acknowledged belo
 \addcontentsline{toc}{subsubsection}{Chapter 1}
 
 \begin{itemize}
-    \item \textbf{Review Exercise, Question 4:} Data adapted from the Iris dataset, licensed under CC BY 4.0.\newline
+
+\item \textbf{Review Exercise, Question 4:} Data adapted from the Iris dataset, licensed under CC BY 4.0.\newline
     Fisher, R. A. (1936). \textit{Iris} [Dataset]. UCI Machine Learning Repository. \url{https://doi.org/10.24432/C56C76}
+
+\end{itemize}
+
+\subsubsection*{Chapter 5}\label{chapter-5}
+\addcontentsline{toc}{subsubsection}{Chapter 5}
+
+\begin{itemize}
+
+\item \textbf{Exercise 5.1, Question 2:} Data from the Motor Trend Car Road Tests dataset, distributed with R as \texttt{mtcars}. Henderson, H. V., \& Velleman, P. F. (1981). Building multiple regression models interactively. \textit{Biometrics}, 37(2), 391--411. \url{https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/mtcars.html}
+
+\item \textbf{Exercise 5.2, Question 4:} Data adapted from the Iris dataset, licensed under CC BY 4.0.\newline
+Fisher, R. A. (1936). \textit{Iris} [Dataset]. UCI Machine Learning Repository. \url{https://doi.org/10.24432/C56C76}
+
+\item \textbf{Exercise 5.3, Question 2:} Data adapted from the Black Cherry Trees dataset, distributed with R as \texttt{trees}. Meyer, H. A. (1953). \textit{Forest Mensuration}. Penns Valley Publishers.\newline
+\url{https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/trees.html}
+
+
+\item \textbf{Review Exercise, Question 2:} Data from James Forbes' observations of boiling point and barometric pressure, distributed with R in the \texttt{MASS} package. Forbes, J. (1857). Further experiments and remarks on the measurement of heights and boiling point of water. \textit{Transactions of the Royal Society of Edinburgh}, 21, 235--243. \url{https://stat.ethz.ch/R-manual/R-patched/library/MASS/html/forbes.html}
+
+\end{itemize}
+
+\subsubsection*{Chapter 7}\label{chapter-7}
+\addcontentsline{toc}{subsubsection}{Chapter 7}
+
+\begin{itemize}
+\item \textbf{Chapter 7 Introduction:} Quotation attributed to
+George E. P. Box.\newline
+Box, G. E. P., \& Draper, N. R. (1987).
+\textit{Empirical Model-Building and Response Surfaces}.
+Wiley, p. 424.
 \end{itemize}
 
 \bibliography{book.bib,packages.bib}
