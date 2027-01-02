@@ -5,11 +5,13 @@
 
 \setstretch{1.0}
 \raggedright
-\setlist[enumerate]{nosep}
+\setlist[enumerate]{itemsep=1pt}
 
 \titlespacing*{\subsubsubsection}{0pt}{0cm}{0cm}
 
 \titlespacing*{\subsubsubsection}{0pt}{0cm}{0cm}
+
+\footnotesize
 
 #### Chapter 1 Answers - Exploratory Data Analysis {-}
 
@@ -17,12 +19,12 @@
 
 #### [Exercise 1.1](#ex11q) {-}
 
-\vspace{-0.1cm}
-
 \begin{figure}[H]
     \centering
 \begin{minipage}[t]{0.3\textwidth}
+\footnotesize
 \vspace{0pt}
+    \centering
 \begin{enumerate}
     \item[1.]
     \begin{enumerate}[itemsep=0em]
@@ -37,7 +39,9 @@
 \end{minipage}%
 \centering
 \begin{minipage}[t]{0.3\textwidth}
+\footnotesize
 \vspace{0pt}
+    \centering
 \begin{enumerate}
     \item[2.] 
     \begin{enumerate}[itemsep=0em]
@@ -52,10 +56,11 @@
 \end{minipage}%
 \centering
 \begin{minipage}[t]{0.4\textwidth}
+\footnotesize
 \vspace{0pt}
+    \centering
 \begin{enumerate}
     \item[3.] Categorical: \textit{activity level}, \textit{smoker}.\newline Continuous: \textit{height}, \textit{mass}.\newline Discrete: \textit{number of visits, resting pulse}.
-
     \textit{Resting pulse} could be argued to be discrete or continuous, but is typically considered to be discrete when counted as beats in one minute.
 \end{enumerate}
 \end{minipage}
@@ -67,12 +72,12 @@
 
 #### [Exercise 1.2](#ex12q) {-}
 
-\vspace{-0.1cm}
-
 \begin{figure}[H]
     \centering
 \begin{minipage}[t]{0.25\textwidth}
+\footnotesize
 \vspace{0pt}
+    \centering
     \begin{tikzpicture}[baseline=(current bounding box.north),xscale=0.6,yscale=0.8]
         \draw[white] (0.6*16-3.4,3.4) node[black,below right] {1.} rectangle (0.6*16+3.4,-1.6);
         \draw (0.6*12,0) -- (0.6*20,0);
@@ -103,7 +108,9 @@
 \end{minipage}%
 \centering
 \begin{minipage}[t]{0.25\textwidth}
+\footnotesize
 \vspace{0pt}
+    \centering
     \begin{tikzpicture}[baseline=(current bounding box.north),xscale=0.55,yscale=0.8]
     \draw[white] (2.5-3.9,5.5) node[black,below right] {2.} rectangle (2.5+3.5,0.5);
         \draw (0.5,3.7) -- (0.5,1.8);
@@ -131,7 +138,9 @@
 \end{minipage}%
 \centering
 \begin{minipage}[t]{0.25\textwidth}
+\footnotesize
 \vspace{0pt}
+    \centering
     \begin{tikzpicture}[baseline=(current bounding box.north),xscale=0.7,yscale=0.8]
         \draw[white] (0.7*13-3.0,3.3) node[black,below right] {3.} rectangle (0.7*13+3.0,-1.7);
         \draw (0.7*10,0) -- (0.7*16,0);
@@ -158,7 +167,9 @@
 \end{minipage}%
 \centering
 \begin{minipage}[t]{0.25\textwidth}
+\footnotesize
 \vspace{0pt}
+    \centering
     \begin{tikzpicture}[baseline=(current bounding box.north),xscale=0.6,yscale=0.8]
     \draw[white] (0.35*58-4.1,3.5) node[black,below right] {4.} rectangle (0.35*58+2.8,-1.5);
         \draw (0.35*52,0) -- (0.35*64,0);
@@ -252,24 +263,26 @@
     \end{multicols}
 \end{enumerate}
 
-\newpage
-
 []{#ex16a}
 
 #### [Exercise 1.6](#ex16q) {-}
 
+\vspace{-0.2cm}
+
 \begin{figure}[H]
     \centering
 \begin{minipage}[t]{0.48\textwidth}
+\footnotesize
 \vspace{0pt}
+    \centering
  \begin{enumerate}
     \item Lower fence $=7.5$ and upper fence $=51.5$. Since no value is less than 7.5 or greater than 51.5, there are no outliers.\\[0.1em]
     \item 
     \begin{enumerate}
         \item Lower fence $=6.5$ and upper fence $=22.5$. Since $4<6.5$ and $27>22.5$, both values are outliers.\\[0.1em]
         \item 
-        \vspace{-0.2cm}
-        \begin{tikzpicture}[baseline=(current bounding box.north),scale=1.2]
+        \vspace{-0.1cm}
+        \begin{tikzpicture}[baseline=(current bounding box.north),scale=1]
         \draw (0.2*3,0.4) -- (0.2*27,0.4);
         \foreach \x in {3,4,...,27}{
         \draw (0.2*\x,0.3) -- (0.2*\x,0.4);
@@ -277,7 +290,7 @@
         \foreach \x in {5,10,...,25}{
         \node[below] at (0.2*\x,0.4) {\x};
         }
-        \node at (3,2.5) {box plot of studying time};
+        \node at (3,2.3) {box plot of studying time};
         \node at (3,-0.2) {time (hours)};
         \draw (0.2*4,1) circle (2pt);
         \draw (0.2*27,1) circle (2pt);
@@ -287,11 +300,11 @@
         \draw[fill=black!20] (0.2*12.5,0.7) rectangle (0.2*16.5,1.3);
         \draw (0.2*15,0.7) -- (0.2*15,1.3);
         \node[above] at (0.2*9,1.3) {9};
-        \node[above] at (0.2*12.5,1.8) {12.5};
+        \node[above] at (0.2*12.5,1.7) {12.5};
         \node[above] at (0.2*15,1.3) {15};
-        \node[above] at (0.2*16.5,1.8) {16.5};
-        \draw[dashed] (0.2*12.5,1.4) -- (0.2*12.5,1.8);
-        \draw[dashed] (0.2*16.5,1.4) -- (0.2*16.5,1.8);
+        \node[above] at (0.2*16.5,1.7) {16.5};
+        \draw[dashed] (0.2*12.5,1.4) -- (0.2*12.5,1.7);
+        \draw[dashed] (0.2*16.5,1.4) -- (0.2*16.5,1.7);
         \node[above] at (0.2*18,1.3) {18};
         \end{tikzpicture}
     \end{enumerate}
@@ -299,14 +312,16 @@
 \end{minipage}%
 \centering
 \begin{minipage}[t]{0.04\textwidth}
-\centering
+\footnotesize
 \vspace{0pt}
+\centering
 \phantom{squirrel}
 \end{minipage}%
 \centering
 \begin{minipage}[t]{0.48\textwidth}
-\centering
+\footnotesize
 \vspace{0pt}
+\centering
 \begin{enumerate}
     \item[3.] Lower fence $=-8$ and upper fence $=56$. Since $59>56$, the value of $59$ is an outlier.\\[0.7em]
     \item[4.] 
@@ -354,7 +369,6 @@
     \item 
     \begin{enumerate}
     \item 
-    \vspace{-0.3cm}
     \begin{tikzpicture}[baseline=(current bounding box.north),scale=0.8]
         \draw (0.8*70,0) -- (0.8*87,0);
         \foreach \x in {70,71,...,87}{
@@ -394,12 +408,18 @@
     \end{enumerate}
 \end{enumerate}
 
-\newpage
+\pagebreak
 
 []{#re1a}
 
 #### [Chapter 1 Review Exercise](#re1q) {-}
 
+\begin{figure}[H]
+    \centering
+\begin{minipage}[t]{0.48\textwidth}
+\footnotesize
+\vspace{0pt}
+    \centering
 \begin{enumerate}
     \item 
     \begin{enumerate}
@@ -419,7 +439,7 @@
     \foreach \x in {4,5,...,11}{
     \draw (\x,-0.1) -- (\x,0) node[below] {\x};
     }
-    \node at (7.5,-0.8) {Shoe sizes}; 
+    \node at (7.5,-0.6) {Shoe sizes}; 
     \node at (7.5,1.5) {Running shoe sales};
     \draw[fill] (4,0.3) circle (2pt);
     \draw[fill] (7,0.3) circle (2pt);
@@ -438,27 +458,32 @@
     \item $\text{mean}=7.33$ and $\text{s}=2.35$
     \item Shoe sizes are discrete data.
     \end{enumerate}
-    \item 
+\end{enumerate}
+    \end{minipage}%
+    \hfill
+\begin{minipage}[t]{0.48\textwidth}
+\footnotesize
+\vspace{0pt}
+    \centering
+    \begin{enumerate}
+    \item[3.] 
     \begin{enumerate}
         \item A key should be provided for the diagram, such as $3|2=32\text{ feet}$.
         \item The stem-and-leaf diagram suggests trees in Woodland A are generally taller than trees in Woodland B.
     \end{enumerate}
-    \item 
+    \item[4.] 
     \begin{enumerate}
         \item The lower fence is $1.13$ and the upper fence is $1.85$. Since both the minimum value of $1.00$ and the maximum of $1.90$ lie outwith the interval ($1.00<1.13$) and $1.90>1.85$) the \textit{Iris setosa} data contain at least two outliers.
         \item The median petal length for \textit{Iris versicolor} is greater than that for \textit{Iris setosa}: 4.35 cm compared with 1.50 cm.
  The petal lengths for \textit{Iris versicolor} are also more variable, since the interquartile range is 0.60 cm, compared with 0.18 cm for \textit{Iris setosa}.
     \end{enumerate}
 \end{enumerate}
-
-
+\end{minipage}
+\end{figure}
 
 \rule{\textwidth}{0.5pt}
 
 #### Chapter 2 Answers - An Introduction to Probability Theory {-}
-
-
-
 
 []{#ex21a}
 
@@ -558,7 +583,7 @@
 \end{enumerate}
 \end{multicols}
 
-\newpage
+\pagebreak
 
 []{#ex23a}
 
@@ -568,8 +593,8 @@
 \begin{figure}[H]
     \centering
 \begin{minipage}[t]{0.48\textwidth}
-\vspace{0pt}
-
+\null
+\footnotesize
 \begin{enumerate}
     \item[1.] 
 \end{enumerate}
@@ -638,14 +663,14 @@
 \centering
 \begin{minipage}[t]{0.03\textwidth}
 \centering
-\vspace{0pt}
+\null
 \phantom{squirrel}
 \end{minipage}%
 \centering
 \begin{minipage}[t]{0.48\textwidth}
 \centering
-\vspace{0pt}
-
+\null
+\footnotesize
 \begin{enumerate}
     \item[2.] 
 \end{enumerate}
@@ -711,8 +736,8 @@ $\text{P}(\text{both same colour})=\tfrac{7}{15}\text{ or 0.4667}$
 \begin{figure}[H]
     \centering
 \begin{minipage}[t]{0.48\textwidth}
-\vspace{0pt}
-
+\null
+\footnotesize
 \begin{enumerate}
     \item[3.] 
 \end{enumerate}
@@ -775,14 +800,14 @@ $\text{P}(\text{neither O}^+)=0.3481$
 \centering
 \begin{minipage}[t]{0.03\textwidth}
 \centering
-\vspace{0pt}
+\null
 \phantom{squirrel}
 \end{minipage}%
 \centering
 \begin{minipage}[t]{0.48\textwidth}
 \centering
-\vspace{0pt}
-
+\null
+\footnotesize
 \begin{enumerate}
     \item[4.] 
 \end{enumerate}
@@ -845,8 +870,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \begin{figure}[H]
     \centering
 \begin{minipage}[t]{0.7\textwidth}
-\vspace{0pt}
-
+\null
+\footnotesize
 \begin{enumerate}
     \item[5.] 
 \end{enumerate}
@@ -942,12 +967,14 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \centering
 \begin{minipage}[t]{0.02\textwidth}
 \centering
-\vspace{0pt}
+\null
+\footnotesize
 \phantom{squirrel}
 \end{minipage}%
 \centering
 \begin{minipage}[t]{0.28\textwidth}
 \centering
+\footnotesize
 \vspace{4cm}
 \begin{enumerate}
     \item[] 
@@ -961,13 +988,13 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \end{minipage}
 \end{figure}
 
-\newpage
+
 
 \begin{figure}[H]
     \centering
 \begin{minipage}[t]{0.6\textwidth}
-\vspace{0pt}
-
+\null
+\footnotesize
 \begin{enumerate}
     \item[6.] 
 \end{enumerate}
@@ -975,9 +1002,9 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \vspace{-0.6cm}
 
 \begin{tikzpicture}[grow=right,baseline=(current bounding box.north)]
-\tikzstyle{level 1}=[level distance=2.3cm, sibling distance=5.6cm]
-\tikzstyle{level 2}=[level distance=2.8cm, sibling distance=2.8cm]
-\tikzstyle{level 3}=[level distance=2.8cm, sibling distance=1.4cm]
+\tikzstyle{level 1}=[level distance=2.3cm, sibling distance=4cm]
+\tikzstyle{level 2}=[level distance=2.8cm, sibling distance=2cm]
+\tikzstyle{level 3}=[level distance=2.8cm, sibling distance=1cm]
 \tikzstyle{bag} = [text width=5em, text centered]
 \tikzstyle{end} = [circle, minimum width=3pt, fill, inner sep=0pt]
 
@@ -1076,12 +1103,14 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \centering
 \begin{minipage}[t]{0.02\textwidth}
 \centering
-\vspace{0pt}
+\null
+\footnotesize
 \phantom{squirrel}
 \end{minipage}%
 \centering
 \begin{minipage}[t]{0.38\textwidth}
 \centering
+\footnotesize
 \vspace{4cm}
 \begin{enumerate}
     \item[] 
@@ -1188,7 +1217,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 \end{multicols}
 
-\newpage
+
 
 []{#re2a}
 
@@ -1219,7 +1248,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 \end{multicols}
 
-\rule{\textwidth}{0.5pt}
+\pagebreak
 
 #### Chapter 3 Answers - Sampling Theory {-}
 
@@ -1253,7 +1282,6 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \begin{enumerate}
     \item
-    \begin{multicols}{3}
     \begin{enumerate}
         \item One-stage cluster sampling.
         \item Stratified sampling.
@@ -1262,7 +1290,6 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item Quota sampling.
         \item Convenience sampling.
     \end{enumerate}
-    \end{multicols}
     \item
     \begin{enumerate}
         \item Each of the different types of room may have its own distinct characteristics in terms of ageing or the quality of maintenance. Stratified sampling will ensure that a proportionate number from each type of room will be included in the sample.
@@ -1289,6 +1316,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item This is a non-random sampling method which is liable to produce a sample not representative of the target population. Since pupils, parents and staff are selected from those available at Sports Day, their views may differ from those who are not present, introducing bias into the data gathered. 
     \end{enumerate}
 \end{enumerate}
+
+\pagebreak
 
 []{#re3a}
 
@@ -1323,7 +1352,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item A random letter selector and a random number generator could be used together to select a letter and a number, to correspond to the grid references, such as 'C' and '5' to select grid C5. This process could be repeated to create a list of boxes for the botanist to visit and study the health of flowers in those boxes.
 \end{enumerate}
 
-\newpage
+\rule{\textwidth}{0.5pt}
 
 #### Chapter 4 Answers - Further Probability Theory {-}
 
@@ -1408,6 +1437,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item $\text{P}(V \cup W)=0.725$
 \end{enumerate}
 \end{multicols}
+
+\pagebreak
 
 []{#ex43a}
 
@@ -1505,7 +1536,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 \end{multicols}
 
-\newpage
+
 
 []{#ex47a}
 
@@ -1601,6 +1632,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 \end{enumerate}
 
+\pagebreak
+
 []{#ex52a}
 
 #### [Exercise 5.2](#ex52q) {-}
@@ -1625,6 +1658,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 #### [Exercise 5.3](#ex53q) {-}
 
+
+\begin{multicols}{2}
 \begin{enumerate}
     \item $\hat{y}=94.867-0.846x$
     \item
@@ -1638,7 +1673,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item $r=-0.928$, suggesting a very strong negative linear relationship between finishing times and training miles.
         \item The equation is unsuitable because it is a regression line of distance on time ($y$ on $x$). The website wishes to predict time from distance, which requires a regression line of time on distance ($x$ on $y$).
     \end{enumerate}
-    \pagebreak
+    
     \item 
     \begin{enumerate}
         \item $\hat{y}=63.119-0.521x$
@@ -1670,15 +1705,17 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item They may have observed that the scatterplot did not seem to show any linear relationship between the variables, and so obtaining the equation of a least squares regression line would not have been appropriate.
     \end{enumerate}
 \end{enumerate}
+\end{multicols}
 
 []{#re5a}
 
 #### [Chapter 5 Review Exercise](#re5q) {-}
 
+\begin{multicols}{2}
 \begin{enumerate} 
     \item 
     \begin{enumerate} 
-        \item[(a)] The possible outlier occurs at approximately \textbf{49 years old}. 
+        \item[(a)] The possible outlier occurs at around \textbf{49 years old}. 
         \item[(b)] $\hat y = 212.33-0.961x$
         \item[(c)] 172\text{ bpm}
     \end{enumerate} 
@@ -1691,6 +1728,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item[(d)] It is not appropriate to use this regression line to estimate rainfall from a known yield, since it is the regression line of \textbf{$y$ on $x$}, constructed to predict yield from rainfall. Predicting rainfall from yield would require the regression line of \textbf{$x$ on $y$}. 
     \end{enumerate} 
 \end{enumerate}
+\end{multicols}
 
 \rule{\textwidth}{0.5pt}
 
@@ -1714,14 +1752,17 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 
     \item
+    \begin{multicols}{2}
     \begin{enumerate}
         \item[(a)] $k=0.4$
         \item[(b)] $k=0.2$
         \item[(c)] $k=0.2$
         \item[(d)] $k=0.05$
     \end{enumerate}
+    \end{multicols}
 
     \item
+    \begin{multicols}{2}
     \begin{enumerate}
         \item[(a)] $c=0.3$
         \item[(b)] $0.05$
@@ -1732,8 +1773,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item[(g)] $0.10$
         \item[(h)] $0.65$
     \end{enumerate}
-
-    \columnbreak
+    \end{multicols}
 
     \item
     \(
@@ -1799,7 +1839,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \end{multicols}
 
-\newpage
+
 
 []{#ex62a}
 
@@ -2067,13 +2107,13 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \end{multicols}
 
-\pagebreak
+
 
 []{#ex65a}
 
 #### [Exercise 6.5](#ex65q) {-}
 
-\begin{multicols}{2}
+\begin{multicols}{4}
 
 \begin{enumerate}
 
@@ -2107,7 +2147,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
     \item
     \begin{enumerate}
-        \item $E(X)=3.1,\quad V(X)=3.69$
+        \item $E(X)=3.1\newline V(X)=3.69$
         \item $7.2$
         \item $14.76$
     \end{enumerate}
@@ -2144,12 +2184,14 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \begin{enumerate}
         \item $1$
         \item $a$
-        \item $V(X)=b^2,\quad SD(X)=|b|$
+        \item $V(X)=b^2\newline SD(X)=|b|$
     \end{enumerate}
 
 \end{enumerate}
 
 \end{multicols}
+
+\pagebreak
 
 []{#ex66a}
 
@@ -2317,7 +2359,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \end{multicols}
 
-\pagebreak
+\rule{\textwidth}{0.5pt}
 
 #### Chapter 7 - Discrete Distributions {-}
 
@@ -2370,6 +2412,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \end{enumerate}
 \end{multicols}
 
+\pagebreak
+
 []{#ex72a}
 
 #### [Exercise 7.2](#ex72q) {-}
@@ -2401,7 +2445,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 #### [Exercise 7.4](#ex74q) {-}
 
-\begin{multicols}{3}
+\begin{multicols}{4}
 \begin{enumerate}
     \item
     \begin{enumerate}
@@ -2417,7 +2461,6 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item $0.2235$
         \item $0.5756$
     \end{enumerate}
-    \columnbreak
     \item
     \begin{enumerate}
         \item $0.7414$
@@ -2432,7 +2475,6 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item $\text{P}(Y\leqslant 2)$
         \item $0.5256$
     \end{enumerate}
-    \columnbreak
     \item
     \begin{enumerate}
         \item $0.1468$
@@ -2481,7 +2523,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \end{enumerate}
 \end{multicols}
 
-\pagebreak
+
 
 []{#ex76a}
 
@@ -2557,6 +2599,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item $0.0144$
 \end{enumerate}
 
+\pagebreak
+
 []{#re7a}
 
 #### [Chapter 7 Review Exercise](#re7q) {-}
@@ -2605,11 +2649,9 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \end{enumerate}
 \end{multicols}
 
-\pagebreak
+\rule{\textwidth}{0.5pt}
 
 #### Chapter 8 Answers - Continuous Distributions {-}
-
-
 
 
 []{#ex81a}
@@ -2787,6 +2829,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \end{enumerate}
 \end{multicols}
 
+\pagebreak
+
 []{#ex85a}
 
 #### [Exercise 8.5](#ex85q) {-}
@@ -2837,6 +2881,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 #### [Exercise 8.6](#ex86q) {-}
 
+\begin{multicols}{2}
 \begin{enumerate}
     \item $0.2810$
     \item 
@@ -2858,6 +2903,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item $0.1379$
     \item $0.0192$
 \end{enumerate}
+\end{multicols}
 
 []{#ex87a}
 
@@ -2993,6 +3039,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 \end{enumerate}
 \end{multicols}
 
+\pagebreak
+
 #### Chapter 9 - Distribution of the Sample Mean {-}
 
 []{#ex91a}
@@ -3003,20 +3051,16 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item
     \begin{enumerate}
         \item
-        \begin{multicols}{3}
         \begin{enumerate}
             \item $\text{P}(X>\text{25.2})=\text{0.3821}$
             \item $\text{P}(X<\text{23.4})=\text{0.4404}$
         \end{enumerate}
-        \end{multicols}
         \item
-        \begin{multicols}{3}
         \begin{enumerate}
             \item $\overline{X}\sim \text{N}\left(\text{24},\dfrac{\text{4}^2}{\text{3}}\right)$
             \item $\text{P}(\overline{X}>\text{25.2})=\text{0.3015}$
             \item $\text{P}(\overline{X}<\text{23.4})=\text{0.3974}$
         \end{enumerate}
-        \end{multicols}
     \end{enumerate}
 
 
@@ -3101,6 +3145,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 \end{enumerate}
 
+\pagebreak
+
 []{#re9a}
 
 #### [Chapter 9 Review Exercise](#re9q) {-}
@@ -3171,7 +3217,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 \end{enumerate}
 
-\newpage
+\rule{\textwidth}{0.5pt}
 
 #### Chapter 10 - An Introduction to Hypothesis Testing {-}
 
@@ -3239,7 +3285,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item Assume that the standard deviation of time is unchanged from 4 minutes.\newline Assume that the sample of games is random.
         \item $H_0:\mu=58$ and $H_1: \mu\ne 58$
         \item $p\text{-value}=0.0037$
-        \item Since $\text{0.0037}<\text{0.025}$, reject $\text{H}_{\text{0}}$ at the 2.5\% level of significance. There is sufficient evidence to suggest that the population mean time for which the ball is in play during a game differs from 58 minutes.
+        \item Since $\text{0.0038}<\text{0.025}$, reject $\text{H}_{\text{0}}$ at the 2.5\% level of significance. There is sufficient evidence to suggest that the population mean time for which the ball is in play during a game differs from 58 minutes.
     \end{enumerate}
 
     \item
@@ -3252,7 +3298,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
     \item
     \begin{enumerate}
-        \item Since $\text{0.1443}>\text{0.1}$, do not reject $\text{H}_{\text{0}}$ at the 10\% level of significance. There is insufficient evidence to suggest that the population mean oak tree height in the woodland has changed from 21 metres.
+        \item Since $\text{0.1442}>\text{0.1}$, do not reject $\text{H}_{\text{0}}$ at the 10\% level of significance. There is insufficient evidence to suggest that the population mean oak tree height in the woodland has changed from 21 metres.
         \item The sample size of 30 is greater than 20, so, under the convention used in this course, the Central Limit Theorem can be invoked. The sampling distribution of the sample mean may therefore be treated as approximately normal even though the underlying distribution of tree heights is unknown, supporting the use of a $z$-test.
     \end{enumerate}
 \end{enumerate}
@@ -3315,6 +3361,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 \end{enumerate}
 
+\pagebreak
+
 []{#ex105a}
 
 #### [Exercise 10.5](#ex105q) {-}
@@ -3326,7 +3374,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     
     \item Assume that the mass a tripod can withstand before failure is normally distributed.\newline
     Since $-\text{3.527}<-\text{2.821}$, reject $\text{H}_{\text{0}}$ at the 1\% level of significance. There is sufficient evidence to suggest that the population mean mass the tripods can withstand before failure is less than 4.5 kilograms.
-    \pagebreak
+    
     \item Assume that the acidity levels of white \textit{Vinho Verde} wines made using the \textit{alvarinho} grape are normally distributed.\newline
     Since $-\text{6.279}<-\text{2.228}$, reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is sufficient evidence to suggest that the population mean acidity level of white \textit{Vinho Verde} wines made using the \textit{alvarinho} grape differs from the worldwide mean of 3.4 pH.
     
@@ -3335,10 +3383,10 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item Since $\text{3.606}>\text{2.650}$, reject $\text{H}_{\text{0}}$ at the 1\% level of significance. There is sufficient evidence to suggest that the population mean mass of the bass guitars now being produced is greater than 9.4 pounds.
     
     \item Assume that the masses reached by chicks given the soybean-based supplement after six weeks are normally distributed.\newline
-    Since $-\text{0.941}>-\text{2.160}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that giving chicks a soybean-based supplement affects their population mean mass after six weeks.
+    Since $-\text{0.941}>-\text{2.160}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest the population mean mass of chicks given the soybean-based supplement differs from 260 grams after six weeks.
     
     \item Assume that the sample of loblolly pine trees is random.\newline
-    Since $\text{2.169}<\text{2.624}$, do not reject $\text{H}_{\text{0}}$ at the 1\% level of significance. There is insufficient evidence to suggest that the population mean height of loblolly pine trees in the region is greater than 30 feet.
+    Since $\text{4.490}<\text{2.624}$, reject $\text{H}_{\text{0}}$ at the 1\% level of significance. There is sufficient evidence to suggest that the population mean height of loblolly pine trees in the region is greater than 30 feet.
     
     \item
     \begin{enumerate}
@@ -3392,7 +3440,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item $np=\text{500}\times\text{0.018}=\text{9}>5$ and $nq=\text{500}\times\text{0.982}=\text{491}>5$, so a normal approximation is appropriate.\newline
         Since $\text{1.68}>\text{1.64}$, reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is sufficient evidence to suggest that the proportion of bags which are flavourless is greater than 1.8\%, so the manufacturers should be concerned with the process.
     \end{enumerate}
-    \pagebreak
+    
     \item $np=\text{189}\times\text{0.07}=\text{13.23}>5$ and $nq=\text{189}\times\text{0.93}=\text{175.77}>5$, so a normal approximation is appropriate.\newline
     Since $-\text{1.49}>-\text{1.64}$, do not reject $\text{H}_{\text{0}}$ at the 10\% level of significance. There is insufficient evidence to suggest that the proportion of employed adults in Scotland working in construction has changed from 7\%.
     
@@ -3410,7 +3458,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     Since $-\text{2.12}<-\text{1.64}$, reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is sufficient evidence to suggest that fewer than 95\% of the manufacturer's batteries remain operational after one year of normal use, so the manufacturer's claim is too optimistic.
     
     \item $np=\text{500}\times\text{0.55}=\text{275}>5$ and $nq=\text{500}\times\text{0.45}=\text{225}>5$, so a normal approximation is appropriate.\newline
-    Since $-\text{1.71}<\text{1.28}$, do not reject $\text{H}_{\text{0}}$ at the 10\% level of significance. There is insufficient evidence to support the candidate's claim that they received support from more than 55\% of students.
+    Since $\text{1.71}>\text{1.28}$, reject $\text{H}_{\text{0}}$ at the 10\% level of significance. There is sufficient evidence to support the candidate's claim that they received support from more than 55\% of students.
     
     \item $np=\text{150}\times\text{0.3}=\text{45}>5$ and $nq=\text{150}\times\text{0.7}=\text{105}>5$, so a normal approximation is appropriate.\newline
     Since $\text{2.32}<\text{2.58}$, do not reject $\text{H}_{\text{0}}$ at the 1\% level of significance. There is insufficient evidence to suggest that the proportion of gardens containing a bird feeder differs from 30\%.
@@ -3434,9 +3482,9 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     
     \item
     \begin{enumerate}
-        \item Since $\text{-0.48}>\text{-1.64}$, do not reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is insufficient evidence to suggest that the population mean speed of cars has decreased from 33mph.
+        \item Since $\text{-1.94}>\text{-1.64}$, reject $\text{H}_{\text{0}}$ at the 5\% level of significance. There is sufficient evidence to suggest that the population mean speed of cars has decreased from 33mph.
         
-        \item Assume that the population standard deviation of car speeds remains unchanged at 16 miles per hour.
+        \item Assume that the population variance of car speeds remains unchanged at 16 $\text{mph}^2$.
     \end{enumerate}
     
     \item Since $-\text{3.01}<-\text{2.33}$, reject $\text{H}_{\text{0}}$ at the 1\% level of significance. There is sufficient evidence to suggest that the proportion of the instructor's students who pass their driving test first time is less than 90\%.
@@ -3450,7 +3498,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 \end{enumerate}
 
-\newpage
+\rule{\textwidth}{0.5pt}
 
 #### Chapter 11 - Confidence Intervals {-}
 
@@ -3604,7 +3652,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \begin{enumerate}
         \item $(\text{125.81},\text{126.79})$ ml.
 
-        \item Since 125 ml lies outwith the confidence interval, there is sufficient evidence to suggest that the population mean volume served differs from 125 ml. The interval may suggest that the population mean volume served is greater than 125 ml.
+        \item Since 125 ml lies outwith the confidence interval, there is sufficient evidence to suggest that the population mean volume served differs from 125 ml. The interval suggests that the population mean volume served is greater than 125 ml.
     \end{enumerate}
 
     \item
@@ -3618,7 +3666,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     Since 0.9 lies outwith the confidence interval, there is sufficient evidence to suggest that the population proportion of the instructor's students who pass their driving test first time differs from 0.9. The interval may suggest that the population proportion is lower than the advertised value.
 \end{enumerate}
 
-
+\rule{\textwidth}{0.5pt}
 
 #### Chapter 12 - Chi-Squared Goodness-of-Fit Test {-}
 
@@ -3772,7 +3820,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \hline
         \text{P}(X=x)
         &0.0821&0.2052&0.2565&0.2138&0.1336&
-        0.0668&0.0278&0.0099&0.0031&0.0011
+        0.0668&0.0278&0.0099&0.0031&0.0003
         \end{array}
         \]
         The categories for six or more goals are combined to satisfy the expected-frequency conditions.\newline
@@ -3838,6 +3886,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 \end{enumerate}
 
+\rule{\textwidth}{0.5pt}
 
 #### Chapter 13 - Control Charts {-}
 
@@ -4061,6 +4110,8 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \item $0.0027$
 \end{enumerate}
 
+\rule{\textwidth}{0.5pt}
+
 #### Chapter 14 - Chi-Squared Test for Association {-}
 
 []{#ex141a}
@@ -4195,7 +4246,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \end{enumerate}
 
-
+\rule{\textwidth}{0.5pt}
 
 
 #### Chapter 15 - Two-Sample Parametric Tests {-}
@@ -4364,6 +4415,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
     \end{enumerate}
 \end{enumerate}
 
+\rule{\textwidth}{0.5pt}
 
 #### Chapter 16 - Wilcoxon Signed Rank Test {-}
 
@@ -4595,7 +4647,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \end{enumerate}
 
-
+\rule{\textwidth}{0.5pt}
 
 #### Chapter 17 - Mann Whitney Rank Sum Test {-}
 
@@ -4920,6 +4972,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
 
 \end{enumerate}
 
+\rule{\textwidth}{0.5pt}
 
 #### Chapter 18 - Further Linear Regression {-}
 
@@ -5214,16 +5267,7 @@ $\text{P}(\text{pass})=\tfrac{33}{40}\text{ or 0.825}$
         \item The residual plot shows a curved pattern of points, suggesting that the linear model of boiling point on barometric pressure is not appropriate.
         \item A transformation could be taken on one or both of the variables and a new linear model created between those transformed variables.
     \end{enumerate}
-    \item
-    \begin{enumerate}
-        \item $r=0.436$, suggesting that there is a moderate positive linear association between the distance a route covers and the ascent.
-        \item The regression line given is a $y$ on $x$ regression line, suitable for predicting the ascent of a route given its distance. To predict the distance given the ascent, an $x$ on $y$ regression line would be needed.
-        \item $\hat{X}=2.73+0.00539y$\newline
-        predicted distance $=5.05$ miles
-        \item This data has only been taken from the Ochil Hills, and any results from this data may not be relevant for routes in the Lomond Hills.
-    \end{enumerate}
 \end{enumerate}
-
 
 
 

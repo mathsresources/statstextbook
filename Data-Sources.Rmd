@@ -1,7 +1,7 @@
 # Data Sources {-}
 \markboth{Data Sources}{DATA SOURCES}
 
-This textbook uses a combination of original, simulated and publicly available datasets. Some datasets have been adapted or simplified for educational purposes.
+This textbook uses a combination of original, simulated and publicly available datasets. Some datasets have been adapted or simplified for educational purposes. 
 
 Where data have been obtained from external sources, these are acknowledged below. Any modifications to the original datasets have been made for the purposes of teaching and assessment.
 
@@ -39,4 +39,46 @@ George E. P. Box.\newline
 Box, G. E. P., \& Draper, N. R. (1987).
 \textit{Empirical Model-Building and Response Surfaces}.
 Wiley, p. 424.
+\end{itemize}
+
+#### Chapter 10 {-}
+
+\begin{itemize}
+
+\item \textbf{Exercise 10.5, Question 4:} Data adapted from the Wine Quality dataset, licensed under CC BY 4.0.\newline
+Cortez, P., Cerdeira, A., Almeida, F., Matos, T., \& Reis, J. (2009).
+\textit{Wine Quality} [Dataset]. UCI Machine Learning Repository.
+\url{https://doi.org/10.24432/C56S3T}
+
+\item \textbf{Exercise 10.5, Question 5:} Data adapted from Student's Sleep Data, distributed with R as \texttt{sleep}.\newline
+Cushny, A. R., \& Peebles, A. R. (1905).
+The action of optical isomers: II. Hyoscines.
+\textit{The Journal of Physiology}, 32(5--6), 501--510.
+\url{https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/sleep.html}
+
+\item \textbf{Exercise 10.5, Question 7:} Data adapted from the Chicken Weights by Feed Type dataset, distributed with R as \texttt{chickwts}. Snedecor, G. W. (1948). 60. Query.
+\textit{Biometrics}, 4(3), 213--215.
+\url{https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/chickwts.html}
+
+\item \textbf{Exercise 10.5, Question 8:} Data adapted from the Growth of Loblolly Pine Trees dataset, distributed with R as \texttt{Loblolly}. Kung, F. H. (1986). Fitting logistic growth curve with predetermined carrying capacity.
+\textit{Proceedings of the Statistical Computing Section}, 340--343.
+American Statistical Association.
+\url{https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/Loblolly.html}
+
+\item \textbf{Exercise 10.5, Question 10:} Data adapted from the Carbon Dioxide Uptake in Grass Plants dataset, distributed with R as \texttt{CO2}. Potvin, C., Lechowicz, M. J., \& Tardif, S. (1990).
+The statistical analysis of ecophysiological response curves obtained from experiments involving repeated measures.
+\textit{Ecology}, 71(4), 1389--1400.
+\url{https://stat.ethz.ch/R-manual/R-devel/library/datasets/html/zCO2.html}
+
+\end{itemize}
+
+#### Chapter 11 {-}
+
+\begin{itemize}
+
+\item \textbf{Exercise 12.4, Question 3:} Data adapted from
+the results of the 2023--24 English Premier League season. Premier League (2024). \textit{The numbers that show this has
+been a season like no other}.
+\url{https://www.premierleague.com/en/news/4031506}
+
 \end{itemize}

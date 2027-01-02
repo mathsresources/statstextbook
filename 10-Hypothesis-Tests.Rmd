@@ -928,7 +928,7 @@ Since $-\text{1.12}>-\text{2.33}$, do not reject $\text{H}_\text{0}$ at the 1\% 
 When choosing a critical value for a two-tailed test, in which there are two critical regions, the critical value with the same sign (positive or negative) as the observed test statistic should be used in the conclusion.
 
 \begin{tcolorbox}[title=Example,colback=RoyalBlue!1!,colframe=RoyalBlue]
-\textbf{Problem:} A tomato grower has been monitoring the mass of the tomatoes they grows, with the mean mass of a tomato shown to be 82 grams. Following a change in the soil composition in which they are grown, the grower wants to see whether the mean mass of their tomatoes has been affected.\\[0.1em]
+\textbf{Problem:} A tomato grower has been monitoring the mass of the tomatoes they grow, with the mean mass of a tomato shown to be 82 grams. Following a change in the soil composition in which they are grown, the grower wants to see whether the mean mass of their tomatoes has been affected.\\[0.1em]
 
 A sample of 36 tomatoes gives a mean mass of 83 grams and a standard deviation of 3 grams. It is assumed that the sample standard deviation is a reliable estimate of the population standard deviation.\\[0.1em]
 
@@ -1037,7 +1037,7 @@ Since $\text{2}>\text{1.96}$, reject $\text{H}_\text{0}$ at the 5\% level of sig
     \item The mass of a pine marten in Scotland is historically known to be normally distributed, with a mean of 1.31kg and a standard deviation of 0.23kg. A sample of 22 pine martens captured, weighed and released in Scotland in 2023 gave a mean mass of 1.38kg. Stating two assumptions required, test at the 5\% level of significance the claim that the mean mass of a pine marten in Scotland has increased.
     \item The time taken by runners to complete a 5km run in a weekly race in a local park is normally distributed with a mean time of 26.3 minutes and a standard deviation of 1.4 minutes. Following some development works completed in the park, the route is unchanged but some of the running surfaces have changed. A random sample of 40 runners completing the course after the development work gives a mean of 25.9 minutes.\\[0.5em] Stating one assumption required, test the claim at the 0.1\% significance level that the mean run time is no longer 26.3 minutes.
     \item A telecommunications provider wishes to test whether the mean amount of data used per customer is more than 8.6 gigabytes per month. The amount of data used by a customer is known to be normally distributed with a standard deviation of 1.7 gigabytes. A random sample of 32 customers gives a mean of 9.1 gigabytes.\\[0.5em] Perform a hypothesis test at the 5\% level of significance to assess the evidence that the mean amount of data used by a customer is greater than 8.6 gigabytes.
-    \item An education authority wishes to test whether the mean amount its teachers spend on photocopying is different from the £12 per year they currently budget for. Annual spend is recorded for a sample of teachers from various schools across the education authority, and summary statistics are obtained .The results of the $z$-test used to assess whether the photocopying spend has per teacher has changed is as follows:\vspace{0.3cm}\\
+    \item An education authority wishes to test whether the mean amount its teachers spend on photocopying is different from the £12 per year they currently budget for. Annual spend is recorded for a sample of teachers from various schools across the education authority, and summary statistics are obtained. The results of the $z$-test used to assess whether the photocopying spend per teacher has changed is as follows:\vspace{0.3cm}\\
     \texttt{z-test for the population mean}\\
     \texttt{n = 23}\qquad \texttt{sample mean = 10.9}\qquad \texttt{sample SD = 2.3}\\
     \texttt{alternative hypothesis: true mean is not equal to 12}\\
@@ -1143,7 +1143,7 @@ In the early 20th century William Sealy Gosset, statistician and Head Experiment
 
 Not knowing the population standard deviation, $\sigma$, introduces additional uncertainty about the distribution of the sample mean, with the **sample standard deviation**, $s$, used instead. This results in a $t$-distribution that resembles a normal distribution but with *fatter tails*. The $t$-distribution takes one parameter called **degrees of freedom**, denoted using the Greek letter $\nu$. For the one-sample $t$-test for population mean, the degrees of freedom can be calculated for a sample size $n$ as $\nu=n-\text{1}$.
 
-The one-sample $t$-test for population mean is a **parametric test** that should be used in place of the equivalent $z$-test when the population standard deviation, $\sigma$, is unknown, and the sample standard deviation, $s$, is to be used instead. Whilst in this course $z$-tests are often asked for when sample sizes are large, when the underlying distribution is normal, the $t$-test remains the *exact* test when the $\sigma$ is unknown $s$ is used instead.
+The one-sample $t$-test for population mean is a **parametric test** that should be used in place of the equivalent $z$-test when the population standard deviation, $\sigma$, is unknown, and the sample standard deviation, $s$, is to be used instead. Whilst in this course $z$-tests are often asked for when sample sizes are large, the $t$-test remains the *exact* test when the underlying population is normally distributed and $\sigma$ is unknown, regardless of sample size.
 
 \begin{centering}
 \tcbset{width=16cm}
@@ -1425,7 +1425,7 @@ Since $\text{3.749}>\text{2.447}$, reject $\text{H}_\text{0}$ at the 5\% level o
 #### [Exercise 10.5](#ex105a) {-}
 
 \begin{enumerate}
-    \item The amount of sugar contained in frozen pizzas, per 100g, is normally distributed. A random sample of 8 brands of frozen pizza gives the following sugar content per 100g, measuring in grams:
+    \item The amount of sugar contained in frozen pizzas, per 100g, is normally distributed. A random sample of 8 brands of frozen pizza gives the following sugar content per 100g, measured in grams:
     \begin{center}
     \begin{tabular}{c c c c c c c c} 
       3.5 & 2.1 & 5.3 & 4.4 & 3.4 & 2.2 & 4.1 & 5.0\\ 
@@ -1439,19 +1439,19 @@ Since $\text{3.749}>\text{2.447}$, reject $\text{H}_\text{0}$ at the 5\% level o
     \end{tabular}
     \end{center}
     Test at the 10\% level of significance the claim that the mean time taken for a game to resume after a goal is greater than the 30 seconds that is generally considered to be typical.
-    \item A camera tripod can supposedly safely hold masses of up to 4.5kg. A photography shop disputes this figure, and randomly selects 10 tripods. Each is loaded progressively with heavier masses until it fails. The results, in kg are summarised as follows:
+    \item A camera tripod can supposedly safely hold masses of up to 4.5kg. A photography shop disputes this figure, and randomly selects 10 tripods. Each is loaded progressively with heavier masses until it fails. The results, in kg, are summarised as follows:
     \begin{center}
     \begin{tabular}{c c c} 
       $n=\text{10}$ & $\Sigma x=\text{40.5}$ & $\Sigma x^\text{2}=\text{165.49}$\\ 
     \end{tabular}
     \end{center}
     Stating an assumption required, test at the 1\% level the claim that the mean mass the tripods can withstand before failure is actually less than 4.5kg.
-    \item \textit{Vinho Verde} is a type of Portuguese wine that originated in the Minho Province in the far north of the country. In 2009, the University of Minho supported a study which examined the extent to which wine quality can be judged through measuring its physicochemical properties. As part of the study, the acidity level of a random sample of 11 white \textit{Vinho Verde} wines all made using the \textit{alvarinho} grape were measured. The summary data obtained from this sample was as follows (measured in $pH$):
+    \item \textit{Vinho Verde} is a type of Portuguese wine that originated in the Minho Province in the far north of the country. In 2009, the University of Minho supported a study which examined the extent to which wine quality can be judged through measuring its physicochemical properties. As part of the study, the acidity levels of a random sample of 11 white \textit{Vinho Verde} wines were measured. The summary data obtained from this sample were as follows (measured in $pH$):
     \begin{center}
     $\Sigma x=\text{34.89} \qquad \qquad \Sigma x^\text{2}=\text{110.81}$
     \end{center}
 Worldwide, the mean acidity level of white wines is 3.4 $pH$.\\[1em]
-Stating one assumption required, perform a parametric test at the 5\% level of significance to determine whether the white \textit{Vinho Verde} wines made from the \textit{alvarinho} grape differ in acidity level from white wines made worldwide.
+Stating one assumption required, perform a parametric test at the 5\% level of significance to determine whether the white \textit{Vinho Verde} wines differ in acidity level from white wines made worldwide.
     \item A \textit{soporific drug} is one which has been shown to induce sleep, and increase drowsiness. An early 20th century study into possibly soporific drugs involved giving ten patients a dose of one such drug and recording whether they reported sleeping \textit{more} than usual that night (recorded as a positive number) or \textit{less} than usual (recorded as a negative number). The results recorded, in hours, were:
     \begin{center}
     \begin{tabular}{cccccccccc} 
@@ -1480,7 +1480,7 @@ variable & n & min & max & mean & sd\\
 weight (grams) & 14 & 158.0 & 329.0 & 246.4 & 54.1\\
 \end{tabular}
 \end{center}
-It has historically been observed that the mean mass of a chick after six weeks is 260 grams. Stating one assumption required, perform a hypothesis test to determine whether there is evidence at the 5\% level of significance that giving a soybean-based supplement affects the mass a chick will reach by six weeks.
+It has historically been observed that the mean mass of a chick after six weeks is 260 grams. Stating one assumption required, perform a hypothesis test to determine whether there is evidence at the 5\% level of significance the population mean mass of chicks given the soybean-based supplement differs from 260 grams after six weeks.
     \item The second-most common species of tree in the United States is the \textit{loblolly pine}, regarded as one of the most commercially important species of tree in the Southeastern US for its timber. A survey based on a sample of 15 of the loblolly trees in one region revealed a sample mean height of 32.4 feet and a variance of 4.285 $\text{feet}^2$. The heights of the trees are known to be normally distributed. Stating one assumption required, test at the 1\% significance level whether the data provide evidence to suggest the mean height of loblolly trees in the region is greater than 30 feet.
     \item A school is looking to figure out a new course for the annual school cross-country competition. The goal is that the new course will have a mean time of 45 minutes for the pupils to complete it. The first ten pupils to respond to a request by the PE department for volunteers to test the course have their time taken to complete the course recorded. The results of the $t$-test used to assess whether the course meets their requirements is as follows:\vspace{0.5cm}\\
     \texttt{t-test for the population mean}\\
@@ -1771,7 +1771,7 @@ Since $-\text{2.82}<-\text{2.58}$, reject $\text{H}_\text{0}$ at the 1\% level o
 
 Perform a hypothesis test at the 5\% level of significance to assess whether there is evidence that the manufacturer's claim is too optimistic.
 
-\item In a recent election for a student representative, a candidate claimed before the vote took place that they would receive support from more than 55\% of students. After the election, a random sample of 500 ballot papers is checked and 256 are found to have been cast for the candidate.\\[0.1em]
+\item In a recent election for a student representative, a candidate claimed before the vote took place that they would receive support from more than 55\% of students. After the election, a random sample of 500 ballot papers is checked and 294 are found to have been cast for the candidate.\\[0.1em]
 
 Using a 10\% significance level, perform a hypothesis test to assess whether there is evidence that the candidate's claim was justified.
 
@@ -1813,7 +1813,7 @@ Perform a hypothesis test at the 1\% significance level to determine whether the
     \end{center}
     \begin{enumerate}
         \item Stating an assumption required, perform a $t$-test to test the coach's claim at the 10\% level of significance.
-        \item The coach initially debated recording the reaction times of the eight sprinters competing in the gold medal race of club's annual 100m championships. Suggest one reason why she was correct to reject this approach.
+        \item The coach initially debated recording the reaction times of the eight sprinters competing in the gold medal race of the club's annual 100m championships. Suggest one reason why she was correct to reject this approach.
     \end{enumerate}
 \end{enumerate}
 

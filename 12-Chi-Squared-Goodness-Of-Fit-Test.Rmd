@@ -1,6 +1,6 @@
 # Chi-Squared Goodness-Of-Fit Test
 
-The **chi-squared distribution**, $\chi^{\text{2}}_\nu$, describes the distribution of a sum of squares of independent standard normal variables. Chi-squared hypothesis tests offer a way to analyse categorical frequency data and are a type of **non-parametric** test.
+The **chi-squared distribution**, $\chi^{\text{2}}_\nu$, describes the distribution of a sum of squares of $\nu$ independent standard normal variables. Chi-squared hypothesis tests offer a way to analyse categorical frequency data and are a type of **non-parametric** test.
 
 ## $\chi^{\text{2}}$ Goodness-of-Fit Test
 
@@ -30,7 +30,7 @@ With the null hypothesis being that the die *is* fair, a third row of **expected
 \end{tabular}
 \end{center}
 
-The $\chi^{\text{2}}$ goodness-of-fit test asks whether the observed frequencies are so *statistically significantly different* from the expected frequencies, under the model described by the null hypothesis, that there is evidence to suggest the model is not incorrect.
+The $\chi^{\text{2}}$ goodness-of-fit test asks whether the observed frequencies differ sufficiently from the expected frequencies, under the model described by the null hypothesis, to provide evidence that the model is not valid.
 
 \begin{center}
 \begin{tabular}{r c l}
@@ -39,7 +39,7 @@ The $\chi^{\text{2}}$ goodness-of-fit test asks whether the observed frequencies
 \end{tabular}
 \end{center}
 
-If the null hypothesis is reject it should be concluded that there is sufficient evidence to suggest that the model is not valid. However, *not* rejecting the null hypothesis should not lead to a conclusion that the model is *correct*. Instead, it should be concluded that there is insufficient evidence *against* the model
+If the null hypothesis is rejected it should be concluded that there is sufficient evidence to suggest that the model is not valid. However, *not* rejecting the null hypothesis should not lead to a conclusion that the model is *correct*. Instead, it should be concluded that there is insufficient evidence *against* the model.
 
 \pagebreak
 
@@ -676,7 +676,7 @@ This could be used to check if the number of broken eggs per box fits *any* poss
     \begin{center}
     \begin{tabular}{| c | c | c | c | c|c| } 
     \hline
-     No of Faulty Crackers & 0 & 1 & 2 & 3 & 4\\ 
+     No. of Faulty Crackers & 0 & 1 & 2 & 3 & 4\\ 
     \hline
      Frequency & 34 & 17 & 4 & 2 & 3\\
     \hline
@@ -724,7 +724,7 @@ This could be used to check if the number of broken eggs per box fits *any* poss
 
 ## Goodness-of-fit and Poisson Distributions
 
-Just as with a binomial distribution, using a Poisson distribution as a model for a goodness-of-fit test requires the total observations to be split according to calculated probabilities. If sample data is to be tested against a fully specified Poisson distribution (e.g. $\text{Po}(\text{4.5})$) then no model parameter has been estimated using the data ($m=\text{0}$).
+Just as with a binomial distribution, using a Poisson distribution as a model for a goodness-of-fit test requires the total observations to be split according to calculated probabilities. If sample data are to be tested against a fully specified Poisson distribution (e.g. $\text{Po}(\text{4.5})$) then no model parameter has been estimated using the data ($m=\text{0}$).
 
 Should the only parameter for a Poisson distribution, $\lambda$, be required to be *estimated from the data*, an additional degree of freedom will be *subtracted*, since $m=\text{1}$. This would arise when looking to compare the observed data against *any* Poisson distribution $\text{Po}(\lambda)$.
 
@@ -953,7 +953,7 @@ There is insufficient evidence to suggest that the number of goals scored per fo
     \end{center}
     \begin{enumerate}
         \item Perform a test at the 10\% significance level to assess the evidence that the data fit a binomial distribution where $p=\text{0.15}$.
-        \item A coach comments that some of the five penalty takers are clearly better at taking penalties than others. Explain why this would mean that a binomial would be inappropriate.
+        \item A coach comments that some of the five penalty takers are clearly better at taking penalties than others. Explain why this would mean that a binomial model would be inappropriate.
     \end{enumerate}
     \item A supermarket chain is monitoring concerns regarding shoplifting in one of its stores. It is proposed that a Poisson distribution may be used to model the number of incidents of shoplifting recorded in any given day.\\[1em] 
     The table below shows \textit{observed} frequencies of the numbers of incidents recorded per day across a period of time, with some \textit{expected} frequencies calculated using a Poisson distribution estimating its parameter from the observed data.
